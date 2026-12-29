@@ -1,0 +1,222 @@
+{
+  "filters": {
+    "and": [
+      "file.inFolder(\"00收件箱/热点选题单/条目\")",
+      "file.ext == \"md\""
+    ]
+  },
+  "formulas": {
+    "话题": "file.asLink(if(note.title, note.title, file.name))",
+    "平台": "if(note.platform_count >= 2, \"🔥 \" + note.platforms.join(\"、\"), note.platforms.join(\"、\"))",
+    "地区": "if(note.region == \"全球\", \"🌍 全球\", if(note.region == \"国内外\", \"🔥 内外\", \"国内\"))",
+    "等级": "if(note.score >= 65, \"🟢 强推\", if(note.score >= 55, \"🟡 可做\", \"⚪ 备选\"))",
+    "最近": "date(note.last_seen).format(\"MM-DD HH:mm\")"
+  },
+  "properties": {
+    "note.status": {
+      "displayName": "状态"
+    },
+    "note.score": {
+      "displayName": "总分"
+    },
+    "formula.地区": {
+      "displayName": "地区"
+    },
+    "formula.等级": {
+      "displayName": "推荐"
+    },
+    "formula.话题": {
+      "displayName": "话题"
+    },
+    "note.title_orig": {
+      "displayName": "原文标题"
+    },
+    "formula.平台": {
+      "displayName": "平台"
+    },
+    "note.heat_summary": {
+      "displayName": "热度"
+    },
+    "note.format": {
+      "displayName": "建议形式"
+    },
+    "note.risk": {
+      "displayName": "风险"
+    },
+    "note.angle": {
+      "displayName": "切入角度"
+    },
+    "note.primary_url": {
+      "displayName": "原链接"
+    },
+    "formula.最近": {
+      "displayName": "更新时间"
+    },
+    "note.latest_slot": {
+      "displayName": "时段"
+    }
+  },
+  "views": [
+    {
+      "type": "table",
+      "name": "今日待看",
+      "filters": {
+        "and": [
+          "note.status == \"待看\"",
+          "note.risk != \"高\"",
+          "note.format != \"不建议做\""
+        ]
+      },
+      "order": [
+        "note.status",
+        "note.score",
+        "formula.地区",
+        "formula.话题",
+        "formula.平台",
+        "note.format",
+        "note.angle",
+        "note.heat_summary",
+        "note.primary_url"
+      ],
+      "sort": [
+        {
+          "property": "note.latest_date",
+          "direction": "DESC"
+        },
+        {
+          "property": "note.score",
+          "direction": "DESC"
+        }
+      ],
+      "columnSize": {
+        "note.status": 70,
+        "note.score": 64,
+        "formula.地区": 74,
+        "formula.话题": 260,
+        "formula.平台": 95,
+        "note.format": 112,
+        "note.angle": 290,
+        "note.heat_summary": 170,
+        "note.primary_url": 170
+      }
+    },
+    {
+      "type": "table",
+      "name": "🌍 全球信息差",
+      "filters": {
+        "and": [
+          "note.risk != \"高\"",
+          "note.format != \"不建议做\""
+        ],
+        "or": [
+          "note.region == \"全球\"",
+          "note.region == \"国内外\""
+        ]
+      },
+      "order": [
+        "note.status",
+        "note.score",
+        "formula.话题",
+        "note.title_orig",
+        "formula.平台",
+        "note.format",
+        "note.angle",
+        "note.primary_url"
+      ],
+      "sort": [
+        {
+          "property": "note.latest_date",
+          "direction": "DESC"
+        },
+        {
+          "property": "note.score",
+          "direction": "DESC"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "跨平台热点",
+      "filters": {
+        "and": [
+          "note.platform_count >= 2"
+        ]
+      },
+      "order": [
+        "note.status",
+        "note.score",
+        "formula.地区",
+        "formula.话题",
+        "formula.平台",
+        "note.risk",
+        "note.angle",
+        "formula.最近",
+        "note.primary_url"
+      ],
+      "sort": [
+        {
+          "property": "note.last_seen",
+          "direction": "DESC"
+        },
+        {
+          "property": "note.score",
+          "direction": "DESC"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "想做与制作中",
+      "filters": {
+        "or": [
+          "note.status == \"想做\"",
+          "note.status == \"写稿中\"",
+          "note.status == \"已做\""
+        ]
+      },
+      "order": [
+        "note.status",
+        "note.score",
+        "formula.地区",
+        "formula.话题",
+        "note.format",
+        "note.angle",
+        "note.primary_url",
+        "formula.最近"
+      ],
+      "sort": [
+        {
+          "property": "note.last_seen",
+          "direction": "DESC"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "全部条目",
+      "order": [
+        "formula.最近",
+        "note.latest_slot",
+        "formula.地区",
+        "note.status",
+        "note.score",
+        "formula.等级",
+        "formula.话题",
+        "formula.平台",
+        "note.format",
+        "note.risk",
+        "note.angle"
+      ],
+      "sort": [
+        {
+          "property": "note.last_seen",
+          "direction": "DESC"
+        },
+        {
+          "property": "note.score",
+          "direction": "DESC"
+        }
+      ]
+    }
+  ]
+}

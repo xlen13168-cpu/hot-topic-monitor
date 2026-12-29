@@ -1,0 +1,189 @@
+{
+ "generated_at": "2026-12-29T14:46:08+08:00",
+ "obsidian_note": "obsidian_out/2026-12-29-晚报-热点选题单.md",
+ "obsidian_base": {
+  "selected": 24,
+  "created": 24,
+  "updated": 0
+ },
+ "dashboard": {
+  "html_file": "看板.html",
+  "runs": 4
+ },
+ "brief_file": "data/latest_brief.txt",
+ "local_copy": "data/2026-12-29/选题单_1446.md",
+ "stats": {
+  "total": 246,
+  "douyin": 50,
+  "bilibili": 80,
+  "zhihu": 30,
+  "x": 15,
+  "hackernews": 30,
+  "github": 11,
+  "producthunt": 20,
+  "googletrends": 10
+ },
+ "topics": 243,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 10/10 条，复用缓存 76 条，1141 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，15321 tok（国内 20 + 全球 20）｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "errors": [
+  "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
+ ],
+ "top": [
+  {
+   "score": 76.0,
+   "region": "global",
+   "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
+   "title_orig": "0x0funky/agent-sprite-forge",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "实测演示一句话生成复古2D游戏，展示AI Agent在游戏资产生成上的工业化潜力",
+   "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+   "score": 75.0,
+   "region": "cn",
+   "title": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
+   "title_orig": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从OpenRouter平台属性解析调用量暴涨背后的开发者生态与落地真相",
+   "url": "https://www.zhihu.com/question/2120922892573660117"
+  },
+  {
+   "score": 73.0,
+   "region": "cn",
+   "title": "Kimi首个Flash模型正式上线",
+   "title_orig": "Kimi首个Flash模型正式上线",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "对比Kimi Flash与竞品在响应速度及调用成本上的差异",
+   "url": "https://search.bilibili.com/all?keyword=Kimi%E9%A6%96%E4%B8%AAFlash%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF"
+  },
+  {
+   "score": 70.0,
+   "region": "global",
+   "title": "是时候戒掉 Claude 了",
+   "title_orig": "Time to DeClaude",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "剖析工程师群体从拥抱AI到警惕工具依赖与思维退化的心路历程",
+   "url": "https://de-claude.net/"
+  },
+  {
+   "score": 69.3,
+   "region": "global",
+   "title": "检查你的电脑是否运行了 Claude 桌面版的隐藏设备检查",
+   "title_orig": "Check if Claude Desktop's hidden device check ran on your computer",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "实测反编译排查Claude桌面端后台扫描代码，解答国内封号与隐私泄露疑虑",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  {
+   "score": 68.8,
+   "region": "cn",
+   "title": "AI用49秒接管电脑是什么水平",
+   "title_orig": "AI用49秒接管电脑是什么水平",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解OS-Agent的底层逻辑：从屏幕识别到自动化操作的商业化瓶颈",
+   "url": "https://search.bilibili.com/all?keyword=AI%E7%94%A849%E7%A7%92%E6%8E%A5%E7%AE%A1%E7%94%B5%E8%84%91%E6%98%AF%E4%BB%80%E4%B9%88%E6%B0%B4%E5%B9%B3"
+  },
+  {
+   "score": 67.0,
+   "region": "global",
+   "title": "深度求索工程师的思维方式",
+   "title_orig": "The Mind of a DeepSeek Engineer",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "海外极客如何看待DeepSeek？解析开源黑马工程师的底层思维模式",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+  },
+  {
+   "score": 64.7,
+   "region": "global",
+   "title": "Horizon：个人 AI 新闻雷达",
+   "title_orig": "Thysrael/Horizon",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "介绍如何利用AI Agent搭建个性化情报库，解决创作者的信息过载焦虑",
+   "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+   "score": 64.2,
+   "region": "global",
+   "title": "Agentic Commerce 的世界模型",
+   "title_orig": "World Model for Agentic Commerce",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "解析Agentic Commerce趋势：AI代理如何颠覆传统电商QA与端到端测试",
+   "url": "https://www.producthunt.com/products/gordon-world-model"
+  },
+  {
+   "score": 63.0,
+   "region": "cn",
+   "title": "工作十年，我的新同行刚上小学！？",
+   "title_orig": "工作十年，我的新同行刚上小学！？",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从“小学生同行”现象反思低代码/AI赋能下的编程教育与工程师壁垒",
+   "url": "https://www.bilibili.com/video/BV1mg2cz7E19"
+  },
+  {
+   "score": 63.0,
+   "region": "global",
+   "title": "AI Engineering from Scratch：从零开始的 AI 工程课程",
+   "title_orig": "AI Engineering from Scratch",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "图文轮播",
+   "risk": "低",
+   "angle": "梳理优质系统化AI学习路径，为技术与非技术开发者筛选核心知识大纲",
+   "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+  },
+  {
+   "score": 62.7,
+   "region": "global",
+   "title": "每一次“失控AI”事件都是被提示词诱导出来的",
+   "title_orig": "Every \"rogue AI\" incident was prompted to go rogue",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解越狱背后的提示词工程逻辑，用底层机理解密所谓AI失控的真相",
+   "url": "https://emeraldbook.org/news/dec-2526-2/"
+  }
+ ]
+}
