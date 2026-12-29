@@ -1,0 +1,189 @@
+{
+ "generated_at": "2026-12-29T16:10:46+08:00",
+ "obsidian_note": "obsidian_out/2026-12-29-晚报-热点选题单.md",
+ "obsidian_base": {
+  "selected": 23,
+  "created": 10,
+  "updated": 13
+ },
+ "dashboard": {
+  "html_file": "看板.html",
+  "runs": 5
+ },
+ "brief_file": "data/latest_brief.txt",
+ "local_copy": "data/2026-12-29/选题单_1610.md",
+ "stats": {
+  "total": 246,
+  "douyin": 50,
+  "bilibili": 80,
+  "zhihu": 30,
+  "x": 15,
+  "hackernews": 30,
+  "github": 11,
+  "producthunt": 20,
+  "googletrends": 10
+ },
+ "topics": 239,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 20/20 条，复用缓存 66 条，1811 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，15716 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 12 张演示图，12011 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "errors": [
+  "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
+ ],
+ "top": [
+  {
+   "score": 77.0,
+   "region": "global",
+   "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
+   "title_orig": "0x0funky/agent-sprite-forge",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "演示 AI Agent 从一句话需求直接生成 2D 像素游戏资产的落地能力",
+   "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+   "score": 75.0,
+   "region": "global",
+   "title": "是时候戒掉 Claude 了",
+   "title_orig": "Time to DeClaude",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "解析海外工程师为什么开始警惕大模型编程依赖与厂商绑定",
+   "url": "https://de-claude.net/"
+  },
+  {
+   "score": 72.0,
+   "region": "cn",
+   "title": "103款大模型年度评选",
+   "title_orig": "103款大模型年度评选",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从上百款模型的综合评测看大模型技术格局演化与梯队分化",
+   "url": "https://search.bilibili.com/all?keyword=103%E6%AC%BE%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E5%BA%A6%E8%AF%84%E9%80%89"
+  },
+  {
+   "score": 69.8,
+   "region": "cn",
+   "title": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
+   "title_orig": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "理性看OpenRouter数据：国产大模型真的赢下全球API市场了吗？样本偏差与低价效应拆解",
+   "url": "https://www.zhihu.com/question/2120922892573660117"
+  },
+  {
+   "score": 69.0,
+   "region": "global",
+   "title": "深度求索工程师的思维方式",
+   "title_orig": "The Mind of a DeepSeek Engineer",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "海外极客视角看 DeepSeek：中国顶尖大模型团队的工程美学与底层逻辑",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+  },
+  {
+   "score": 66.5,
+   "region": "global",
+   "title": "Agentic Commerce 的世界模型",
+   "title_orig": "World Model for Agentic Commerce",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "解析 AI Agent 如何从对话助手切入电商端到端自动化质检与测试",
+   "url": "https://www.producthunt.com/products/gordon-world-model"
+  },
+  {
+   "score": 65.7,
+   "region": "global",
+   "title": "Horizon：个人 AI 新闻雷达",
+   "title_orig": "Thysrael/Horizon",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "讲解如何用轻量 AI Agent 重构个人信息流与对抗低质噪音",
+   "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+   "score": 63.0,
+   "region": "global",
+   "title": "AI Engineering from Scratch：从零开始的 AI 工程课程",
+   "title_orig": "AI Engineering from Scratch",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "拆解海外高赞 AI 工程全景路线图，为AI开发者提供自学参考",
+   "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+  },
+  {
+   "score": 62.9,
+   "region": "global",
+   "title": "warp：GPU 加速的 Python 框架",
+   "title_orig": "NVIDIA/warp",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "展现英伟达如何通过软硬件结合垄断具身智能与机器人仿真开发基底",
+   "url": "https://github.com/NVIDIA/warp"
+  },
+  {
+   "score": 61.5,
+   "region": "global",
+   "title": "每一次“失控AI”事件都是被提示词诱导出来的",
+   "title_orig": "Every \"rogue AI\" incident was prompted to go rogue",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解神话背后的提示词套路：所谓AI失控只是被人类‘下套’的概率游戏。",
+   "url": "https://emeraldbook.org/news/dec-2526-2/"
+  },
+  {
+   "score": 60.0,
+   "region": "global",
+   "title": "AI Visibility by Screpy：追踪品牌在 ChatGPT、Gemini 等 AI 回答中的表现",
+   "title_orig": "AI Visibility by Screpy",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从SEO转向GEO：AI搜索时代，品牌和创作者该如何追踪自己的曝光量？",
+   "url": "https://www.producthunt.com/products/screpy"
+  },
+  {
+   "score": 59.5,
+   "region": "cn",
+   "title": "致 成 为 神 人 的 你",
+   "title_orig": "致 成 为 神 人 的 你",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "实测可灵4.5生成完整MV：AI视频的镜头一致性与分镜叙事现在到了什么水平？",
+   "url": "https://www.bilibili.com/video/BV11u1fzgE7j"
+  }
+ ]
+}

@@ -546,5 +546,85 @@
  "googletrends|ralph fiennes": {
   "zh": "拉尔夫·费因斯超越伏地魔的经典反派角色回归 Netflix",
   "ctx": "演员拉尔夫·费因斯的另一部高分反派作品重新上架流媒体。"
+ },
+ "x|lions": {
+  "zh": "狮子",
+  "ctx": ""
+ },
+ "x|rudy": {
+  "zh": "鲁迪",
+  "ctx": ""
+ },
+ "x|forever young": {
+  "zh": "永远年轻",
+  "ctx": ""
+ },
+ "x|#dragula": {
+  "zh": "#Dragula#",
+  "ctx": ""
+ },
+ "hackernews|show hn: gpucc – a c compiler that runs on the gpu": {
+  "zh": "gpucc：一个直接在 GPU 上运行的 C 语言编译器",
+  "ctx": "Show HN 项目：可在 GPU 上高效运行的 C 语言编译器。"
+ },
+ "hackernews|espc386: an esp32-powered pc emulator": {
+  "zh": "ESPC386：搭载 ESP32 芯片的复古 PC 模拟器",
+  "ctx": "Show HN 项目：利用 ESP32 运行的个人电脑模拟器。"
+ },
+ "hackernews|32silicon – run 32-bit mac apps on apple silicon without rosetta": {
+  "zh": "32Silicon：无需 Rosetta 即可在 Apple Silicon 上运行 32 位 Mac 应用",
+  "ctx": "Show HN 项目：让苹果芯片原生运行老旧 32 位软件的工具。"
+ },
+ "hackernews|building a joyful and extensive font-testing machine": {
+  "zh": "打造一台有趣且功能全面的字体测试机",
+  "ctx": "HN 热门讨论：关于构建全面字体测试设备的技术分享。"
+ },
+ "producthunt|doppio|meeting notes that keep up when people switch languages": {
+  "zh": "Doppio：能在人们切换语言时实时跟上的会议记录工具",
+  "ctx": "Product Hunt 新品：支持多语言无缝切换的智能会议纪要工具。"
+ },
+ "producthunt|be outside|outdoor trips planned by ai, built for your whole group": {
+  "zh": "Be Outside：由 AI 驱动、专为团队量身定制的户外旅行规划应用",
+  "ctx": "Product Hunt 新品：通过 AI 为集体出行定制路线的旅游应用。"
+ },
+ "googletrends|sofia vergara": {
+  "zh": "索菲娅·维加拉与佐伊·达奇的时尚穿搭引发关注",
+  "ctx": "索菲娅·维加拉的露背碎花长裙与佐伊·达奇的小黑裙成为热点。"
+ },
+ "googletrends|mlb lockout": {
+  "zh": "阿卜杜勒·埃尔赛义德对塔里克·斯库巴离开老虎队感到难过",
+  "ctx": "围绕 MLB 停摆及球星转会引发的讨论。"
+ },
+ "googletrends|mark ruffalo": {
+  "zh": "以奥尔巴尼为创作灵感的知名小说家威廉·肯尼迪逝世，享年98岁",
+  "ctx": "美国著名作家威廉·肯尼迪离世引发网友缅怀。"
+ },
+ "googletrends|ali larter": {
+  "zh": "《国土之地》第三季什么时候开播？最新上映日期更新",
+  "ctx": "热门剧集《Landman》第三季播出时间备受剧迷关注。"
+ },
+ "googletrends|blue": {
+  "zh": "运营14年的 Blue Star Donuts 关闭波特兰所有四家门店",
+  "ctx": "知名甜甜圈品牌 Blue Star Donuts 宣布关闭波特兰分店。"
+ },
+ "googletrends|sf weather": {
+  "zh": "旧金山天气：湾区全境生效洪水警报，内华达山脉发布暴风雪预警",
+  "ctx": "北加州遭遇严重风暴天气，气象部门发布多项预警。"
+ },
+ "googletrends|tom felton": {
+  "zh": "马尔福在 HBO《哈利·波特》剧集中迎来时尚新造型",
+  "ctx": "HBO 版《哈利·波特》剧集中德拉科·马尔福的形象引发热议。"
+ },
+ "googletrends|el chapo": {
+  "zh": "凯特·德尔·卡斯蒂略在赢得“矮子”古斯曼案裁决后继续为自己辩护",
+  "ctx": "墨西哥大毒枭“矮子”古斯曼相关案件的后续法律进展。"
+ },
+ "googletrends|2026 movies": {
+  "zh": "2026年最佳恐怖电影盘点",
+  "ctx": "影迷对 2026 年即将上映或热门恐怖片的搜索热潮。"
+ },
+ "googletrends|la weather": {
+  "zh": "加州本周迎来暴雨、降雪和大风天气",
+  "ctx": "加利福尼亚州遭遇新一轮恶劣天气袭击。"
  }
 }
