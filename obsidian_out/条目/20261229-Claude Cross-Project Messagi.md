@@ -1,43 +1,44 @@
 ---
 topic_id: "ph_claude"
-title: "Claude Cross-Project Messaging"
-title_orig: ""
+title: "Claude Saved Logins：让 Claude 帮你登录网站并持续工作"
+title_orig: "Claude Saved Logins"
 region: "全球"
 status: "待看"
-score: 57.0
-rule_score: 28.0
-video_score: 29
+score: 61.0
+rule_score: 40.0
+video_score: 31
 platforms: ["PH"]
 platform_count: 1
-heat_summary: "PH #5 · 169 票"
-format: "图文轮播"
-risk: "低"
-angle: "拆解打破Claude项目孤岛的实用插件，探索更复杂的AI知识库串联工作流"
-title_idea: "Claude项目间无法互通？这个新工具打破了上下文隔离"
+heat_summary: "PH #1 · 184 票"
+format: "60秒竖屏快讯"
+risk: "中"
+angle: "从AI代理接管日常网页操作切入，兼顾效率跃升与隐私凭证安全风险"
+title_idea: "把网站账号交给Claude打理？自动登录工具上线"
 primary_url: "https://www.producthunt.com/products/claude"
 first_seen: 2026-12-29
-last_seen: "2026-12-29T14:46:08+08:00"
-latest_date: 2026-12-29
-latest_slot: "晚报"
+last_seen: "2026-12-30T01:38:35+08:00"
+latest_date: 2026-12-30
+latest_slot: "早报"
 tags: [选题卡片, 热点监控]
 ---
 
-# Claude Cross-Project Messaging
+# Claude Saved Logins：让 Claude 帮你登录网站并持续工作
 
-> **总分 57.0** ｜全球｜PH｜PH #5 · 169 票｜建议形式：**图文轮播**｜风险：**低**（普通生产力插件/工具，无风险。）
+> **总分 61.0** ｜全球｜PH｜PH #1 · 184 票｜建议形式：**60秒竖屏快讯**｜风险：**中**（涉及账号密码托管与代理操作，存在一定的数据隐私与安全争议。）
 
-- **背景说明**：让不同 Claude 项目之间互相通信
-- **是什么**：Product Hunt上线的新工具，支持让用户在不同Claude Projects之间互相通信跨项目协作。
-- **切入角度**：拆解打破Claude项目孤岛的实用插件，探索更复杂的AI知识库串联工作流
-- **候选标题**：Claude项目间无法互通？这个新工具打破了上下文隔离
-- **打分理由**：属于细分垂直生产力增强工具，体量支撑不起3分钟视频，更适合作为实用技巧图文推荐。
-- **得分构成**：热度 20.0，跨平台 0，赛道 8，视频适配 29，风险扣分 0｜命中赛道词：Claude
-- **AI 分项**：画面素材 6/10 · 解读空间 6/10 · 受众传播 6/10 · 账号契合 8/10 · 时效 3/5
+- **原文标题**：Claude Saved Logins
+- **背景说明**：允许 AI 助手安全管理网页凭证并代劳日常交互的效率工具。
+- **是什么**：Product Hunt新工具Claude Saved Logins支持AI管理网站凭证以代表用户完成自动化网页任务。
+- **切入角度**：从AI代理接管日常网页操作切入，兼顾效率跃升与隐私凭证安全风险
+- **候选标题**：把网站账号交给Claude打理？自动登录工具上线
+- **打分理由**：Agent落地实用案例，直观展示AI替人办事的演进方向，适合轻快科技资讯。
+- **得分构成**：热度 25.0，跨平台 0，赛道 15，视频适配 31，风险扣分 -10｜命中赛道词：AI、Claude、工作、效率
+- **AI 分项**：画面素材 7/10 · 解读空间 7/10 · 受众传播 7/10 · 账号契合 8/10 · 时效 2/5
 
 ## 来源链接
 
-- [PH今日新品 #5](https://www.producthunt.com/products/claude) Claude Cross-Project Messaging｜169 票
-  > Let your Claude projects talk to each other
+- [PH今日新品 #1](https://www.producthunt.com/products/claude) Claude Saved Logins｜184 票
+  > Let Claude sign in to websites and keep working for you
 
 ## 我的脚本 / 选题笔记
 

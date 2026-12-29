@@ -626,5 +626,301 @@
  "googletrends|la weather": {
   "zh": "加州本周迎来暴雨、降雪和大风天气",
   "ctx": "加利福尼亚州遭遇新一轮恶劣天气袭击。"
+ },
+ "x|#happybirthdaytaehyung": {
+  "zh": "泰亨生日快乐",
+  "ctx": "X平台关于防弹少年团成员金泰亨生日的热门标签"
+ },
+ "x|jameis winston": {
+  "zh": "杰米斯·温斯顿",
+  "ctx": "美职足NFL球员相关热点讨论"
+ },
+ "x|taco tuesday": {
+  "zh": "塔可星期二",
+  "ctx": "美国流行饮食文化与商业商标权相关热议"
+ },
+ "x|good tuesday": {
+  "zh": "美好的星期二",
+  "ctx": ""
+ },
+ "x|#poptartsbowl": {
+  "zh": "波普塔茨碗美式橄榄球赛",
+  "ctx": "美国大学美式橄榄球联赛杯赛相关话题"
+ },
+ "x|mike waltz": {
+  "zh": "迈克·沃尔茨",
+  "ctx": "美国政治人物相关新闻讨论"
+ },
+ "x|clemson": {
+  "zh": "克莱姆森大学",
+  "ctx": "美国高校体育赛事相关热点"
+ },
+ "x|usa today": {
+  "zh": "今日美国",
+  "ctx": "美国主流媒体相关报道热搜"
+ },
+ "x|publix": {
+  "zh": "Publix超市",
+  "ctx": "美国大型连锁超市相关热门话题"
+ },
+ "x|minchey": {
+  "zh": "明奇",
+  "ctx": ""
+ },
+ "x|tuesday of 2026": {
+  "zh": "2026年的星期二",
+  "ctx": ""
+ },
+ "x|desean bishop": {
+  "zh": "德肖恩·毕晓普",
+  "ctx": ""
+ },
+ "x|ninja storm": {
+  "zh": "忍者风暴",
+  "ctx": ""
+ },
+ "x|bosh": {
+  "zh": "波什",
+  "ctx": ""
+ },
+ "x|#sfxjasperflarey": {
+  "zh": "#SFxJASPERFlarey",
+  "ctx": ""
+ },
+ "hackernews|google says attacker copied gemini 4 hydrogen and carbon code": {
+  "zh": "谷歌称攻击者复制了Gemini 4 Hydrogen与Carbon的代码",
+  "ctx": "涉及谷歌AI模型代码安全事件的讨论"
+ },
+ "hackernews|sony updates playstation privacy policy with ai rules users can't opt out of": {
+  "zh": "索尼更新PlayStation隐私政策并强制加入AI规则，用户无法退出",
+  "ctx": "索尼PS平台隐私条款变更引发用户争议"
+ },
+ "hackernews|anthropic removes claude feature that silently scanned your devices": {
+  "zh": "Anthropic下架了静默扫描用户设备的Claude功能",
+  "ctx": "关于Claude隐私安全及功能调整的讨论"
+ },
+ "hackernews|i'm starting to feel like i need a lawyer present when talking to claude": {
+  "zh": "跟Claude对话时，我开始觉得自己需要带个律师了",
+  "ctx": "吐槽AI服务条款和交互体验的幽默讨论"
+ },
+ "hackernews|times the us military tried to shoot down the planet venus": {
+  "zh": "美军试图击落金星的那些历史时刻",
+  "ctx": "盘点冷战时期美国军方离奇误判或实验的历史趣闻"
+ },
+ "hackernews|langlands reciprocity for gl_n over number fields and grand riemann hypothesis": {
+  "zh": "数域上GL_n的朗兰兹纲领与广义黎曼猜想",
+  "ctx": "关于现代数学前沿核心猜想的深入探讨"
+ },
+ "hackernews|marlin-4b, 2.6 gb model beating mistral 24b and gemma 12b at 115t/s": {
+  "zh": "Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B",
+  "ctx": "轻量级高性能开源大模型评测引发关注"
+ },
+ "hackernews|be careful, you cannot trust vibe coded projects even if they are open source": {
+  "zh": "小心，即使是开源的“意念编程”项目也不能盲目信任",
+  "ctx": "探讨由AI完全生成的开源代码存在的潜在安全隐患"
+ },
+ "hackernews|taming reward seeking in inkling 2 small and mini": {
+  "zh": "在Inkling 2 Small和Mini中驯服奖励追求行为",
+  "ctx": "关于AI模型对齐与强化学习优化的技术探讨"
+ },
+ "hackernews|show hn: kanti tts – 254kb cpu-only, open-source neural tts model": {
+  "zh": "Kanti TTS：仅254KB且纯CPU运行的开源神经文本转语音模型",
+  "ctx": "极小体积的轻量化AI语音合成开源项目"
+ },
+ "hackernews|medical imaging: how x-ray, ct, ultrasound, pet and mri work": {
+  "zh": "医学影像学：X光、CT、超声波、PET和MRI是如何工作的",
+  "ctx": "科普常见现代医学影像诊断技术的原理"
+ },
+ "hackernews|rebios: get legacy bios back on uefi-only systems": {
+  "zh": "ReBIOS：在纯UEFI系统上找回传统的BIOS",
+  "ctx": "帮助现代电脑恢复传统BIOS支持的技术工具项目"
+ },
+ "hackernews|what is \"glistening summit\"? evidence of more fingerprinting inside claude": {
+  "zh": "什么是“闪耀峰会”？Claude内部存在更多指纹识别机制的证据",
+  "ctx": "关于AI对话服务隐蔽用户追踪和提示词测试的讨论"
+ },
+ "hackernews|1700 rave tapes uploaded to the internet archive": {
+  "zh": "1700盘锐舞派对录音带被上传至互联网档案馆",
+  "ctx": "数字档案爱好者抢救并分享早期电音派对历史录音"
+ },
+ "hackernews|brides-to-be eye 5-carat diamonds for under $5k as lab-grown prices plunge 30%": {
+  "zh": "培育钻石价格暴跌30%，准新娘们开始盯上5000美元以下的5克拉钻戒",
+  "ctx": "人工培育钻石市场价格持续走低引发消费趋势变化"
+ },
+ "hackernews|pocketnt: run windows on arm64 programs natively on android": {
+  "zh": "PocketNT：在安卓设备上原生运行Windows ARM64程序",
+  "ctx": "允许Android手机原生运行Windows ARM应用的开源工具"
+ },
+ "hackernews|building language models from scratch [video]": {
+  "zh": "从零开始构建语言模型（视频教程）",
+  "ctx": "带你亲手实现大语言模型底层的技术教学视频"
+ },
+ "hackernews|europe's electricity, live": {
+  "zh": "欧洲实时电力数据监控",
+  "ctx": "展示欧洲电网实时负荷与发电构成的可视化平台"
+ },
+ "hackernews|the accidental fedora packager: how one ssh agent turned into twenty packages": {
+  "zh": "偶然成为Fedora打包者：一个SSH Agent如何变成了二十个软件包",
+  "ctx": "开发者分享自己维护Linux发行版软件包的意外经历"
+ },
+ "hackernews|counting large numbers of events in small floating point registers": {
+  "zh": "如何在小型浮点寄存器中对大量事件进行计数",
+  "ctx": "底层计算机科学与高性能算法优化探讨"
+ },
+ "hackernews|f/oss comics #18: the birth of 386bsd": {
+  "zh": "开源漫画 #18：386BSD 的诞生",
+  "ctx": "回顾历史开源系统和早期 Unix 衍生版的发展故事。"
+ },
+ "hackernews|i put a 2048 game in front of fake admin routes; bots play it": {
+  "zh": "我在假后台路径里放了个 2048 游戏，结果机器人玩得挺开心",
+  "ctx": "作者通过在诱饵路径中放置小游戏来观察和拦截网络爬虫与恶意扫描器。"
+ },
+ "hackernews|niels provos on bcrypt, honeypots, ai agents, and imagining how things go wrong": {
+  "zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理及对错误的想象",
+  "ctx": "网络安全专家探讨密码学、安全防御与人工智能的未来。"
+ },
+ "github|shinyobjectz/raea|render anything engine: tell your ai what to make. videos, motion graphics, 3d a": {
+  "zh": "shinyobjectz/raea：用 React 和 TypeScript 在本地 GPU 渲染视频、3D 和游戏",
+  "ctx": "一个通过自然语言指示 AI 生成各类图形渲染的开源项目。"
+ },
+ "github|infiniflow/ragflow|ragflow is an agent-native database: a retrieval-augmented generation (rag) engi": {
+  "zh": "infiniflow/ragflow：演变为上下文基础设施的代理原生 RAG 引擎",
+  "ctx": "旨在帮助企业构建强大知识库检索与生成能力的开源数据库。"
+ },
+ "github|mattpocock/skills|skills for real engineers. straight from my .agents directory.": {
+  "zh": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
+  "ctx": "由知名开发者整理的用于提升 AI 编码助手表现的实用配置。"
+ },
+ "github|pbakaus/impeccable|the design vocabulary for your coding agent. steer with polish and bolder, revie": {
+  "zh": "pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库",
+  "ctx": "用于在 AI 编写代码时进行严格审查和防范垃圾代码的开源工具。"
+ },
+ "github|heyputer/everything|we're rebuilding and open-sourcing the world’s software from scratch.": {
+  "zh": "HeyPuter/everything：从零开始重建和开源世界软件",
+  "ctx": "雄心勃勃的开源项目，致力于重构各类基础软件工具。"
+ },
+ "github|nousresearch/hermes-agent|the agent that grows with you": {
+  "zh": "NousResearch/hermes-agent：与你共同成长的 AI 代理",
+  "ctx": "面向开发者的高度可定制且能自我进化的开源代理框架。"
+ },
+ "producthunt|claude saved logins|let claude sign in to websites and keep working for you": {
+  "zh": "Claude Saved Logins：让 Claude 帮你登录网站并持续工作",
+  "ctx": "允许 AI 助手安全管理网页凭证并代劳日常交互的效率工具。"
+ },
+ "producthunt|mito upload your existing labs|upload your last labs, get a cheaper retest plan": {
+  "zh": "Mito Upload Your Existing Labs：上传过往化验单，获取更省钱的复测方案",
+  "ctx": "帮助用户分析医疗检测报告并寻找经济替代方案的健康应用。"
+ },
+ "producthunt|cloudy|only 567 kb – cloudflare workers in your mac menu bar": {
+  "zh": "Cloudy：仅 567 KB，在 Mac 菜单栏中运行 Cloudflare Workers",
+  "ctx": "轻量级的 Mac 菜单栏边缘计算开发工具。"
+ },
+ "producthunt|nvidia open computer agent (noca)|open-source ai agent for secure computer automation": {
+  "zh": "NVIDIA Open Computer Agent (NOCA)：用于安全电脑自动化的开源 AI 代理",
+  "ctx": "英伟达推出的旨在实现安全桌面自动操作的开源项目。"
+ },
+ "producthunt|perplexity guardian 1 decider|a fast security model that scores threats in one pass": {
+  "zh": "Perplexity Guardian 1 Decider：一步评估威胁的高速安全模型",
+  "ctx": "专为快速识别和打分网络安全威胁而设计的高效模型。"
+ },
+ "producthunt|wee woo|a security guard for your macbook": {
+  "zh": "Wee Woo：专为你的 MacBook 设计的安全卫士",
+  "ctx": "保护苹果笔记本电脑免受物理盗窃或未经授权访问的监控应用。"
+ },
+ "producthunt|vessel|the fastest react framework": {
+  "zh": "Vessel：运行速度极快的 React 框架",
+  "ctx": "针对现代前端开发优化的轻量、高性能 Web 框架。"
+ },
+ "producthunt|invofox field provenance|see where every extracted value came from": {
+  "zh": "Invofox Field Provenance：追踪发票中每个提取字段的来源",
+  "ctx": "帮助财务人员可视化验证结构化数据准确性的单据解析工具。"
+ },
+ "producthunt|trinkets|tiny animated svg illustrations": {
+  "zh": "Trinkets：微型动画 SVG 插图库",
+  "ctx": "为网页和应用设计准备的高品质轻量动态矢量图集合。"
+ },
+ "producthunt|dinghy chat|simple, open-source alternative to crisp and intercom": {
+  "zh": "Dinghy Chat：简单开源的 Crisp 与 Intercom 替代品",
+  "ctx": "面向独立开发者和中小企业的自托管在线客服聊天系统。"
+ },
+ "producthunt|stint browser|a headless browser in rust for scripts, crawlers and agents": {
+  "zh": "Stint Browser：专为脚本、爬虫和 AI 代理打造的 Rust 无头浏览器",
+  "ctx": "使用 Rust 编写的高性能自动化网页抓取与交互浏览器核心。"
+ },
+ "producthunt|neuralis|self-hosted ai operating system for your team and agents": {
+  "zh": "Neuralis：为团队和 AI 代理打造的自托管操作系统",
+  "ctx": "整合多人协作与多智能体任务调度的私有化 AI 平台。"
+ },
+ "producthunt|roque|one workspace and shared memory for all your ai agents": {
+  "zh": "Roque：集中管理所有 AI 代理的工作区与共享内存",
+  "ctx": "打破多智能体孤岛、提供统一上下文记忆的协作空间。"
+ },
+ "producthunt|resaved|every post you saved. one library on your mac": {
+  "zh": "Resaved：将你保存的所有网络帖子汇聚到 Mac 上的一个库",
+  "ctx": "聚合管理社交媒体与网页稍后阅读内容的本地客户端。"
+ },
+ "producthunt|step code|stepfun’s coding agent for long-running tasks": {
+  "zh": "Step Code：阶跃星辰专为长时间复杂任务打造的编码代理",
+  "ctx": "能够自主处理大型软件工程和持续性编程任务的 AI 工具。"
+ },
+ "producthunt|tinyasr by telegram|offline speech to text in 75 languages, about 35 mb a model": {
+  "zh": "TinyASR by Telegram：支持 75 种语言的离线语音转文字，每模型约 35 MB",
+  "ctx": "由 Telegram 开发的高效轻量端侧语音识别引擎。"
+ },
+ "producthunt|poolside desktop assistant|run multiple coding agents on macos": {
+  "zh": "Poolside Desktop Assistant：在 macOS 上同时运行多个编程代理",
+  "ctx": "允许开发者在 Mac 电脑本地并行调度多个 AI 程序员的客户端。"
+ },
+ "producthunt|andromedus|the open-source realtime database for typescript": {
+  "zh": "Andromedus：专为 TypeScript 打造的开源实时数据库",
+  "ctx": "面向现代全栈开发、具备实时同步能力的轻量数据库。"
+ },
+ "producthunt|geulsoe|a typewriter diary for 2027 that never leaves your pc": {
+  "zh": "Geulsoe：绝不离开电脑的 2027 打字机日记本",
+  "ctx": "强调绝对隐私、采用复古打字机交互体验的本地日记应用。"
+ },
+ "producthunt|jife|live english subtitles for japanese tv, on your google tv": {
+  "zh": "Jife：在谷歌电视上为日本电视节目提供实时英文硬字幕",
+  "ctx": "为海外电视观众提供流媒体实时翻译与字幕叠加的投屏工具。"
+ },
+ "googletrends|ken anderson": {
+  "zh": "肯·安德森等人入围美式橄榄球名人堂最终候选名单",
+  "ctx": "NFL 名人堂公布新一届球员及教练最终候选人。"
+ },
+ "googletrends|wrexham vs blackburn rovers": {
+  "zh": "雷克瑟姆对阵布莱克本流浪者：英冠联赛数据与交锋记录",
+  "ctx": "英格兰足球冠军联赛两支球队的赛前焦点数据分析。"
+ },
+ "googletrends|george kittle on kyle shanahan": {
+  "zh": "乔治·基特尔谈论基尔·沙纳汉：49人队球星妻子批评输给酋长队的裁判判罚",
+  "ctx": "NFL 比赛引发的关于裁判尺度与球队失利的热议话题。"
+ },
+ "googletrends|virginia vs clemson": {
+  "zh": "排名第 7 的弗吉尼亚大学在克莱姆森开启 ACC 赛季征程",
+  "ctx": "NCAA 大学美式橄榄球或篮球联赛的焦点赛事前瞻。"
+ },
+ "googletrends|trump administration electricity grid orders": {
+  "zh": "特朗普政府电网行政令：美国能源部外国电网设备草案避免一刀切但缺乏细节",
+  "ctx": "美国针对关键能源基础设施供应链安全的新政策动向。"
+ },
+ "googletrends|nba trade ideas kyrie irving": {
+  "zh": "关于凯里·欧文的全新重磅 NBA 交易设想",
+  "ctx": "体育媒体与球迷热议的关于球星欧文的潜在转会流言。"
+ },
+ "googletrends|raúl castro": {
+  "zh": "劳尔·卡斯特罗传出健康与安全传闻",
+  "ctx": "劳尔·卡斯特罗指示家属：若美国试图活捉他则将其了结"
+ },
+ "googletrends|bowl game schedule": {
+  "zh": "大学橄榄球季后赛赛程与看点",
+  "ctx": "涵盖CFP四分之一决赛分差、海斯曼奖决赛选手及比赛前瞻"
+ },
+ "googletrends|rachael ray": {
+  "zh": "雷切尔·雷回应粉丝热议情绪激动",
+  "ctx": "雷切尔·雷回答粉丝持续追问的问题时忍不住落泪"
+ },
+ "googletrends|harry potter series actor recast": {
+  "zh": "《哈利·波特》剧版重塑角色引发热议",
+  "ctx": "尽管原演员表现惊艳，观众仍对确认换角感到惋惜"
  }
 }
