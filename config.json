@@ -49,5 +49,6 @@
     "googletrends": 20
   },
   "report_top_n": 15,
-  "card_top_n": 24
+  "card_top_n": 24,
+  "deep_top_n": 16
 }

@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 import views  # noqa: E402
+import enricher  # noqa: E402
 
 TZ = timezone(timedelta(hours=8))
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -941,6 +942,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-llm", action="store_true")
     ap.add_argument("--no-translate", action="store_true")
+    ap.add_argument("--no-deep", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--cloud", action="store_true", help="云端模式：启用 Reddit/Google Trends 并输出 docs/index.html 供 GitHub Pages")
     ap.add_argument("--rebuild-views", action="store_true", help="用最近一次保存的 topics 数据重建日报、Obsidian 看板和本地网页看板")
@@ -1049,7 +1051,18 @@ def main() -> int:
     for tp in topics:
         final_score(tp)
 
-    status_line = f"{trans_status}｜{llm_status}"
+    deep_status = ""
+    if lc.get("enabled") and not args.no_llm and not args.no_deep:
+        try:
+            deep_status = enricher.enrich_top_topics(
+                topics, lc, call_llm_json, get_text, get_json,
+                proxy=proxy, top_n=int(cfg.get("deep_top_n", 16)),
+            )
+        except Exception as e:  # noqa: BLE001
+            deep_status = f"深度速读失败：{e}"
+
+    status_parts = [trans_status, llm_status] + ([deep_status] if deep_status else [])
+    status_line = "｜".join(status_parts)
     if errors:
         status_line += "｜⚠️ " + "；".join(errors)
 

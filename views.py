@@ -420,6 +420,32 @@ def _render_card(tp: dict, tid: str, now: datetime, status: str, first_seen: str
             f"- **AI 分项**：画面素材 {L.get('visual', '-')}/10 · 解读空间 {L.get('insight', '-')}/10 · "
             f"受众传播 {L.get('audience', '-')}/10 · 账号契合 {L.get('fit', '-')}/10 · 时效 {L.get('timeliness', '-')}/5"
         )
+    D = tp.get("deep") or {}
+    if D:
+        lines += ["", "## 中文深度速读", ""]
+        if D.get("one_liner"):
+            lines.append(f"> {D['one_liner']}")
+            lines.append("")
+        if D.get("key_points"):
+            lines.append("**核心干货要点**")
+            for pt in D["key_points"]:
+                lines.append(f"- {pt}")
+            lines.append("")
+        if D.get("debates"):
+            lines.append("**评论区 / 行业观点**")
+            for db in D["debates"]:
+                lines.append(f"- {db}")
+            lines.append("")
+        if D.get("hook_3s"):
+            lines.append(f"- **开头 3 秒钩子**：{D['hook_3s']}")
+        if D.get("visual_ideas"):
+            lines.append("- **画面与素材建议**：" + "；".join(D["visual_ideas"]))
+        if D.get("extra_links"):
+            lines.append("- **快捷资料**：" + " · ".join(f"[{x['label']}]({x['url']})" for x in D["extra_links"]))
+        if D.get("media_images"):
+            lines.append("")
+            for im in D["media_images"][:3]:
+                lines.append(f"![{im.get('alt') or '演示图'}]({im['url']})")
     lines += ["", "## 来源链接", ""]
     for it in tp.get("items") or []:
         p = PLATFORM_CN.get(it.get("platform", ""), it.get("platform", ""))
@@ -653,6 +679,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .p-risk-中 { background: var(--amber-soft); color: var(--amber); border-color: #fde68a; }
   .p-risk-高 { background: var(--red-soft); color: var(--red); border-color: #fecaca; }
   .p-rule { background: #f3f4f6; color: #6b7280; }
+  .p-deep { background: #f0fdf4; color: #166534; border-color: #bbf7d0; }
+
+  .deep-card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+  .deep-head { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
+  .deep-one { font-size: 13.5px; font-weight: 600; color: #1e293b; margin-bottom: 8px; line-height: 1.5; }
+  .deep-ul { margin: 4px 0 8px 18px; padding: 0; font-size: 13px; color: #334155; }
+  .deep-ul li { margin-bottom: 4px; }
+  .deep-sub { font-size: 11.5px; font-weight: 600; color: var(--muted); margin: 8px 0 4px; display: flex; justify-content: space-between; align-items: center; }
+  .hook-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 8px 10px; font-size: 13px; color: #92400e; font-weight: 500; }
+  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 8px 0 10px; }
+  .media-thumb { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+  .media-thumb img { width: 100%; height: 130px; object-fit: cover; display: block; }
+  .media-thumb span { display: block; font-size: 11px; color: var(--muted); padding: 4px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .quick-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .qlink { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 7px; border: 1px solid var(--line-strong); background: #fff; font-size: 12px; color: var(--text); text-decoration: none; }
+  .qlink:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); text-decoration: none; }
 
   .col-plat { font-size: 12px; color: var(--muted); }
   .col-plat .heat { margin-top: 3px; font-size: 11.5px; color: var(--subtle); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -912,13 +954,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const L = t.llm;
       const plats = t.platforms.map(p => `<span class="pill p-${p}">${P_CN[p] || p}</span>`).join(" ");
       const regPill = t.region === "global" ? `<span class="pill p-global">🌍 全球</span>` : "";
+      const deepPill = t.deep ? `<span class="pill p-deep">${(t.deep.media_images || []).length ? "🖼 速读+图" : "📖 速读"}</span>` : "";
       const cross = t.platforms.length >= 2 ? `<span class="pill p-cross">跨${t.platforms.length}平台</span>` : "";
       const hits = (t.rule?.track_hits || []).slice(0, 3).map(w => `<span class="pill p-kw">${esc(w)}</span>`).join("");
       const fmtHtml = L
         ? `<span class="pill p-fmt">${esc(L.format)}</span>` + (L.risk && L.risk !== "低" ? `<span class="pill p-risk-${esc(L.risk)}">${esc(L.risk)}风险</span>` : "")
         : `<span class="pill p-rule">仅规则分</span>`;
       const showOrig = t.title_orig && t.title_orig !== t.title;
-      const angle = L?.angle || t.context_zh || t.items?.[0]?.excerpt || "未进入 AI 评估候选，可点右侧查看原链";
+      const angle = t.deep?.one_liner || L?.angle || t.context_zh || t.items?.[0]?.excerpt || "未进入 AI 评估候选，可点右侧查看原链";
       const isSel = t.topic_id === st.selectedId;
       return `<div class="row-wrap">
       <div class="row ${isSel ? "selected" : ""} ${mark === "skip" ? "is-skipped" : ""}" data-id="${esc(t.topic_id)}">
@@ -931,7 +974,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div class="topic-title">${esc(t.title)}</div>
           ${showOrig ? `<div class="topic-orig">${esc(t.title_orig)}</div>` : ""}
           <div class="topic-angle">${esc(angle)}</div>
-          <div class="topic-tags"><span class="mobile-meta">${plats}${fmtHtml}</span>${regPill}${cross}${hits}</div>
+          <div class="topic-tags"><span class="mobile-meta">${plats}${fmtHtml}</span>${deepPill}${regPill}${cross}${hits}</div>
         </div>
         <div class="col-plat">
           <div>${plats}</div>
@@ -978,6 +1021,29 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="src-title">${esc(it.title)}</div>
       ${it.excerpt ? `<div class="src-excerpt">${esc(it.excerpt)}</div>` : ""}
     </div>`).join("");
+    const D = t.deep;
+    const cleanQZh = (t.title || "").split(/[：:（(？?]/)[0].trim().slice(0, 24);
+    const cleanQEn = (t.title_orig || t.title || "").replace(/^[^/]+\//, "").trim().slice(0, 36);
+    const researchLinks = [
+      { label: "搜 B站看别人怎么拍", url: "https://search.bilibili.com/all?keyword=" + encodeURIComponent(cleanQZh) },
+      { label: "搜抖音热度", url: "https://www.douyin.com/search/" + encodeURIComponent(cleanQZh) },
+      { label: "搜 YouTube 演示", url: "https://www.youtube.com/results?search_query=" + encodeURIComponent(t.region === "global" ? cleanQEn : cleanQZh) },
+      { label: "搜 X 一手讨论", url: "https://x.com/search?q=" + encodeURIComponent(t.region === "global" ? cleanQEn : cleanQZh) },
+    ];
+    const deepHtml = D ? `<div class="deep-card">
+      <div class="deep-head"><span>📖 中文深度速读（已抓原内容提炼）</span>${(D.media_images || []).length ? `<span>${D.media_images.length} 张演示图</span>` : ""}</div>
+      ${D.one_liner ? `<div class="deep-one">${esc(D.one_liner)}</div>` : ""}
+      ${(D.media_images || []).length ? `<div class="media-grid">${D.media_images.map(im => `<a class="media-thumb" href="${esc(im.url)}" target="_blank" rel="noopener" data-ext="1" data-url="${esc(im.url)}"><img src="${esc(im.url)}" alt="${esc(im.alt || "演示图")}" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('.media-thumb').style.display='none'">${im.alt ? `<span title="${esc(im.alt)}">${esc(im.alt)}</span>` : ""}</a>`).join("")}</div>` : ""}
+      ${(D.extra_links || []).length ? `<div class="quick-links" style="margin-bottom:8px">${D.extra_links.map(lk => `<a class="qlink" href="${esc(lk.url)}" target="_blank" rel="noopener" data-ext="1" data-url="${esc(lk.url)}">🔗 ${esc(lk.label)} ↗</a>`).join("")}</div>` : ""}
+      ${(D.key_points || []).length ? `<div class="deep-sub"><span>核心干货要点</span></div><ul class="deep-ul">${D.key_points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+      ${(D.debates || []).length ? `<div class="deep-sub"><span>评论区 / 行业观点</span></div><ul class="deep-ul">${D.debates.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+      ${D.hook_3s ? `<div class="deep-sub"><span>开头 3 秒口播钩子</span><button class="copy-btn" data-copy="hook">复制</button></div><div class="hook-box">${esc(D.hook_3s)}</div>` : ""}
+      ${(D.visual_ideas || []).length ? `<div class="deep-sub"><span>拍视频画面与素材建议</span></div><ul class="deep-ul">${D.visual_ideas.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+    </div>` : "";
+    const researchHtml = `<div class="d-box">
+      <div class="d-label"><span>🎬 跨站找参考视频与素材</span></div>
+      <div class="quick-links">${researchLinks.map(lk => `<a class="qlink" href="${esc(lk.url)}" target="_blank" rel="noopener" data-ext="1" data-url="${esc(lk.url)}">${esc(lk.label)} ↗</a>`).join("")}</div>
+    </div>`;
     return `
       <div class="d-head">
         <div>
@@ -995,6 +1061,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <a class="btn" href="${esc(t.primary_url)}" target="_blank" rel="noopener" data-ext="1" data-url="${esc(t.primary_url)}">打开原链 ↗</a>
       </div>
       ${riskHtml}
+      ${deepHtml}
+      ${researchHtml}
       ${t.context_zh ? `<div class="d-box"><div class="d-label"><span>背景解释</span></div><div>${esc(t.context_zh)}</div></div>` : ""}
       ${L ? `
         <div class="d-box"><div class="d-label"><span>是什么</span><span>${esc(L.format)}</span></div><div>${esc(L.summary)}</div></div>
@@ -1027,6 +1095,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     container.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => {
       if (b.dataset.copy === "angle") copyText(L.angle, "已复制切入角度");
       if (b.dataset.copy === "title") copyText(L.title_idea, "已复制候选标题");
+      if (b.dataset.copy === "hook") copyText(t.deep?.hook_3s || "", "已复制 3 秒口播钩子");
     });
     container.querySelectorAll("[data-copy-url]").forEach(b => b.onclick = async () => {
       const u = b.dataset.copyUrl;
@@ -1191,6 +1260,7 @@ def build_dashboard(data_dir: Path, output_html: Path, max_runs: int = 12) -> di
                 "score_parts": t.get("score_parts") or {},
                 "rule": t.get("rule") or {},
                 "llm": t.get("llm"),
+                "deep": t.get("deep"),
                 "primary_url": p.get("url", ""),
                 "heat_summary": heat_summary(t),
                 "items": t.get("items") or [],
