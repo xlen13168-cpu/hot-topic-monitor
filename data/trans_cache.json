@@ -1,0 +1,510 @@
+{
+ "x|cuba": {
+  "zh": "古巴",
+  "ctx": ""
+ },
+ "x|anthropic engineer confirms putting a trojan in claude desktop": {
+  "zh": "Anthropic 工程师证实在 Claude Desktop 中植入木马",
+  "ctx": ""
+ },
+ "x|joining thinking machines": {
+  "zh": "加入 Thinking Machines",
+  "ctx": ""
+ },
+ "x|black lives matter": {
+  "zh": "黑命贵",
+  "ctx": ""
+ },
+ "x|venezuela": {
+  "zh": "委内瑞拉",
+  "ctx": ""
+ },
+ "x|macron": {
+  "zh": "马克龙",
+  "ctx": ""
+ },
+ "x|show hn: outfit – portable ruby for computers and smartphones": {
+  "zh": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+  "ctx": "Show HN：Outfit – 适用于电脑和智能手机的便携式 Ruby 框架"
+ },
+ "x|taiwan": {
+  "zh": "台湾",
+  "ctx": ""
+ },
+ "x|castro": {
+  "zh": "卡斯特罗",
+  "ctx": ""
+ },
+ "x|a spacex odyssey: hacking the starlink user terminal": {
+  "zh": "SpaceX 传奇：破解 Starlink 用户终端",
+  "ctx": ""
+ },
+ "x|#idontwanttooverreactbut": {
+  "zh": "#IDontWantToOverreactBUT",
+  "ctx": ""
+ },
+ "x|epstein files": {
+  "zh": "艾普斯坦文件",
+  "ctx": ""
+ },
+ "x|hegseth": {
+  "zh": "Hegseth",
+  "ctx": ""
+ },
+ "hackernews|anthropic is stealing researchers' work and banning their accounts?": {
+  "zh": "Anthropic 是否在窃取研究者工作并封禁其账号？",
+  "ctx": ""
+ },
+ "hackernews|writing leads to thinking": {
+  "zh": "写作促使思考",
+  "ctx": ""
+ },
+ "hackernews|m4 max on linux: up to 2.8× the battery life": {
+  "zh": "M4 Max 在 Linux 上：续航提升 2.8 倍",
+  "ctx": ""
+ },
+ "hackernews|i give up on games": {
+  "zh": "我放弃玩游戏",
+  "ctx": ""
+ },
+ "hackernews|openssh 10.7": {
+  "zh": "OpenSSH 10.7",
+  "ctx": ""
+ },
+ "hackernews|scientists found the missing nutrients bees need, boosting colonies up to 15x": {
+  "zh": "科学家发现蜜蜂缺失的营养素，蜂群繁衍提升 15 倍",
+  "ctx": ""
+ },
+ "hackernews|ask hn: what are you building in your christmas holidays?": {
+  "zh": "Ask HN：你在圣诞假期里在做什么？",
+  "ctx": ""
+ },
+ "hackernews|university of arizona systems down after cybersecurity incident": {
+  "zh": "亚利桑那大学系统因网络安全事件停机",
+  "ctx": "大学系统被攻击导致停机"
+ },
+ "hackernews|nethack 5.0.1": {
+  "zh": "NetHack 5.0.1",
+  "ctx": "经典 roguelike 游戏更新"
+ },
+ "hackernews|fastapi now supports mcp (powered by fastmcp)": {
+  "zh": "FastAPI 现支持 MCP（由 FastMCP 提供支持）",
+  "ctx": "Web 框架新增多租户支持"
+ },
+ "hackernews|fsend – computer-to-computer file transfer": {
+  "zh": "Fsend – 电脑间文件传输",
+  "ctx": "点对点文件传输工具"
+ },
+ "hackernews|exploring cpu caches": {
+  "zh": "探索 CPU 缓存",
+  "ctx": "深入了解 CPU 缓存机制"
+ },
+ "hackernews|qbasically": {
+  "zh": "QBasically",
+  "ctx": "未知"
+ },
+ "hackernews|simulating audio effects with spice (2013)": {
+  "zh": "使用 SPICE 模拟音频效果（2013）",
+  "ctx": "老旧音频仿真技术"
+ },
+ "hackernews|unbricking a fiio echo mini": {
+  "zh": "解锁 Fiio Echo Mini 设备",
+  "ctx": "恢复受损音频播放器"
+ },
+ "hackernews|claymation with three.js": {
+  "zh": "使用 Three.js 制作黏土动画",
+  "ctx": "WebGL 动画教程"
+ },
+ "hackernews|every sign counts": {
+  "zh": "每个符号都重要",
+  "ctx": "未知"
+ },
+ "github|0x0funky/agent-sprite-forge|agent skills that turn a request into 2d game art: characters, moves, maps, and ": {
+  "zh": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
+  "ctx": "将 AI 请求生成游戏角色、动作、地图等"
+ },
+ "github|thysrael/horizon|📡 your personal ai news radar. less noise, more signal. | 用 ai 构建你专属的新闻雷达": {
+  "zh": "Horizon：个人 AI 新闻雷达",
+  "ctx": "用 AI 过滤新闻噪声"
+ },
+ "github|thisnick/agent-wechat|open source wechat client alternative for desktop, cli, api & ai agents (opencla": {
+  "zh": "agent-wechat：开源微信客户端",
+  "ctx": "桌面、CLI、API 与 AI 代理"
+ },
+ "github|nvidia/warp|a python framework for gpu-accelerated simulation, robotics, and machine learnin": {
+  "zh": "warp：GPU 加速的 Python 框架",
+  "ctx": "用于仿真、机器人和机器学习"
+ },
+ "github|lusor-ai/lusor|bring agents to mobile. deploy real iphones and android devices in the cloud at ": {
+  "zh": "lusor：将代理部署到移动设备",
+  "ctx": "在云端大规模运行真实 iPhone 与 Android"
+ },
+ "github|google/or-tools|google's operations research tools:": {
+  "zh": "or-tools：Google 的运筹学工具",
+  "ctx": "优化与调度算法库"
+ },
+ "github|panniantong/agent-reach|give your ai agent eyes to see the entire internet. read & search twitter, reddi": {
+  "zh": "Agent-Reach：让 AI 代理浏览全网",
+  "ctx": "一次 CLI，零 API 调用，支持 Twitter、Reddit、YouTube 等"
+ },
+ "github|opendatalab/mineru|transforms complex documents like pdfs and office docs into llm-ready markdown/j": {
+  "zh": "MinerU：将复杂文档转换为 LLM 可读格式",
+  "ctx": "PDF、Office 转 Markdown/JSON"
+ },
+ "github|sergebulaev/linkedin-skills|claude skills for linkedin. 12 claude code and codex skills that write human-sou": {
+  "zh": "linkedin-skills：Claude 的 LinkedIn 技能",
+  "ctx": "生成 LinkedIn 帖子、评论与分析"
+ },
+ "producthunt|ai engineering from scratch|from neural nets to production ai in 542 free lessons": {
+  "zh": "AI Engineering from Scratch：从零开始的 AI 工程课程",
+  "ctx": "542 节免费课程，涵盖神经网络到生产 AI"
+ },
+ "producthunt|world model for agentic commerce|stress-test your store checkout with ai agents before launch": {
+  "zh": "Agentic Commerce 的世界模型",
+  "ctx": "在上线前用 AI 代理测试商店结账流程"
+ },
+ "producthunt|conjuro|client calls to tasks to invoices, nothing goes unbilled": {
+  "zh": "Conjuro",
+  "ctx": "将客户呼叫转为任务并生成发票，确保无漏账"
+ },
+ "producthunt|zigzag|modern tools for machine embroidery": {
+  "zh": "ZigZag",
+  "ctx": "面向机器刺绣的现代工具套件"
+ },
+ "producthunt|claude cross-project messaging|let your claude projects talk to each other": {
+  "zh": "Claude Cross-Project Messaging",
+  "ctx": "让不同 Claude 项目之间互相通信"
+ },
+ "producthunt|willow notetaker for ios|meeting notes you can take with you": {
+  "zh": "Willow Notetaker for iOS",
+  "ctx": "随身携带的会议记录工具"
+ },
+ "producthunt|kiwy|billing infrastructure for ai & modern monetization": {
+  "zh": "Kiwy",
+  "ctx": "AI 与现代变现的计费基础设施"
+ },
+ "producthunt|chapterbind|turn one prompt into a kdp-ready illustrated book": {
+  "zh": "ChapterBind",
+  "ctx": "将单个提示生成可直接发布的 KDP 插画书"
+ },
+ "producthunt|openvibecut|free, open-source ai video editor that runs locally": {
+  "zh": "OpenVibeCut",
+  "ctx": "本地运行的免费开源 AI 视频编辑器"
+ },
+ "producthunt|simple beats|make a beat in seconds, then turn it into a song": {
+  "zh": "Simple Beats",
+  "ctx": "秒级生成节拍并转化为完整歌曲"
+ },
+ "x|havana": {
+  "zh": "哈瓦那",
+  "ctx": ""
+ },
+ "x|china": {
+  "zh": "中国",
+  "ctx": ""
+ },
+ "x|marco rubio": {
+  "zh": "马可·鲁比奥",
+  "ctx": ""
+ },
+ "x|the us": {
+  "zh": "美国",
+  "ctx": ""
+ },
+ "x|lana": {
+  "zh": "拉娜",
+  "ctx": ""
+ },
+ "x|ethel": {
+  "zh": "伊丝特",
+  "ctx": ""
+ },
+ "hackernews|anthropic engineer confirms putting a trojan in claude desktop": {
+  "zh": "Anthropic 工程师证实在 Claude Desktop 中植入木马",
+  "ctx": ""
+ },
+ "hackernews|json huang: an algorithm for parsing json on gpus": {
+  "zh": "JSON Huang：在 GPU 上解析 JSON 的算法",
+  "ctx": ""
+ },
+ "hackernews|somebodygpt – humans replace ai": {
+  "zh": "SomebodyGPT – 人类取代 AI",
+  "ctx": ""
+ },
+ "hackernews|ansible galaxy down over 24 hours, no eta for recovery": {
+  "zh": "Ansible Galaxy 故障超过 24 小时，恢复时间未知",
+  "ctx": ""
+ },
+ "hackernews|joining thinking machines": {
+  "zh": "加入 Thinking Machines",
+  "ctx": ""
+ },
+ "hackernews|insecure rsa keys in china's passport-issuing certificates": {
+  "zh": "中国签发护照证书中的不安全 RSA 密钥",
+  "ctx": ""
+ },
+ "hackernews|a spacex odyssey: hacking the starlink user terminal": {
+  "zh": "SpaceX 传奇：破解 Starlink 用户终端",
+  "ctx": ""
+ },
+ "hackernews|magic the gathering and d&d staff have unionized": {
+  "zh": "《万智牌》和《龙与地下城》员工已成立工会",
+  "ctx": ""
+ },
+ "hackernews|using codex for echolocation on a pixel 8": {
+  "zh": "使用 Codex 在 Pixel 8 上进行回声定位",
+  "ctx": ""
+ },
+ "hackernews|a 3.7b-year-old continental core in botswana is rewriting plate tectonics": {
+  "zh": "博茨瓦纳 3.7 亿年前的大陆核心重写板块构造理论",
+  "ctx": ""
+ },
+ "hackernews|a new a.i. find in a 1968 photo from space: the flash of a nuclear test": {
+  "zh": "1968 年太空照片中的新 AI 发现：核试验闪光",
+  "ctx": ""
+ },
+ "hackernews|cacti flaw (cvss 9.8): unauthenticated visitor creates an admin account": {
+  "zh": "Cacti 漏洞（CVSS 9.8）：未授权访客可创建管理员账号",
+  "ctx": ""
+ },
+ "hackernews|show hn: outfit – portable ruby for computers and smartphones": {
+  "zh": "Show HN: Outfit – 适用于电脑和智能手机的便携式 Ruby",
+  "ctx": ""
+ },
+ "github|bittersecurity/decepticon|autonomous hacking agent for red team": {
+  "zh": "BitterSecurity/Decepticon：自主红队攻击代理",
+  "ctx": "GitHub 开源项目"
+ },
+ "producthunt|aiwritebook|write, edit, format and distribute books in your voice": {
+  "zh": "AIWriteBook：用你的声音写、编辑、排版并发布书籍",
+  "ctx": ""
+ },
+ "producthunt|lanes by polylane|autonomous agents that continually improve your software": {
+  "zh": "Lanes by Polylane：持续改进软件的自主代理",
+  "ctx": ""
+ },
+ "producthunt|notclass|a whiteboard with an ai teacher that won’t think for you": {
+  "zh": "NotClass：AI老师的白板，帮你思考而非替你思考",
+  "ctx": ""
+ },
+ "producthunt|grind|a macos app for managing your beats and loops": {
+  "zh": "Grind：macOS 上的节拍与循环管理工具",
+  "ctx": ""
+ },
+ "producthunt|visiongrep|grep for images, built for ai agents": {
+  "zh": "visiongrep：为 AI 代理设计的图像搜索工具",
+  "ctx": ""
+ },
+ "producthunt|ai visibility by screpy|track your brand in chatgpt, gemini & other ai answers": {
+  "zh": "AI Visibility by Screpy：追踪品牌在 ChatGPT、Gemini 等 AI 回答中的表现",
+  "ctx": ""
+ },
+ "producthunt|aimyear|the tracker that tells you when your work didn't count": {
+  "zh": "AimYear：记录何时你的工作未被计数的追踪器",
+  "ctx": ""
+ },
+ "producthunt|year in review|send your year as a link: a free recap for family and teams": {
+  "zh": "Year in Review：将一年变成链接，免费分享给家人和团队",
+  "ctx": ""
+ },
+ "producthunt|intown|turn x recommendation threads into google maps lists": {
+  "zh": "Intown：把 X 推荐帖转成 Google Maps 列表",
+  "ctx": ""
+ },
+ "producthunt|suhi|a mac browser where every project gets its own room": {
+  "zh": "Suhi：每个项目都有独立房间的 Mac 浏览器",
+  "ctx": ""
+ },
+ "x|giants": {
+  "zh": "纽约巨人队",
+  "ctx": "美国职业橄榄球NFL球队"
+ },
+ "x|nabers": {
+  "zh": "马利克·纳伯斯",
+  "ctx": "NFL纽约巨人队外接手"
+ },
+ "x|jj mccarthy": {
+  "zh": "J·J·麦卡锡",
+  "ctx": "NFL明尼苏达维京人队 quarterback"
+ },
+ "x|harbaugh": {
+  "zh": "吉姆·哈勃",
+  "ctx": "NFL洛杉矶闪电队主教练"
+ },
+ "x|gibbs": {
+  "zh": "贾迈尔·吉布斯",
+  "ctx": "NFL底特律雄狮队跑卫"
+ },
+ "x|jameis": {
+  "zh": "杰米斯·温斯顿",
+  "ctx": "NFL美式橄榄球运动员"
+ },
+ "x|gobert": {
+  "zh": "鲁迪·戈贝尔",
+  "ctx": "NBA明尼苏达森林狼队球员"
+ },
+ "x|cam johnson": {
+  "zh": "卡梅伦·约翰逊",
+  "ctx": "NBA布鲁克林篮网队球员"
+ },
+ "x|branch": {
+  "zh": "布赖恩·布兰奇",
+  "ctx": "NFL底特律雄狮队球员"
+ },
+ "x|#onepride": {
+  "zh": "#雄狮傲骨",
+  "ctx": "NFL底特律雄狮队的粉丝应援标签"
+ },
+ "x|skattebo": {
+  "zh": "卡梅伦·斯卡特博",
+  "ctx": "美国大学橄榄球运动员"
+ },
+ "x|#nygvsdet": {
+  "zh": "#巨人对阵雄狮",
+  "ctx": "NFL比赛对阵话题标签"
+ },
+ "x|goff": {
+  "zh": "贾里德·戈夫",
+  "ctx": "NFL底特律雄狮队四分卫"
+ },
+ "x|#bigblue": {
+  "zh": "#大蓝军",
+  "ctx": "NFL纽约巨人队的绰号与粉丝标签"
+ },
+ "x|dart": {
+  "zh": "杰克逊·达特",
+  "ctx": "美国大学橄榄球运动员"
+ },
+ "hackernews|time to declaude": {
+  "zh": "是时候戒掉 Claude 了",
+  "ctx": "讨论对 Anthropic 的 AI 助手 Claude 依赖的现象"
+ },
+ "hackernews|us launches airstrikes on cuba": {
+  "zh": "美国对古巴发动空袭",
+  "ctx": "国际突发新闻引发广泛关注"
+ },
+ "hackernews|check if claude desktop's hidden device check ran on your computer": {
+  "zh": "检查你的电脑是否运行了 Claude 桌面版的隐藏设备检查",
+  "ctx": "涉及 Claude 客户端在后台进行系统检查的争议"
+ },
+ "hackernews|linux man-pages are no longer maintained due to lack of funding": {
+  "zh": "Linux 手册因缺乏资金而停止维护",
+  "ctx": "Linux man-pages 项目面临资金与维护危机"
+ },
+ "hackernews|major breach of ansible's official registry": {
+  "zh": "Ansible 官方注册表发生重大安全漏洞",
+  "ctx": "开源自动化运维工具 Ansible 的官方生态遭受攻击"
+ },
+ "hackernews|the mind of a deepseek engineer": {
+  "zh": "深度求索工程师的思维方式",
+  "ctx": "探讨 DeepSeek 研发团队的技术心智与模式"
+ },
+ "hackernews|what will enter the public domain in 2027?": {
+  "zh": "2027年有哪些作品将进入公共版权领域？",
+  "ctx": "盘点即将失去版权保护迈入公版的文学与艺术作品"
+ },
+ "hackernews|removing a fraud prevention test from claude": {
+  "zh": "从 Claude 中移除防欺诈测试",
+  "ctx": "讨论 Anthropic 调整其 AI 模型安全测试机制"
+ },
+ "hackernews|every \"rogue ai\" incident was prompted to go rogue": {
+  "zh": "每一次“失控AI”事件都是被提示词诱导出来的",
+  "ctx": "分析所谓 AI 叛变或越狱现象背后的提示词工程本质"
+ },
+ "hackernews|the recovery of the morris worm's original source code, after 38 years": {
+  "zh": "莫里斯蠕虫病毒原始源码在38年后失而复得",
+  "ctx": "互联网历史上首个广为人知的蠕虫病毒早期代码重见天日"
+ },
+ "hackernews|mosquito biting preferences at a large music festival": {
+  "zh": "大型音乐节上蚊子的叮咬偏好研究",
+  "ctx": "一项针对人群聚集时蚊虫叮咬选择的趣味科学观察"
+ },
+ "hackernews|humane": {
+  "zh": "Humane",
+  "ctx": "讨论曾推出 AI Pin 的硬件公司 Humane 的近况"
+ },
+ "hackernews|old crpgs on a cheap plastic handheld": {
+  "zh": "在廉价塑料掌机上玩老牌经典电脑RPG",
+  "ctx": "复古游戏爱好者在低端掌机上运行早期 RPG 的折腾记录"
+ },
+ "hackernews|lockfree programming: a mental model": {
+  "zh": "无锁编程：一种心智模型",
+  "ctx": "深入探讨多线程并发编程中无锁数据结构的思维方式"
+ },
+ "hackernews|openrouter for uncensored models": {
+  "zh": "使用 OpenRouter 访问未审查模型",
+  "ctx": "探讨通过 API 聚合平台调用无限制大模型的方法"
+ },
+ "hackernews|show hn: stem fission, a new music source separation model": {
+  "zh": "Show HN: Stem Fission，一款全新的音乐音源分离模型",
+  "ctx": "开发者分享开源的音频人声乐器分轨工具"
+ },
+ "hackernews|springer nature websites offline for days after cyberattack": {
+  "zh": "施普林格·自然网站遭受网络攻击后离线数天",
+  "ctx": "知名学术出版商遭到黑客袭击导致服务中断"
+ },
+ "hackernews|beyond the git bottleneck: scaling git on any server": {
+  "zh": "超越 Git 瓶颈：在任意服务器上扩展 Git",
+  "ctx": "探讨如何优化和提升 Git 版本控制系统在大规模场景下的性能"
+ },
+ "hackernews|inference cooperative": {
+  "zh": "推理合作社",
+  "ctx": "关于大模型推理算力与分布式协作的新讨论"
+ },
+ "hackernews|progress in the slow removal of high memory": {
+  "zh": "缓慢移除高内存占用的进展",
+  "ctx": "讨论软件工程中优化和削减内存臃肿问题的进展"
+ },
+ "hackernews|netbsd: the operating system that refuses to retire": {
+  "zh": "NetBSD：拒绝退休的传奇操作系统",
+  "ctx": "探讨了古老而经典的 NetBSD 系统为何至今仍有生命力。"
+ },
+ "hackernews|dos64smp – x86-64 dos extender": {
+  "zh": "DOS64SMP：面向 x86-64 架构的 DOS 扩展程序",
+  "ctx": "一个让传统 DOS 支持多核与 64 位寻址的开源项目。"
+ },
+ "hackernews|rm -rf /usr (2011)": {
+  "zh": "回溯 2011 年那次经典的 rm -rf /usr 误操作事故",
+  "ctx": "HN 社区回顾早年间因一条高危命令导致系统彻底崩溃的往事。"
+ },
+ "hackernews|gratitude in the time of private equity": {
+  "zh": "私募股权时代下的感恩与反思",
+  "ctx": "讨论私募资本介入对企业文化和长期发展的深远影响。"
+ },
+ "hackernews|deformer: latent-based music source separation beyond four stems": {
+  "zh": "DeFormer：突破四音轨限制的隐空间音乐源分离技术",
+  "ctx": "一项更强大的音乐分轨与音频处理 AI 研究成果。"
+ },
+ "hackernews|ai is making everything sound the same": {
+  "zh": "人工智能正在让所有内容听起来千篇一律",
+  "ctx": "探讨 AI 生成内容泛滥导致的审美同质化现象。"
+ },
+ "hackernews|swipterm: boot unmodified arm64 linux kernels on ios": {
+  "zh": "Swipterm：在 iOS 设备上启动未修改的 ARM64 Linux 内核",
+  "ctx": "极客在苹果移动端运行原生 Linux 内核的技术探索。"
+ },
+ "hackernews|milk and cookies: an abstract algebra": {
+  "zh": "牛奶与曲奇：一门抽象代数",
+  "ctx": "一篇用生动比喻来解释抽象代数概念的趣味数学文章。"
+ },
+ "github|yushui2022/moltskin-browser|open-source anti-detect fingerprint browser built on patched chromium — isolated": {
+  "zh": "yushui2022/Moltskin-Browser：基于 Chromium 的开源防关联指纹浏览器",
+  "ctx": "为 AI 代理和多账号管理提供独立环境与代理支持。"
+ },
+ "producthunt|bonekit|turn a drawing into something that moves and answers": {
+  "zh": "Bonekit：把涂鸦变成会动、会回答的动态角色",
+  "ctx": "能让静态绘画动起来并进行互动的创意 AI 工具。"
+ },
+ "producthunt|reelvision mcp|reelvision lets ai agents watch reels from a link": {
+  "zh": "ReelVision MCP：让 AI 代理通过链接直接观看短视频",
+  "ctx": "赋能 AI 理解和分析短视频内容的视觉扩展工具。"
+ },
+ "producthunt|vidreel genie|your entire ai video studio, minus the 10 tabs.": {
+  "zh": "VidReel Genie：集成所有功能的 AI 视频创作工作室",
+  "ctx": "免去频繁切换标签页的繁琐，一站式搞定 AI 视频制作。"
+ },
+ "producthunt|axiom|type any “what if” and watch ai people live it": {
+  "zh": "Axiom：输入任何“假设”，看 AI 虚拟人物如何生活",
+  "ctx": "通过模拟虚拟人物来推演各种生活情境的 AI 应用。"
+ }
+}

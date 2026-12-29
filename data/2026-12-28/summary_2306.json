@@ -1,0 +1,126 @@
+{
+ "generated_at": "2026-12-28T23:06:44+08:00",
+ "obsidian_note": "2026-12-28-热点选题单.md",
+ "local_copy": "选题单_2306.md",
+ "stats": {
+  "total": 160,
+  "douyin": 50,
+  "bilibili": 80,
+  "zhihu": 30
+ },
+ "topics": 149,
+ "llm_status": "本地模型 gemma4:31b 评估 40/40 个候选（按初筛分取前 40 个）",
+ "errors": [],
+ "top": [
+  {
+   "score": 68.7,
+   "title": "怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "分析 AI 能力边界与安全红线：为什么基础数学研究成了 AI 的“禁区”？",
+   "url": "https://www.zhihu.com/question/2120802897441060862"
+  },
+  {
+   "score": 68.0,
+   "title": "如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从刘胜与的总结分析 DeepSeek 的底层逻辑及其在 AI 浪潮中的生态位。",
+   "url": "https://www.zhihu.com/question/2120869524287382304"
+  },
+  {
+   "score": 64.8,
+   "title": "如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "科普硬件冗余与软件升级的边界，揭露自动驾驶中“OTA万能论”的误区",
+   "url": "https://www.zhihu.com/question/2120793174608310646"
+  },
+  {
+   "score": 64.7,
+   "title": "中国数学家与AI合著2596页论文",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "探讨 AI 在学术研究中从“辅助工具”到“共同作者”的角色转变及其伦理。",
+   "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E6%95%B0%E5%AD%A6%E5%AE%B6%E4%B8%8EAI%E5%90%88%E8%91%972596%E9%A1%B5%E8%AE%BA%E6%96%87"
+  },
+  {
+   "score": 63.3,
+   "title": "华为何刚坦言鸿蒙 PC 体验仍有较大差距，发货量仅130万台，为什么国产操作系统做电脑生态比手机更难？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从软件生态的“冷启动”逻辑分析PC端与手机端在应用依赖和用户习惯上的本质区别。",
+   "url": "https://www.zhihu.com/question/2120849290436407669"
+  },
+  {
+   "score": 60.0,
+   "title": "【你尽管转生，真人】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "通过具体案例分析可灵4.5的生成质量及版权限制对创作者的影响",
+   "url": "https://www.bilibili.com/video/BV1L22Ez2E56"
+  },
+  {
+   "score": 60.0,
+   "title": "DeepMind 前研究员吴永辉被字节 CEO 接替 Seed 负责人并离职，Seed 方向会变吗？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "分析字节跳动对AI战略的优先级调整，CEO亲自接管意味着Seed进入关键期",
+   "url": "https://www.zhihu.com/question/2119546966149436534"
+  },
+  {
+   "score": 59.5,
+   "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "快速演示可灵 4.5 Preview 的能力提升，分析 AI 视频生成的工业化趋势。",
+   "url": "https://www.bilibili.com/video/BV1p42jzQEK7"
+  },
+  {
+   "score": 58.5,
+   "title": "取代人类后，AI发明了高级AI，普通AI怎么办？",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "不建议做",
+   "risk": "低",
+   "angle": "",
+   "url": "https://www.bilibili.com/video/BV1ab2LzaEat"
+  },
+  {
+   "score": 56.0,
+   "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "分析AI全民制作人工具如何降低影视剪辑门槛，探讨AI生成内容（AIGC）在短视频生态中的传播逻辑",
+   "url": "https://www.bilibili.com/video/BV13X2EzkEmn"
+  }
+ ]
+}

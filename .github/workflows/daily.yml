@@ -1,0 +1,43 @@
+name: 热点选题定时监控（早晚报）
+
+on:
+  schedule:
+    # 北京时间 08:30 (UTC 00:30) 与 18:00 (UTC 10:00)
+    - cron: '30 0 * * *'
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch, translate, score & render dashboard
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          python3 monitor.py --cloud
+
+      - name: Commit & push updated dashboard and reports
+        run: |
+          git config user.name "hot-topic-bot"
+          git config user.email "hot-topic-bot@users.noreply.github.com"
+          git add data/ docs/ obsidian_out/ 看板.html
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update hot topics $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M CST')"
+            git push
+          fi

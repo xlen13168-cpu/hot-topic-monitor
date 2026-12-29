@@ -1,0 +1,53 @@
+{
+  "account_profile": "AI、科技、互联网与内容创作者生态的深度解读账号。常做 60 秒竖屏快讯和 3-5 分钟数据/报告解读视频，擅长把报告、访谈、产品发布讲清楚，偏理性分析，不做纯娱乐和时政站队。",
+  "track_keywords": {
+    "强相关": [
+      "AI", "人工智能", "大模型", "模型", "ChatGPT", "OpenAI", "Anthropic", "Claude",
+      "Gemini", "DeepSeek", "智能体", "Agent", "机器人", "算力", "芯片", "英伟达",
+      "自动驾驶", "Sora", "Seedance", "可灵", "豆包", "Kimi", "通义", "文心", "AIGC",
+      "LLM", "GPT", "DeepMind", "NVIDIA", "CUDA", "MCP", "Robotics", "Kling", "Qwen",
+      "ByteDance", "Cursor", "Codex", "Lean", "Inference"
+    ],
+    "中相关": [
+      "科技", "互联网", "手机", "苹果", "华为", "小米", "特斯拉", "马斯克", "字节",
+      "腾讯", "阿里", "百度", "程序员", "创业", "博主", "自媒体", "流量", "算法",
+      "抖音", "B站", "小红书", "直播", "电商", "数据", "报告", "调查", "研究",
+      "大厂", "裁员", "工作", "职场", "年轻人", "教育", "效率",
+      "Apple", "Google", "Meta", "Microsoft", "Tesla", "Musk", "TikTok", "YouTube",
+      "Creator", "Startup", "Open Source", "GPU", "Chip", "Video", "Browser",
+      "Developer", "Engineer", "Security", "Research", "Paper", "Benchmark"
+    ]
+  },
+  "obsidian_output_dir": "",
+  "proxy": "",
+  "llm": {
+    "enabled": true,
+    "provider": "auto",
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_translate_model": "gemini-3.5-flash-lite",
+    "gemini_batch_size": 16,
+    "gemini_translate_batch_size": 35,
+    "base_url": "http://localhost:11434",
+    "model": "gemma4:31b",
+    "batch_size": 8,
+    "max_candidates": 40,
+    "timeout_seconds": 600,
+    "translate_enabled": true,
+    "translate_model": "gpt-oss:20b",
+    "translate_batch_size": 20
+  },
+  "limits": {
+    "douyin": 50,
+    "bilibili_popular": 50,
+    "bilibili_hotword": 30,
+    "zhihu": 50,
+    "x": 30,
+    "hackernews": 30,
+    "github": 25,
+    "producthunt": 20,
+    "reddit": 25,
+    "googletrends": 20
+  },
+  "report_top_n": 15,
+  "card_top_n": 24
+}
