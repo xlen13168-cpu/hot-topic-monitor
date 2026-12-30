@@ -680,6 +680,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .p-risk-高 { background: var(--red-soft); color: var(--red); border-color: #fecaca; }
   .p-rule { background: #f3f4f6; color: #6b7280; }
   .p-deep { background: #f0fdf4; color: #166534; border-color: #bbf7d0; }
+  .p-seen { background: #eef2ff; color: #4338ca; border-color: #c7d2fe; font-weight: 600; }
+  .p-time { background: #f5f5f4; color: #78716c; border-color: #e7e5e4; }
+  .win-seg { display: inline-flex; background: var(--bg); padding: 3px; border-radius: 8px; border: 1px solid var(--line); }
+  .win-seg button { border: 0; background: transparent; padding: 4px 9px; border-radius: 6px; font-size: 12.5px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+  .win-seg button.active { background: #1c1b18; color: #fff; font-weight: 600; }
+  .d-trace { font-size: 12px; color: #4338ca; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 7px; padding: 5px 9px; margin-top: 6px; display: inline-block; }
 
   .deep-card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
   .deep-head { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
@@ -750,7 +756,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <h1>热点选题看板</h1>
     <span>国内 + 全球双语</span>
   </div>
-  <select id="runSelect" class="run-select"></select>
+  <div class="win-seg" id="winSeg" title="合并多个时间段并自动去重，按窗口内最高分排序">
+    <button data-v="latest">最新</button>
+    <button data-v="24h">24h</button>
+    <button data-v="48h" class="active">2天</button>
+    <button data-v="72h">3天</button>
+    <button data-v="all">全部</button>
+  </div>
+  <select id="runSelect" class="run-select" title="也可切换查看某一次单次抓取快照"></select>
   <div class="kpis" id="kpis"></div>
   <button class="btn btn-primary" id="exportStarred">导出「想做」清单</button>
 </header>
@@ -778,6 +791,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <input id="searchInput" class="search" type="search" placeholder="搜索中文/原文/角度/关键词…">
   <select id="sortSelect" class="sort-sel">
     <option value="score">综合总分 ↓</option>
+    <option value="seen">持续在榜 ↓</option>
+    <option value="recent">最新出现 ↓</option>
     <option value="video">视频适配分 ↓</option>
     <option value="heat">热度分 ↓</option>
     <option value="cross">跨平台优先</option>
@@ -809,7 +824,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   try { states = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch {}
 
   const st = {
-    runIdx: 0, region: "all", status: "all", plat: "all", fmt: "all",
+    mode: "48h", // "latest" | "24h" | "48h" | "72h" | "all" | "single:<idx>"
+    region: "all", status: "all", plat: "all", fmt: "all",
     hideRisk: true, q: "", sort: "score", selectedId: null
   };
 
@@ -863,14 +879,161 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     render();
   };
 
-  function currentRun() { return DATA.runs[st.runIdx] || null; }
+  function runTimestamp(r) {
+    if (r.ts_iso) {
+      const ms = Date.parse(r.ts_iso);
+      if (!Number.isNaN(ms)) return ms;
+    }
+    const ms = Date.parse(`${r.date}T${r.time || "00:00"}:00+08:00`);
+    return Number.isNaN(ms) ? 0 : ms;
+  }
+
+  function mergeRuns(runs, label) {
+    if (!runs.length) return null;
+    if (runs.length === 1) {
+      const r = runs[0];
+      const rTs = runTimestamp(r);
+      const shortLbl = `${(r.date || "").slice(5)} ${r.time || ""}`.trim();
+      return {
+        label: label || r.label,
+        isMerged: false,
+        runCount: 1,
+        total_items: r.total_items,
+        topics: r.topics.map(t => ({
+          ...t,
+          seen_count: 1,
+          first_seen_label: shortLbl,
+          last_seen_label: shortLbl,
+          last_seen_ts: rTs,
+          in_latest: true,
+        })),
+      };
+    }
+
+    const latestRunId = runs[0].id;
+    const byKey = new Map();
+    const urlToKey = new Map();
+    const normTitle = s => String(s || "").toLowerCase().replace(/[^\w\u4e00-\u9fff]/g, "");
+
+    const mergeInto = (acc, t, r, rTs, shortLbl) => {
+      acc._runIds.add(r.id);
+      acc.seen_count = acc._runIds.size;
+      if (rTs >= acc.last_seen_ts) { acc.last_seen_ts = rTs; acc.last_seen_label = shortLbl; }
+      if (rTs <= acc._first_ts) { acc._first_ts = rTs; acc.first_seen_label = shortLbl; }
+      if (r.id === latestRunId) acc.in_latest = true;
+
+      // 合并平台集合
+      const pSet = new Set([...(acc.platforms || []), ...(t.platforms || [])]);
+      acc.platforms = Array.from(pSet);
+      if (acc.region !== t.region && t.region) {
+        if ((acc.region === "cn" && t.region === "global") || (acc.region === "global" && t.region === "cn") || t.region === "both") {
+          acc.region = "both";
+        }
+      }
+
+      // 合并来源链接（按 URL 去重，保留最高排名）
+      const itemMap = new Map((acc.items || []).map(it => [it.url || it.title, it]));
+      (t.items || []).forEach(it => {
+        const ik = it.url || it.title;
+        const old = itemMap.get(ik);
+        if (!old || (it.rank || 999) < (old.rank || 999)) itemMap.set(ik, it);
+      });
+      acc.items = Array.from(itemMap.values());
+
+      // 分数取窗口内最高分；优先保留含 AI 评估和含演示图深读的版本
+      const tHasDeepImg = (t.deep?.media_images || []).length > 0;
+      const aHasDeepImg = (acc.deep?.media_images || []).length > 0;
+      if ((!acc.deep && t.deep) || (!aHasDeepImg && tHasDeepImg)) {
+        acc.deep = t.deep;
+      }
+      const betterScore = (t.score || 0) > (acc.score || 0);
+      const upgradeLlm = !acc.llm && t.llm;
+      if (betterScore || upgradeLlm) {
+        if (betterScore) {
+          acc.score = t.score;
+          acc.score_parts = t.score_parts;
+          acc.rule = t.rule;
+          acc.heat_summary = t.heat_summary;
+        }
+        if (t.llm && (upgradeLlm || betterScore)) acc.llm = t.llm;
+      }
+      // 保留中文标题（若当前为原文而另一轮已翻译）
+      if (t.title && t.title !== t.title_orig && acc.title === acc.title_orig) {
+        acc.title = t.title;
+      }
+      if (!acc.context_zh && t.context_zh) acc.context_zh = t.context_zh;
+    };
+
+    runs.forEach(r => {
+      const rTs = runTimestamp(r);
+      const shortLbl = `${(r.date || "").slice(5)} ${r.time || ""}`.trim();
+      (r.topics || []).forEach(t => {
+        const uKey = t.primary_url && !/search(\.bilibili|\/|\?q=)/i.test(t.primary_url) ? t.primary_url : "";
+        let key = t.topic_id || normTitle(t.title_orig || t.title);
+        if (uKey && urlToKey.has(uKey)) key = urlToKey.get(uKey);
+        if (!byKey.has(key)) {
+          const clone = {
+            ...t,
+            platforms: [...(t.platforms || [])],
+            items: [...(t.items || [])],
+            _runIds: new Set([r.id]),
+            seen_count: 1,
+            _first_ts: rTs,
+            last_seen_ts: rTs,
+            first_seen_label: shortLbl,
+            last_seen_label: shortLbl,
+            in_latest: r.id === latestRunId,
+          };
+          byKey.set(key, clone);
+          if (uKey) urlToKey.set(uKey, key);
+        } else {
+          mergeInto(byKey.get(key), t, r, rTs, shortLbl);
+        }
+      });
+    });
+
+    const topics = Array.from(byKey.values());
+    const totalRaw = runs.reduce((s, r) => s + (r.total_items || 0), 0);
+    return {
+      label,
+      isMerged: true,
+      runCount: runs.length,
+      total_items: totalRaw,
+      topics,
+    };
+  }
+
+  let _viewCacheKey = "";
+  let _viewCacheVal = null;
+  function currentView() {
+    if (!DATA.runs.length) return null;
+    if (_viewCacheKey === st.mode && _viewCacheVal) return _viewCacheVal;
+    let res = null;
+    if (st.mode.startsWith("single:")) {
+      const idx = Math.max(0, Math.min(DATA.runs.length - 1, Number(st.mode.slice(7)) || 0));
+      res = mergeRuns([DATA.runs[idx]], DATA.runs[idx].label);
+    } else if (st.mode === "latest") {
+      res = mergeRuns([DATA.runs[0]], DATA.runs[0].label);
+    } else if (st.mode === "all") {
+      res = mergeRuns(DATA.runs, `全部历史（合并 ${DATA.runs.length} 轮）`);
+    } else {
+      const hours = st.mode === "24h" ? 24 : (st.mode === "72h" ? 72 : 48);
+      const latestTs = runTimestamp(DATA.runs[0]);
+      const picked = DATA.runs.filter((r, i) => i === 0 || (latestTs - runTimestamp(r)) <= hours * 3600 * 1000);
+      const name = hours === 24 ? "最近 24 小时" : (hours === 72 ? "最近 3 天" : "最近 2 天");
+      res = mergeRuns(picked, `${name}（合并 ${picked.length} 轮）`);
+    }
+    _viewCacheKey = st.mode;
+    _viewCacheVal = res;
+    return res;
+  }
 
   function renderPlatChips() {
-    const run = currentRun();
+    const view = currentView();
     const box = $("platChips");
-    if (!run) { box.innerHTML = ""; return; }
+    if (!view) { box.innerHTML = ""; return; }
     const present = new Set();
-    run.topics.forEach(t => (t.platforms || []).forEach(p => present.add(p)));
+    view.topics.forEach(t => (t.platforms || []).forEach(p => present.add(p)));
     const chips = [{ v: "all", label: "全部平台" }];
     P_ORDER.forEach(p => { if (present.has(p)) chips.push({ v: p, label: P_CN[p] || p }); });
     chips.push({ v: "cross", label: "🔥 跨平台" });
@@ -879,10 +1042,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   function filteredTopics() {
-    const run = currentRun();
-    if (!run) return [];
+    const view = currentView();
+    if (!view) return [];
     const q = st.q.trim().toLowerCase();
-    const list = run.topics.filter(t => {
+    const list = view.topics.filter(t => {
       const reg = t.region || "cn";
       if (st.region === "cn" && reg === "global") return false;
       if (st.region === "global" && reg === "cn") return false;
@@ -896,17 +1059,19 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (st.fmt === "60" && !(L && (L.format || "").includes("60"))) return false;
       if (st.hideRisk && L && (L.risk === "高" || (L.format || "").includes("不建议"))) return false;
       if (q) {
-        const hay = [t.title, t.title_orig, t.context_zh, L?.summary, L?.angle, L?.title_idea, ...(t.rule?.track_hits || [])].join(" ").toLowerCase();
+        const hay = [t.title, t.title_orig, t.context_zh, t.deep?.one_liner, L?.summary, L?.angle, L?.title_idea, ...(t.rule?.track_hits || [])].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
     const vid = t => typeof t.score_parts?.["视频适配"] === "number" ? t.score_parts["视频适配"] : -1;
     list.sort((a, b) => {
+      if (st.sort === "seen") return (b.seen_count || 1) - (a.seen_count || 1) || b.score - a.score;
+      if (st.sort === "recent") return (b.last_seen_ts || 0) - (a.last_seen_ts || 0) || b.score - a.score;
       if (st.sort === "video") return vid(b) - vid(a) || b.score - a.score;
       if (st.sort === "heat") return (b.rule?.heat || 0) - (a.rule?.heat || 0) || b.score - a.score;
       if (st.sort === "cross") return b.platforms.length - a.platforms.length || b.score - a.score;
-      return b.score - a.score;
+      return b.score - a.score || (b.seen_count || 1) - (a.seen_count || 1);
     });
     return list;
   }
@@ -919,22 +1084,39 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   function renderTop() {
+    $("winSeg").querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.v === st.mode));
     const sel = $("runSelect");
     if (!sel.options.length && DATA.runs.length) {
+      const og1 = document.createElement("optgroup");
+      og1.label = "合并窗口（跨时段自动去重）";
+      [
+        ["48h", "合并：最近 2 天（48h）"],
+        ["24h", "合并：最近 24 小时"],
+        ["72h", "合并：最近 3 天（72h）"],
+        ["all", `合并：全部历史（共 ${DATA.runs.length} 轮）`],
+      ].forEach(([v, lbl]) => {
+        const o = document.createElement("option"); o.value = v; o.textContent = lbl; og1.appendChild(o);
+      });
+      const og2 = document.createElement("optgroup");
+      og2.label = "单次抓取快照";
       DATA.runs.forEach((r, i) => {
         const opt = document.createElement("option");
-        opt.value = i; opt.textContent = `${r.label}（${r.topics.length}话题）`;
-        sel.appendChild(opt);
+        opt.value = `single:${i}`; opt.textContent = `${r.label}（${r.topics.length}话题）`;
+        og2.appendChild(opt);
       });
+      sel.appendChild(og1);
+      sel.appendChild(og2);
     }
-    const run = currentRun();
-    if (!run) { $("kpis").innerHTML = '<span class="kpi">暂无数据</span>'; return; }
-    const starred = run.topics.filter(t => getMark(t.topic_id) === "star").length;
-    const llmCount = run.topics.filter(t => t.llm).length;
-    const globalCount = run.topics.filter(t => t.region === "global" || t.region === "both").length;
+    sel.value = st.mode === "latest" ? "single:0" : st.mode;
+
+    const view = currentView();
+    if (!view) { $("kpis").innerHTML = '<span class="kpi">暂无数据</span>'; return; }
+    const starred = view.topics.filter(t => getMark(t.topic_id) === "star").length;
+    const llmCount = view.topics.filter(t => t.llm).length;
+    const globalCount = view.topics.filter(t => t.region === "global" || t.region === "both").length;
     $("kpis").innerHTML = [
-      `<span class="kpi">抓取<b>${run.total_items}</b></span>`,
-      `<span class="kpi">话题<b>${run.topics.length}</b></span>`,
+      view.isMerged ? `<span class="kpi">合并<b>${view.runCount}轮</b></span>` : `<span class="kpi">抓取<b>${view.total_items}</b></span>`,
+      `<span class="kpi">去重话题<b>${view.topics.length}</b></span>`,
       `<span class="kpi">🌍全球<b>${globalCount}</b></span>`,
       `<span class="kpi">AI已评<b>${llmCount}</b></span>`,
       `<span class="kpi">⭐想做<b>${starred}</b></span>`,
@@ -942,19 +1124,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   function renderList(list) {
-    $("listCount").textContent = `显示 ${list.length} 条（共 ${currentRun()?.topics.length || 0} 条）`;
+    const view = currentView();
+    $("listCount").textContent = `${view?.label || ""} · 显示 ${list.length} 条（去重后共 ${view?.topics.length || 0} 条）`;
     const body = $("listBody");
     if (!list.length) {
       body.innerHTML = '<div class="empty-state">当前筛选条件下没有话题，试试清空搜索或切换筛选项。</div>';
       return;
     }
     if (!list.some(t => t.topic_id === st.selectedId)) st.selectedId = list[0].topic_id;
+    const isMerged = Boolean(view?.isMerged);
     body.innerHTML = list.map(t => {
       const mark = getMark(t.topic_id);
       const L = t.llm;
       const plats = t.platforms.map(p => `<span class="pill p-${p}">${P_CN[p] || p}</span>`).join(" ");
       const regPill = t.region === "global" ? `<span class="pill p-global">🌍 全球</span>` : "";
       const deepPill = t.deep ? `<span class="pill p-deep">${(t.deep.media_images || []).length ? "🖼 速读+图" : "📖 速读"}</span>` : "";
+      const seenPill = isMerged && (t.seen_count || 1) >= 2
+        ? `<span class="pill p-seen">持续 ${t.seen_count} 轮</span>`
+        : (isMerged && !t.in_latest ? `<span class="pill p-time">🕒 ${esc(t.last_seen_label)}</span>` : "");
       const cross = t.platforms.length >= 2 ? `<span class="pill p-cross">跨${t.platforms.length}平台</span>` : "";
       const hits = (t.rule?.track_hits || []).slice(0, 3).map(w => `<span class="pill p-kw">${esc(w)}</span>`).join("");
       const fmtHtml = L
@@ -974,7 +1161,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div class="topic-title">${esc(t.title)}</div>
           ${showOrig ? `<div class="topic-orig">${esc(t.title_orig)}</div>` : ""}
           <div class="topic-angle">${esc(angle)}</div>
-          <div class="topic-tags"><span class="mobile-meta">${plats}${fmtHtml}</span>${deepPill}${regPill}${cross}${hits}</div>
+          <div class="topic-tags"><span class="mobile-meta">${plats}${fmtHtml}</span>${deepPill}${seenPill}${regPill}${cross}${hits}</div>
         </div>
         <div class="col-plat">
           <div>${plats}</div>
@@ -1044,11 +1231,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="d-label"><span>🎬 跨站找参考视频与素材</span></div>
       <div class="quick-links">${researchLinks.map(lk => `<a class="qlink" href="${esc(lk.url)}" target="_blank" rel="noopener" data-ext="1" data-url="${esc(lk.url)}">${esc(lk.label)} ↗</a>`).join("")}</div>
     </div>`;
+    const traceHtml = (t.seen_count || 1) >= 2
+      ? `<div class="d-trace">📅 窗口内在榜 ${t.seen_count} 轮（${esc(t.first_seen_label)} → ${esc(t.last_seen_label)}）</div>`
+      : (currentView()?.isMerged ? `<div class="d-trace">🕒 上榜时间：${esc(t.last_seen_label)}</div>` : "");
     return `
       <div class="d-head">
         <div>
           <h2 class="d-title">${esc(t.title)}</h2>
           ${showOrig ? `<div class="d-orig">原文：${esc(t.title_orig)}</div>` : ""}
+          ${traceHtml}
         </div>
         <div class="score-badge ${scoreClass(t)}" style="min-width:56px;padding:6px 8px;font-size:15px">${t.score}</div>
       </div>
@@ -1148,7 +1339,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     renderDetail(list);
   }
 
-  $("runSelect").onchange = e => { st.runIdx = Number(e.target.value); st.selectedId = null; render(); };
+  $("winSeg").onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    st.mode = b.dataset.v; st.selectedId = null; render();
+  };
+  $("runSelect").onchange = e => { st.mode = e.target.value; st.selectedId = null; render(); };
   $("regionSeg").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     st.region = b.dataset.v;
@@ -1189,10 +1384,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   };
 
   $("exportStarred").onclick = () => {
-    const run = currentRun(); if (!run) return;
-    const starred = run.topics.filter(t => getMark(t.topic_id) === "star");
+    const allView = mergeRuns(DATA.runs, "全部历史");
+    if (!allView) return;
+    const starred = allView.topics.filter(t => getMark(t.topic_id) === "star");
     if (!starred.length) { toast("还没有标记「⭐ 想做」的话题"); return; }
-    const md = `# 想做选题清单（${run.label}）\n\n` + starred.map(topicToMd).join("\n\n");
+    const md = `# 想做选题清单（${currentView()?.label || "汇总"}）\n\n` + starred.map(topicToMd).join("\n\n");
     copyText(md, `已复制 ${starred.length} 条想做选题的 Markdown`);
   };
 
@@ -1224,10 +1420,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 """
 
 
-def build_dashboard(data_dir: Path, output_html: Path, max_runs: int = 12) -> dict:
+def build_dashboard(data_dir: Path, output_html: Path, max_runs: int = 16) -> dict:
     """扫描 data/YYYY-MM-DD/topics_*.json，生成 dashboard_data.js 与内联单文件 看板.html。"""
     topic_files = sorted(data_dir.glob("*/topics_*.json"), reverse=True)[:max_runs]
     runs = []
+    keep_meta = ("tname", "up", "hn_url", "hn_id")
     for tf in topic_files:
         day = tf.parent.name
         stamp = tf.stem.replace("topics_", "")
@@ -1248,6 +1445,19 @@ def build_dashboard(data_dir: Path, output_html: Path, max_runs: int = 12) -> di
         compact_topics = []
         for t in topics:
             p = primary_item(t)
+            slim_items = []
+            for it in (t.get("items") or [])[:5]:
+                m = it.get("meta") or {}
+                slim_items.append({
+                    "platform": it.get("platform"),
+                    "kind": it.get("kind"),
+                    "rank": it.get("rank"),
+                    "title": it.get("title"),
+                    "url": it.get("url"),
+                    "heat_text": it.get("heat_text"),
+                    "excerpt": (it.get("excerpt") or "")[:180],
+                    "meta": {k: m[k] for k in keep_meta if m.get(k)},
+                })
             compact_topics.append({
                 "topic_id": stable_topic_id(t),
                 "region": infer_region(t),
@@ -1263,12 +1473,13 @@ def build_dashboard(data_dir: Path, output_html: Path, max_runs: int = 12) -> di
                 "deep": t.get("deep"),
                 "primary_url": p.get("url", ""),
                 "heat_summary": heat_summary(t),
-                "items": t.get("items") or [],
+                "items": slim_items,
             })
         runs.append({
             "id": f"{day}_{stamp}",
             "date": day,
             "time": hhmm,
+            "ts_iso": f"{day}T{hhmm}:00+08:00" if len(hhmm) == 5 else f"{day}T00:00:00+08:00",
             "slot": slot,
             "label": f"{day} {slot} {hhmm}",
             "total_items": total_items,

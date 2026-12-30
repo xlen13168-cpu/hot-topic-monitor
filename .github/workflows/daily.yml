@@ -6,6 +6,11 @@ on:
     - cron: '30 0 * * *'
     - cron: '0 10 * * *'
   workflow_dispatch:
+    inputs:
+      rebuild_only:
+        description: '仅用历史数据重建看板（不抓榜、不调 API）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,7 +33,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
-          python3 monitor.py --cloud
+          if [ "${{ inputs.rebuild_only }}" = "true" ]; then
+            python3 monitor.py --cloud --rebuild-views
+          else
+            python3 monitor.py --cloud
+          fi
 
       - name: Commit & push updated dashboard and reports
         run: |
