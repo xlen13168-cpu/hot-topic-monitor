@@ -1,0 +1,189 @@
+{
+ "generated_at": "2026-12-31T01:24:09+08:00",
+ "obsidian_note": "obsidian_out/2026-12-31-早报-热点选题单.md",
+ "obsidian_base": {
+  "selected": 29,
+  "created": 24,
+  "updated": 5
+ },
+ "dashboard": {
+  "html_file": "看板.html",
+  "runs": 8
+ },
+ "brief_file": "data/latest_brief.txt",
+ "local_copy": "data/2026-12-31/选题单_0124.md",
+ "stats": {
+  "total": 251,
+  "douyin": 50,
+  "bilibili": 80,
+  "zhihu": 30,
+  "x": 15,
+  "hackernews": 30,
+  "github": 16,
+  "producthunt": 20,
+  "googletrends": 10
+ },
+ "topics": 239,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 68/68 条，复用缓存 22 条，5477 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，17535 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 16 张演示图，13532 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "errors": [
+  "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
+ ],
+ "top": [
+  {
+   "score": 73.4,
+   "region": "global",
+   "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
+   "title_orig": "0x0funky/agent-sprite-forge",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "盘点AI游戏资产生成新开源工具，展示提示词直出2D游戏素材的制作全流程",
+   "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+   "score": 71.0,
+   "region": "global",
+   "title": "Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B",
+   "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "对比Marlin-4B评测数据与压缩架构，解析端侧端轻量小模型逆袭大参数模型的底层技术路线",
+   "url": "https://github.com/simeronAI/marlin"
+  },
+  {
+   "score": 69.0,
+   "region": "global",
+   "title": "cursor/plugins：Cursor 插件规范与官方插件",
+   "title_orig": "cursor/plugins",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "解读Cursor正式推出插件规范意味着什么，以及对AI编辑器生态的扩展影响",
+   "url": "https://github.com/cursor/plugins"
+  },
+  {
+   "score": 68.0,
+   "region": "cn",
+   "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+   "title_orig": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从百万播放爆款看国产生成式AI在专业动画创作者工作流中的实际渗透程度",
+   "url": "https://www.bilibili.com/video/BV1JU2wz3Exb"
+  },
+  {
+   "score": 64.3,
+   "region": "cn",
+   "title": "黎曼猜想成国产AI训练素材",
+   "title_orig": "黎曼猜想成国产AI训练素材",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解大模型如何通过前沿数学猜想与形式化验证突破高质量数据枯竭瓶颈",
+   "url": "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%88%90%E5%9B%BD%E4%BA%A7AI%E8%AE%AD%E7%BB%83%E7%B4%A0%E6%9D%90"
+  },
+  {
+   "score": 63.8,
+   "region": "global",
+   "title": "pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库",
+   "title_orig": "pbakaus/impeccable",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从杜绝AI Slop视角，介绍如何通过约束设计词汇让AI写出工程级规范代码",
+   "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+   "score": 63.3,
+   "region": "global",
+   "title": "OpenBMB/VoxCPM：支持多语言语音生成、创意配音和真实克隆的无 Token 语音合成模型",
+   "title_orig": "OpenBMB/VoxCPM",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "解析无Token技术对TTS架构的颠覆，以及对创作者内容配音带来的工作流变革",
+   "url": "https://github.com/OpenBMB/VoxCPM"
+  },
+  {
+   "score": 62.7,
+   "region": "cn",
+   "title": "复盘2026年AI数学能力进展",
+   "title_orig": "复盘2026年AI数学能力进展",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "以关键测试基准和算法突破为坐标轴，理性梳理大模型攻克复杂逻辑的演进路线",
+   "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%982026%E5%B9%B4AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%BF%9B%E5%B1%95"
+  },
+  {
+   "score": 62.2,
+   "region": "global",
+   "title": "Left on README：查看你如何对待你的 AI 编程助手及成本",
+   "title_orig": "Left on README",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "不建议做",
+   "risk": "低",
+   "angle": "开发者AI编码成本核算工具展示",
+   "url": "https://www.producthunt.com/products/left-on-readme"
+  },
+  {
+   "score": 61.5,
+   "region": "cn",
+   "title": "2027年手机退出国补，深圳却宣布购买超 6000 元的手机补贴500元，为什么要专给高端手机发补贴？",
+   "title_orig": "2027年手机退出国补，深圳却宣布购买超 6000 元的手机补贴500元，为什么要专给高端手机发补贴？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从地方财政账本与产业带布局，算清为何地方补贴要专门倾斜高端旗舰机",
+   "url": "https://www.zhihu.com/question/2121572756496181193"
+  },
+  {
+   "score": 61.5,
+   "region": "global",
+   "title": "coreyhaines31/marketingskills：为 Claude Code 和 AI 智能体准备的营销技能包",
+   "title_orig": "coreyhaines31/marketingskills",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "探讨当代码智能体学会增长营销黑客技巧，未来的一人超级独立开发者生态会变成怎样",
+   "url": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "score": 60.9,
+   "region": "global",
+   "title": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
+   "title_orig": "mattpocock/skills",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "大牛程序员如何调教AI助手：拆解高赞.agents目录的核心配置技巧",
+   "url": "https://github.com/mattpocock/skills"
+  }
+ ]
+}

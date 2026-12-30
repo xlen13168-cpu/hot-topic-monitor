@@ -1122,5 +1122,277 @@
  "googletrends|lebron james age": {
   "zh": "勒布朗·詹姆斯年龄",
   "ctx": "詹姆斯被快船球迷调侃“40岁打82场”并提及乔丹纪录。"
+ },
+ "x|louisville": {
+  "zh": "路易斯维尔",
+  "ctx": ""
+ },
+ "x|briggs cherry": {
+  "zh": "布里格斯·切里",
+  "ctx": ""
+ },
+ "x|auburn": {
+  "zh": "奥本",
+  "ctx": ""
+ },
+ "x|happy new year": {
+  "zh": "新年快乐",
+  "ctx": ""
+ },
+ "x|gator bowl": {
+  "zh": "鳄鱼碗橄榄球赛",
+  "ctx": ""
+ },
+ "x|good wednesday": {
+  "zh": "美好的周三",
+  "ctx": ""
+ },
+ "x|hump day": {
+  "zh": "周三愉快",
+  "ctx": ""
+ },
+ "x|#phayaocountdown2027xjasper": {
+  "zh": "#帕尧跨年2027xJASPER",
+  "ctx": ""
+ },
+ "x|jasper countdown phayao": {
+  "zh": "帕尧跨年倒计时",
+  "ctx": ""
+ },
+ "x|mozambique": {
+  "zh": "莫桑比克",
+  "ctx": ""
+ },
+ "x|spacex and tesla": {
+  "zh": "SpaceX 与特斯拉",
+  "ctx": ""
+ },
+ "x|happy hump": {
+  "zh": "周三过半",
+  "ctx": ""
+ },
+ "x|#wednesdaymotivation": {
+  "zh": "#周三动力",
+  "ctx": ""
+ },
+ "x|byrum brown": {
+  "zh": "拜勒姆·布朗",
+  "ctx": ""
+ },
+ "hackernews|ask hn: is requiring full disk access for a coding test normal now?": {
+  "zh": "求问：现在编程测试要求完全磁盘访问权限正常吗？",
+  "ctx": "Hacker News 社区提问"
+ },
+ "hackernews|show hn: websites that closed for the holidays for security reasons": {
+  "zh": "Show HN：为安全起见在假期期间关闭的网站",
+  "ctx": "Hacker News 个人开源与作品展示"
+ },
+ "hackernews|'i'd like to speak to a human.' in california, that will soon be a right": {
+  "zh": "“我想和真人对话”：在加州这很快将成为一项法定权利",
+  "ctx": "Hacker News 科技与政策热点"
+ },
+ "hackernews|a fast, formally verified, and trustworthy wasm compiler": {
+  "zh": "一个快速、形式化验证且值得信赖的 Wasm 编译器",
+  "ctx": "Hacker News 编程技术探讨"
+ },
+ "hackernews|ladybird is now available for windows": {
+  "zh": "Ladybird 浏览器现已支持 Windows 系统",
+  "ctx": "Hacker News 独立浏览器开发进展"
+ },
+ "hackernews|ttf.wtf – lying with ligatures": {
+  "zh": "Ttf.wtf：用连字说谎的字体实验",
+  "ctx": "Hacker News 有趣的技术极客项目"
+ },
+ "hackernews|a rare portrait of the new york times newsroom on the night the titanic sank": {
+  "zh": "泰坦尼克号沉没当晚《纽约时报》新闻编辑室的珍贵影像",
+  "ctx": "Hacker News 历史话题"
+ },
+ "hackernews|arming java: digging into an obscure hardware jvm": {
+  "zh": "为 Java 装备 ARM：深入探究小众硬件 JVM",
+  "ctx": "Hacker News 底层开发讨论"
+ },
+ "hackernews|fingerprinting the terminally online: lies, damned lies, and term=xterm-256color [video]": {
+  "zh": "资深网民指纹识别：谎言、该死的谎言与 Term=Xterm-256color",
+  "ctx": "Hacker News 极客幽默与视频讨论"
+ },
+ "hackernews|anansi: infinitely extensible web browser, keyboard+mouse-driven, hackable lisp": {
+  "zh": "Anansi：无限可扩展的网页浏览器，纯键盘鼠标驱动，可黑客定制的 Lisp 浏览器",
+  "ctx": "Hacker News 独立极客浏览器项目"
+ },
+ "hackernews|debunking the cats vs. snakes response time myth": {
+  "zh": "揭穿猫与蛇反应时间的虚假传说",
+  "ctx": "Hacker News 趣闻探讨"
+ },
+ "hackernews|sectorc: a c compiler that fits in the 512 byte boot sector": {
+  "zh": "SectorC：一个能塞进 512 字节引导扇区的 C 语言编译器",
+  "ctx": "Hacker News 极致压榨空间的系统编程项目"
+ },
+ "hackernews|how llms work, an intuitive and visual guide": {
+  "zh": "大模型是如何工作的：直观且可视化的完全指南",
+  "ctx": "Hacker News AI 科普教程"
+ },
+ "hackernews|'i'd rather go to prison than let anyone buy my art' theodore major": {
+  "zh": "“我宁愿坐牢也不让任何人买我的艺术品”——西奥多·马约尔",
+  "ctx": "Hacker News 艺术家生平故事"
+ },
+ "hackernews|who gets the moon's radio spectrum?": {
+  "zh": "谁该拥有月球的无线电频谱？",
+  "ctx": "Hacker News 天文与科技法规探讨"
+ },
+ "hackernews|spain arrests man suspected of ai-powered cyberattack on traffic authority": {
+  "zh": "西班牙逮捕一名涉嫌对交通管理局发动 AI 网络攻击的男子",
+  "ctx": "Hacker News 信息安全新闻"
+ },
+ "hackernews|finding the cattle queen": {
+  "zh": "寻找牧牛女王",
+  "ctx": "Hacker News 纪实故事"
+ },
+ "github|cursor/plugins|cursor plugin specification and official plugins": {
+  "zh": "cursor/plugins：Cursor 插件规范与官方插件",
+  "ctx": "Cursor 插件开发规范与官方插件库"
+ },
+ "github|openbmb/voxcpm|voxcpm2: tokenizer-free tts for multilingual speech generation, creative voice d": {
+  "zh": "OpenBMB/VoxCPM：支持多语言语音生成、创意配音和真实克隆的无 Token 语音合成模型",
+  "ctx": "支持多语言及语音克隆的开源语音合成模型"
+ },
+ "github|thisnick/agent-wechat|paused. updates: thisnick.me/updates": {
+  "zh": "thisnick/agent-wechat：微信智能体项目",
+  "ctx": "暂停维护的微信智能体开源项目"
+ },
+ "github|coreyhaines31/marketingskills|marketing skills for claude code and ai agents. cro, copywriting, seo, analytics": {
+  "zh": "coreyhaines31/marketingskills：为 Claude Code 和 AI 智能体准备的营销技能包",
+  "ctx": "包含转化率优化、文案、SEO 等能力的 AI 营销技能包"
+ },
+ "github|firecrawl/firecrawl|firecrawl is the knowledge infrastructure to make your agents smarter. it connec": {
+  "zh": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
+  "ctx": "将各种网站内容转化为适合 AI Agent 读取的数据。"
+ },
+ "github|obra/superpowers|an agentic skills framework & software development methodology that works.": {
+  "zh": "obra/superpowers：好用的 Agent 技能框架与开发方法论",
+  "ctx": "旨在提升 AI 辅助软件开发效率的项目。"
+ },
+ "github|physicsdolphin/nv-uefi-unlocker|uefi pre-driver nvidia gpu unlocker ( ss+rebar+tpc etc.) for windows linux hacki": {
+  "zh": "physicsdolphin/nv-uefi-unlocker：NVIDIA GPU UEFI 预驱动解锁工具",
+  "ctx": "支持多平台的 GPU 性能与功能解锁工具。"
+ },
+ "github|togg53192-cmd/jailbreaks|list of all my jailbreaks": {
+  "zh": "togg53192-cmd/jailbreaks：各类越狱脚本与列表合集",
+  "ctx": "收录了作者整理的各类系统或设备越狱方法。"
+ },
+ "producthunt|dingbat|a free mac widget that tells you which app just dinged": {
+  "zh": "Dingbat：免费的 Mac 状态栏小组件，显示刚发声的应用",
+  "ctx": "帮助用户快速识别发出声音的 Mac 应用程序。"
+ },
+ "producthunt|wislet|your weather as a small living 3d island": {
+  "zh": "Wislet：将你的天气变成一座生动的微型 3D 小岛",
+  "ctx": "以三维视觉展示当前天气状况的趣味应用。"
+ },
+ "producthunt|bloodmotion|open-source software to turn html to video without a browser": {
+  "zh": "Bloodmotion：无需浏览器的开源 HTML 转视频工具",
+  "ctx": "方便开发者直接将网页动效或 HTML 转为视频文件。"
+ },
+ "producthunt|left on readme|see how you treat your coding agents, and what they cost": {
+  "zh": "Left on README：查看你如何对待你的 AI 编程助手及成本",
+  "ctx": "统计和分析 AI 编程 Agent 的使用情况与开销。"
+ },
+ "producthunt|github copilot automations for jetbrains|schedule recurring ai coding tasks in jetbrains ides": {
+  "zh": "GitHub Copilot Automations for JetBrains：在 JetBrains 中定时执行 AI 编程任务",
+  "ctx": "帮助开发者在 JetBrains IDE 中自动化处理代码。"
+ },
+ "producthunt|workflou|ai wrote your app. now see how it works.": {
+  "zh": "workflou：AI 帮你写好了应用，现在来看看它是怎么运作的",
+  "ctx": "帮助开发者理解和审阅 AI 生成的代码逻辑。"
+ },
+ "producthunt|remote for aware sessions|share a live coding agent session with a link": {
+  "zh": "Remote for Aware Sessions：通过链接分享实时的 AI 编程会话",
+  "ctx": "方便团队协作和展示 AI 辅助编码的实时进展。"
+ },
+ "producthunt|fumadocs factory|keep docs correct as code changes": {
+  "zh": "Fumadocs Factory：随着代码变更自动保持文档正确",
+  "ctx": "自动同步更新项目文档，防止文档内容过时。"
+ },
+ "producthunt|tesser|a cloud machine for every coding agent and worktree": {
+  "zh": "Tesser：为每个 AI 编程 Agent 和工作树提供独立云端虚拟机",
+  "ctx": "隔离并加速 AI 编程任务运行环境。"
+ },
+ "producthunt|cpm-o desktop|talk to your ai agent while it works": {
+  "zh": "CPM-o Desktop：边工作边与你的 AI Agent 语音交流",
+  "ctx": "支持桌面端实时的语音交互智能助手。"
+ },
+ "producthunt|magic middle click|middle click for the apple magic mouse": {
+  "zh": "Magic Middle Click：为苹果妙控鼠标增加中键点击功能",
+  "ctx": "改善 Apple Magic Mouse 在日常使用中的交互体验。"
+ },
+ "producthunt|anvil|train open models with claude code, codex, or any agent": {
+  "zh": "Anvil：用 Claude Code、Codex 或任意 Agent 训练开源模型",
+  "ctx": "面向 AI 开发者的高效开源模型训练工具。"
+ },
+ "producthunt|taperec - cassette memo|a tactile analog cassette voice recorder for iphone": {
+  "zh": "TapeREC - Cassette Memo：iPhone 上的拟真磁带语音备忘录",
+  "ctx": "采用复古磁带外观和音效的录音软件。"
+ },
+ "producthunt|ai usb hub|let your ai agent reboot one usb device at a time": {
+  "zh": "AI USB Hub：让你的 AI Agent 逐个重启 USB 设备",
+  "ctx": "通过智能体控制硬件接口排查外设故障。"
+ },
+ "producthunt|yapshelf|turn the ai chats you already have into a second brain": {
+  "zh": "YapShelf：将你现有的 AI 对话转化为第二大脑",
+  "ctx": "沉淀和整理日常与 AI 聊天产生的高价值知识。"
+ },
+ "producthunt|ideogram canvas|build reusable ai workflows for image, video and 3d": {
+  "zh": "Ideogram Canvas：为图像、视频和 3D 构建可复用的 AI 工作流",
+  "ctx": "一体化的多模态 AI 内容创作画布。"
+ },
+ "producthunt|tencent hy hypa|coding-agent harnesses, adapted to control robots": {
+  "zh": "Tencent Hy Hypa：适配机器人控制的编程 Agent 框架",
+  "ctx": "腾讯开源或相关团队推出的机器人控制技术。"
+ },
+ "producthunt|outpost|security for the machines that build software": {
+  "zh": "Outpost：为编写软件的机器提供安全保障",
+  "ctx": "保护 AI 编码环境与开发服务器的安全工具。"
+ },
+ "producthunt|git-jukebox|turn your github commits into a cozy little song": {
+  "zh": "git-jukebox：将你的 GitHub 提交记录变成一首温馨的小曲",
+  "ctx": "根据代码提交历史生成趣味音乐。"
+ },
+ "producthunt|viraldrop ai|start your next video from what already works in your niche": {
+  "zh": "ViralDrop AI：从你垂直领域已验证的爆款开启下一个视频",
+  "ctx": "基于热门内容分析来协助策划短视频。"
+ },
+ "googletrends|lily rose depp": {
+  "zh": "莉莉·罗斯·德普主演恐怖片《Werwulf》血腥场面吓退观众",
+  "ctx": "观众因恐怖片尺度过大纷纷中途离场。"
+ },
+ "googletrends|toledo vs michigan": {
+  "zh": "托莱多大学对阵密歇根大学男篮比赛前瞻与预测",
+  "ctx": "两支大学球队即将展开激烈的篮球对决。"
+ },
+ "googletrends|kate middleton ring stack change": {
+  "zh": "凯特·米德尔顿圣诞节叠戴戒指是否打破了王室礼仪？",
+  "ctx": "王室成员的时尚搭配引发外界关于传统的讨论。"
+ },
+ "googletrends|carlos alcaraz": {
+  "zh": "卡洛斯·阿尔卡拉斯与亚历山大·兹维列夫赛前训练引发热议",
+  "ctx": "两人在六王大满贯赛前的同场训练受到球迷关注。"
+ },
+ "googletrends|sheryl lee ralph": {
+  "zh": "雪莉·李·拉尔夫 70 岁生快！图辑回顾艾美奖视后演艺生涯",
+  "ctx": "媒体通过照片回顾这位知名女演员的代表作与人生。"
+ },
+ "googletrends|michael schumacher": {
+  "zh": "迈克尔·舒马赫的布加迪 EB110 Super Sport 跑车即将拍卖",
+  "ctx": "车王曾拥有的珍贵超跑估价达数百万美元。"
+ },
+ "googletrends|meghan markle news": {
+  "zh": "梅根·马克尔透露哈里王子曾带她去见她的偶像并激动不已",
+  "ctx": "梅根在采访中分享了与哈里王子的追星趣事。"
+ },
+ "googletrends|wilmerhale": {
+  "zh": "报道称中国情报人员曾利用 WilmerHale 律所律师针对美国外交官",
+  "ctx": "涉及跨国安全与知名律所的敏感地缘政治新闻。"
+ },
+ "googletrends|six kings slam": {
+  "zh": "德约科维奇击败世界第一兹维列夫，将争夺六王大满贯 600 万奖金",
+  "ctx": "网坛顶尖选手在沙特表演赛中会师决赛。"
  }
 }
