@@ -16,7 +16,7 @@ angle: "简述搜索巨头 Perplexity 在内容安全与网络防御上的轻量
 title_idea: "Perplexity推安全模型：一步完成威胁识别"
 primary_url: "https://www.producthunt.com/products/perplexity-ai"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

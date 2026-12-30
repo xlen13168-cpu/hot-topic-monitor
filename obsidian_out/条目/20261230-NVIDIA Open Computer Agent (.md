@@ -16,7 +16,7 @@ angle: "剖析英伟达入局电脑操作代理（Computer-Use Agent）的底层
 title_idea: "英伟达开源NOCA：巨头入局电脑操作AI意味着什么"
 primary_url: "https://www.producthunt.com/products/nvidia"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

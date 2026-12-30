@@ -16,7 +16,7 @@ angle: "结合代码与3D渲染效果，拆解自然语言驱动图形渲染对�
 title_idea: "打字直接生成3D与视频？这个开源渲染引擎火了"
 primary_url: "https://github.com/shinyobjectz/raea"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

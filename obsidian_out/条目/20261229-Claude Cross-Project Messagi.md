@@ -16,7 +16,7 @@ angle: "探讨让大模型掌管账号登录权限后的安全性与实际自动
 title_idea: "让AI替你登录网站打工，真能保证安全吗？"
 primary_url: "https://www.producthunt.com/products/claude"
 first_seen: 2026-12-29
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

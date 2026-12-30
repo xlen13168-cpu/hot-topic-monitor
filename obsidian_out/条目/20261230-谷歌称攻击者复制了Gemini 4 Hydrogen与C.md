@@ -16,7 +16,7 @@ angle: "复盘测试环境真实数据脱敏缺陷与权限配置漏洞，警示
 title_idea: "测试环境数据泄露引爆外网：开发者的致命疏忽在哪"
 primary_url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

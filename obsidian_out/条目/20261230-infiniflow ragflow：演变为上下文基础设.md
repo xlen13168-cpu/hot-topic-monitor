@@ -16,7 +16,7 @@ angle: "大模型知识库痛点破解：RAGFlow如何重塑上下文检索基�
 title_idea: "企业知识库落地难？开源RAGFlow用Agent重构检索"
 primary_url: "https://github.com/infiniflow/ragflow"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

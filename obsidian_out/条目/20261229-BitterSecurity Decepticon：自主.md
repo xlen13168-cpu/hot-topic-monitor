@@ -16,7 +16,7 @@ angle: "客观解析AI自主黑客工具的演进，探讨防御体系面临的�
 title_idea: "全自动黑客AI代理开源：红蓝对抗迎来大洗牌？"
 primary_url: "https://github.com/BitterSecurity/Decepticon"
 first_seen: 2026-12-29
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

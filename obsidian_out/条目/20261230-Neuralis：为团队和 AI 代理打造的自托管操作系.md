@@ -16,7 +16,7 @@ angle: "从人机协作到Agent托管：本地部署AI操作系统新形态"
 title_idea: "人与AI共同办公：自托管AI系统Neuralis上线"
 primary_url: "https://www.producthunt.com/products/neuralis"
 first_seen: 2026-12-30
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

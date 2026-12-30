@@ -16,7 +16,7 @@ angle: "面向信息过载的内容创作者，展示如何用本地开源AI定�
 title_idea: "拒绝信息过载！用这个开源AI打造专属新闻雷达"
 primary_url: "https://github.com/Thysrael/Horizon"
 first_seen: 2026-12-29
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]

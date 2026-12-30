@@ -16,7 +16,7 @@ angle: "从游戏开发者与独立创作者生产力跃迁的角度，展示自
 title_idea: "输入一句话做款像素游戏？这个开源项目火了"
 primary_url: "https://github.com/0x0funky/agent-sprite-forge"
 first_seen: 2026-12-29
-last_seen: "2026-12-30T14:56:21+08:00"
+last_seen: "2026-12-30T14:56:00+08:00"
 latest_date: 2026-12-30
 latest_slot: "晚报"
 tags: [选题卡片, 热点监控]
