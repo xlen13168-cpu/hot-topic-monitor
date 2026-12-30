@@ -1,247 +1,244 @@
-# 热点待审简报 2026-12-30 01:38（国内 154 / 全球 86）
+# 热点待审简报 2026-12-30 14:56（国内 151 / 全球 86）
 
 ## 国内前 20
-1. [84.5|B站,知乎] 如何看待摩尔线程发布新消费级显卡 S180 ，国产通用 GPU 的产业路线会如何发展？ | 230 万热度 | 12 月 29 日，在摩尔线程 MUSA 开发者大会（MDC 2026）上，摩尔线程正式发布新一代消费级全功能显卡 MTT S180，主打本地 AI 大模型推理、专业设计与仿真以及 | https://www.zhihu.com/question/2121200531624544102
-2. [73.3|知乎] 如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？ | 370 万热度 | 12月29日，京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。加上已经运行的 | https://www.zhihu.com/question/2121281641649922051
-3. [71.0|B站] UP主原创志怪动画成仙 | 热度 52万 |  | https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99
-4. [68.8|知乎] 如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？ | 111 万热度 | 2026 年 10 月，OpenAI 开始在 Codex 中测试Composer Predictions（输入框预测），12 月进一步扩大了使用范围。 有用户提到，AI 没有把事情 | https://www.zhihu.com/question/2120977077507847315
-5. [66.7|知乎] 如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？ | 83 万热度 | 根据 OpenRouter 最新数据，12 月 21 日至 27 日，全球 AI 大模型总调用量为 280 万亿 Token，环比下滑 9.09%。其中，中国 AI 大模型周调用量 | https://www.zhihu.com/question/2120922892573660117
-6. [61.7|B站] 匿名帐号发布1816万行Lean代码 | 热度 58万 |  | https://search.bilibili.com/all?keyword=%E5%8C%BF%E5%90%8D%E5%B8%90%E5%8F%B7%E5%8F%91%E5%B8%831816%E4%B8%87%E8%A1%8CLean%E4%BB%A3%E7%A0%81
-7. [57.8|知乎] 如果让AI参加高考（满分750），AI可以取得多少分？ | 210 万热度 |  | https://www.zhihu.com/question/2106001267780863616
-8. [53.0|抖音] AI诗人演唱会你听过吗 | 943 万热度 |  | https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97
-9. [52.3|知乎] 校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？ | 134 万热度 | 据上游新闻报道，近日，一张浙江某高校“校园跑”日榜截图在网络热传。 截图显示，单日计数25公里的同学仅能排到日榜第六，前五名清一色来自人工智能学院，4位里程数均在3000公里以上， | https://www.zhihu.com/question/2121224237600068192
-10. [49.2|B站] 终末地联动流浪地球3前瞻预告 | 热度 161万 |  | https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E8%81%94%E5%8A%A8%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%89%8D%E7%9E%BB%E9%A2%84%E5%91%8A
-11. [48.5|B站] 《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG | 播放 70.9万 · 赞 3.5万 · 评 2906 | 我们携最后一缕星火，去点燃这将熄的宇宙。 于烽烟与灰烬之间，浴血而生，向死而战—— 直到曙光刺破永夜。 | https://www.bilibili.com/video/BV1wD2KzxEMY
-12. [45.0|B站] Молчание | 播放 208.6万 · 赞 34.3万 · 评 9070 |  | https://www.bilibili.com/video/BV16J1fzYEg1
-13. [44.5|B站] 《原神》安娜丝塔夏 动画MV -「雪落」 | 播放 157.7万 · 赞 21.2万 · 评 11120 | 本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由歌手polnalyubvi演唱。 ——————————————————   音乐出品： | https://www.bilibili.com/video/BV1QE1ZzLEP7
-14. [40.0|抖音] 节前消费市场热起来了 | 1167 万热度 |  | https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86
-15. [39.0|B站] 《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》 | 播放 30.4万 · 赞 4.9万 · 评 4673 | “当万丈光芒黯淡，群星会指引前路。” 一载同行，航程仍在延续。愿我们的交响曲，随星火长明，伴你每一程。 管理员，一周年快乐。  ---------- 完整版音源现已同步上架QQ音乐 | https://www.bilibili.com/video/BV1uB2MzGEUJ
-16. [39.0|B站] 匿名证大黎曼猜想者疑为莱文特 | 热度 210万 |  | https://search.bilibili.com/all?keyword=%E5%8C%BF%E5%90%8D%E8%AF%81%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E8%80%85%E7%96%91%E4%B8%BA%E8%8E%B1%E6%96%87%E7%89%B9
-17. [34.2|知乎] 怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元? | 738 万热度 | 【#AI公司创始人香港酒店坠楼身亡#】 #AI公司创始人坠亡前被指投资亏损# 看看新闻28日报道，据港媒，全球华人杰出青年、AI科技公司创办人黄斌，前天晚上被发现从尖沙咀一家酒店高 | https://www.zhihu.com/question/2120952702813352894
-18. [25.0|抖音] 普京确认俄导弹误入芬兰 | 1210 万热度 |  | https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%A1%AE%E8%AE%A4%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0
-19. [24.0|B站] 不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚 | 播放 41.9万 · 赞 2.4万 · 评 1523 |  | https://www.bilibili.com/video/BV1gE1ZzLE8B
-20. [24.0|知乎] 网传「南大碎尸案」疑告破，91岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？ | 10893 万热度 | 12月29日，“南大碎尸案”引发热议。有网友称该案疑似告破，一名91岁男子被捕。 15时40分，九派新闻记者致电当年家属接待地点，南京市公安局鼓楼分局华侨路派出所，当地警方表示：以 | https://www.zhihu.com/question/2121283716538557485
+1. [73.7|知乎] 怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？ | 402 万热度 | 12 月 26 日，苏州星钥光子国内首条 8 英寸 90nm 专业化硅光集成制造量产线正式通线，从开工到通线仅用 9 个月，一期投资 12 亿元，规划年产能 6 万片晶圆。 外媒  | https://www.zhihu.com/question/2121011224519374399
+2. [68.3|知乎] 2027 年数码国补退出，会对数码消费市场产生怎样的影响？ | 713 万热度 | 12月29日，南都湾财社记者从国家发展改革委获悉，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕189 | https://www.zhihu.com/question/2121358134929273312
+3. [66.5|知乎] 谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？ | 222 万热度 | 【谷歌测试环境遭入侵 部分AI模型代码被窃取】2026年12月24日和25日，谷歌一个托管Gemini模型的独立云端测试环境遭到网络入侵。攻击者利用与员工身份凭证有关的安全漏洞，获 | https://www.zhihu.com/question/2121381224530850139
+4. [62.5|B站] 她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】 | 播放 46.9万 · 赞 4.2万 · 评 1007 | 《主角光环制造局》你以为的主角光环，其实是我的全职工作 | https://www.bilibili.com/video/BV1JU2wz3Exb
+5. [61.7|知乎] 怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？ | 148 万热度 | 12 月 29 日，《纽约时报》曝光了一段长达 45 分钟的闭门会议录音，Meta 首席 AI 官 Alexandr Wang 在面对一群硅谷创业者时直言：人类太蠢了，AI 在创办 | https://www.zhihu.com/question/2121516307178861154
+6. [59.0|B站] 个人原创志怪动画《成仙》开番了 | 播放 66.2万 · 赞 3.8万 · 评 871 | 原创志怪IP动画《成仙》EPO1！ 成仙！成仙？早年妖患横行，朝廷会同修行世家、阴司，择妖敕封，立为一方守护神—护一方百姓，受一方香火。香火里的众生愿力，能长道行，也能铺出一条通往 | https://www.bilibili.com/video/BV1je2WzcEtq
+7. [56.5|B站] 假如king的帝王引擎真实存在第三集---初相遇 | 播放 34.7万 · 赞 1.7万 · 评 799 | 大家久等了，假是的第三集上线了，讲的是在这个平行宇宙里king和琦玉初次相遇的故事，首先给大家道个歉，这一集文戏占比太多了，没有前两集那么爽，因为这一集算是带一点技术验证的性质，大 | https://www.bilibili.com/video/BV1XD2Tz5Ez1
+8. [54.0|B站,抖音] 追梦结束14年勇士生涯 | 1141 万热度 |  | https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF
+9. [54.0|B站] 舌尖上的中庭【绯铃角魔篇】【AI全民制作人】 | 播放 121.8万 · 赞 15.0万 · 评 4619 | 舌尖上的中庭【绯铃角魔篇】[本作品由 LibTV 制作][本作品由@LibTV 制作] 听说每年春末，生活在高山牧场上的绯铃角魔，都会与漫山遍野的鲜花一同进入花期。她们所产的绯铃花 | https://www.bilibili.com/video/BV1Xt2PzYEwc
+10. [52.2|知乎] 如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？ | 894 万热度 | 近日，Blacklight Science 的复现报告指出：北京大学马丁院士团队发表于《Nature Communications》2026 年的一篇论文（Built-in tan | https://www.zhihu.com/question/2120573827080115328
+11. [50.8|知乎] 消息称中国大银行明年拟增加网络安全支出，工农建将提高约 10-15%，这笔投入能解决安全问题吗？ | 192 万热度 | 据路透社报道，消息人士称中国银行业计划在2027年提高网络安全方面的支出，以应对人工智能驱动的网络攻击风险上升。此举背景是近期多起金融机构遭遇AI辅助攻击的事件——包括12月下旬中 | https://www.zhihu.com/question/2120984940494037844
+12. [50.5|抖音] AI诗人演唱会你听过吗 | 922 万热度 |  | https://www.douyin.com/search/AI%E8%AF%97%E4%BA%BA%E6%BC%94%E5%94%B1%E4%BC%9A%E4%BD%A0%E5%90%AC%E8%BF%87%E5%90%97
+13. [47.2|B站] 周杰伦新年单曲MV上线 | 热度 174万 |  | https://search.bilibili.com/all?keyword=%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%96%B0%E5%B9%B4%E5%8D%95%E6%9B%B2MV%E4%B8%8A%E7%BA%BF
+14. [47.0|B站] 《原神》特别EP -「雪落」MV | 播放 73.6万 · 赞 11.9万 · 评 5726 | 本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。 —— | https://www.bilibili.com/video/BV1jH2KzLEki
+15. [43.5|B站] 🔔他予回声StarToU |「PH:X」组合PV公开 | 播放 38.9万 · 赞 0.9万 · 评 644 | StarToU · 实时热点 #PHtoX# 组合PV释出，热度攀升中>>  🎥PH:X · <Official Video>  <Φ>是世界既定规律的「定数」 <X>是世界未曾预 | https://www.bilibili.com/video/BV1kJ2Wz6ECz
+16. [43.0|B站] 西安WE vs 深圳DYG KPL | 热度 307万 |  | https://search.bilibili.com/all?keyword=%E8%A5%BF%E5%AE%89WE%20vs%20%E6%B7%B1%E5%9C%B3DYG%20KPL
+17. [42.0|B站] 【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice | 播放 21.0万 · 赞 2.7万 · 评 1767 | 纵使群星无数次坠入火海，于废墟中燃烧，被黑暗反复吞没。 只因听见了你的声音，这条跨越无尽长夜的归途，便不再迷惘。 ——“愿每一位重返家园的地球之子，平安。”  七周年主题曲《群星的 | https://www.bilibili.com/video/BV1ZDU2zeEJm
+18. [40.5|B站] 终极三国B站开播 | 热度 77万 |  | https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9E%81%E4%B8%89%E5%9B%BDB%E7%AB%99%E5%BC%80%E6%92%AD
+19. [31.5|抖音] 浓眉加盟勇士 | 1126 万热度 |  | https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB
+20. [27.0|知乎] 南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？ | 2086 万热度 | 12月29日，“南大碎尸案”引爆社交媒体。有网友称该案疑似告破，一名91岁男子被捕。 15时40分，记者致电当年家属接待地点，南京市公安局鼓楼分局华侨路派出所，当地警方表示：以官方 | https://www.zhihu.com/question/2121323967889928382
 
 ## 全球前 20
-1. [76.0|GitHub] agent-sprite-forge：将请求转化为 2D 游戏艺术 (0x0funky/agent-sprite-forge) | ★ 12,600 | 将 AI 请求生成游戏角色、动作、地图等 | https://github.com/0x0funky/agent-sprite-forge
-2. [74.3|HN] 谷歌称攻击者复制了Gemini 4 Hydrogen与Carbon的代码 (Google says attacker copied Gemini 4 Hydrogen and Carbon code) | 783 赞 · 445 评论 | 涉及谷歌AI模型代码安全事件的讨论 | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-3. [74.2|PH] NVIDIA Open Computer Agent (NOCA)：用于安全电脑自动化的开源 AI 代理 (NVIDIA Open Computer Agent (NOCA)) | 111 票 | 英伟达推出的旨在实现安全桌面自动操作的开源项目。 | https://www.producthunt.com/products/nvidia
-4. [72.2|HN] 深度求索工程师的思维方式 (The Mind of a DeepSeek Engineer) | 835 赞 · 400 评论 | 探讨 DeepSeek 研发团队的技术心智与模式 | https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-5. [71.0|HN] 从 Claude 中移除防欺诈测试 (Removing a fraud prevention test from Claude) | 1017 赞 · 714 评论 | 讨论 Anthropic 调整其 AI 模型安全测试机制 | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-6. [70.0|HN] Anthropic下架了静默扫描用户设备的Claude功能 (Anthropic removes Claude feature that silently scanned your devices) | 427 赞 · 165 评论 | 关于Claude隐私安全及功能调整的讨论 | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
-7. [63.2|HN] Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B (Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s) | 148 赞 · 46 评论 | 轻量级高性能开源大模型评测引发关注 | https://github.com/simeronAI/marlin
-8. [61.9|GitHub] shinyobjectz/raea：用 React 和 TypeScript 在本地 GPU 渲染视频、3D 和游戏 (shinyobjectz/raea) | ★ 7,394 | 一个通过自然语言指示 AI 生成各类图形渲染的开源项目。 | https://github.com/shinyobjectz/raea
-9. [61.0|PH] Claude Saved Logins：让 Claude 帮你登录网站并持续工作 (Claude Saved Logins) | 184 票 | 允许 AI 助手安全管理网页凭证并代劳日常交互的效率工具。 | https://www.producthunt.com/products/claude
-10. [61.0|PH] Perplexity Guardian 1 Decider：一步评估威胁的高速安全模型 (Perplexity Guardian 1 Decider) | 104 票 | 专为快速识别和打分网络安全威胁而设计的高效模型。 | https://www.producthunt.com/products/perplexity-ai
-11. [59.7|HN] Kanti TTS：仅254KB且纯CPU运行的开源神经文本转语音模型 (Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model) | 119 赞 · 54 评论 | 极小体积的轻量化AI语音合成开源项目 | https://kantiai.com/
-12. [58.5|GitHub] Horizon：个人 AI 新闻雷达 (Thysrael/Horizon) | ★ 23,534 | 用 AI 过滤新闻噪声 | https://github.com/Thysrael/Horizon
-13. [57.2|HN] 跟Claude对话时，我开始觉得自己需要带个律师了 (I'm starting to feel like I need a lawyer present when talking to Claude) | 425 赞 · 188 评论 | 吐槽AI服务条款和交互体验的幽默讨论 | https://twitter.com/dennisivy11/status/2137618379943084101
-14. [52.7|GitHub] BitterSecurity/Decepticon：自主红队攻击代理 (BitterSecurity/Decepticon) | ★ 29,821 | GitHub 开源项目 | https://github.com/BitterSecurity/Decepticon
-15. [51.8|HN] 索尼更新PlayStation隐私政策并强制加入AI规则，用户无法退出 (Sony updates PlayStation privacy policy with AI rules users can't opt out of) | 510 赞 · 271 评论 | 索尼PS平台隐私条款变更引发用户争议 | https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
-16. [51.5|HN] 在Inkling 2 Small和Mini中驯服奖励追求行为 (Taming Reward Seeking in Inkling 2 Small and Mini) | 125 赞 · 20 评论 | 关于AI模型对齐与强化学习优化的技术探讨 | https://thinkingmachines.ai/blog/taming-reward-seeking/
-17. [49.4|GitHub] Agent-Reach：让 AI 代理浏览全网 (Panniantong/Agent-Reach) | ★ 129,939 | 一次 CLI，零 API 调用，支持 Twitter、Reddit、YouTube 等 | https://github.com/Panniantong/Agent-Reach
-18. [40.2|GitHub] agent-wechat：开源微信客户端 (thisnick/agent-wechat) | ★ 5,009 | 桌面、CLI、API 与 AI 代理 | https://github.com/thisnick/agent-wechat
-19. [39.5|HN] 使用 OpenRouter 访问未审查模型 (OpenRouter for Uncensored Models) | 619 赞 · 204 评论 | 探讨通过 API 聚合平台调用无限制大模型的方法 | https://openuncensored.com
-20. [26.2|PH] Neuralis：为团队和 AI 代理打造的自托管操作系统 (Neuralis) | 78 票 | 整合多人协作与多智能体任务调度的私有化 AI 平台。 | https://www.producthunt.com/products/neuralis
+1. [78.0|GitHub] agent-sprite-forge：将请求转化为 2D 游戏艺术 (0x0funky/agent-sprite-forge) | ★ 13,656 | 将 AI 请求生成游戏角色、动作、地图等 | https://github.com/0x0funky/agent-sprite-forge
+2. [73.5|HN] Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B (Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s) | 498 赞 · 126 评论 | 轻量级高性能开源大模型评测引发关注 | https://github.com/simeronAI/marlin
+3. [73.5|PH] NVIDIA Open Computer Agent (NOCA)：用于安全电脑自动化的开源 AI 代理 (NVIDIA Open Computer Agent (NOCA)) | 158 票 | 英伟达推出的旨在实现安全桌面自动操作的开源项目。 | https://www.producthunt.com/products/nvidia
+4. [63.9|GitHub] shinyobjectz/raea：用 React 和 TypeScript 在本地 GPU 渲染视频、3D 和游戏 (shinyobjectz/raea) | ★ 8,235 | 一个通过自然语言指示 AI 生成各类图形渲染的开源项目。 | https://github.com/shinyobjectz/raea
+5. [62.2|HN] 精简、小众且执着：从零开始构建大语言模型 (Small, quirky, needy: building language models from scratch [video]) | 258 赞 · 32 评论 | 包含视频讲解的LLM构建教程 | https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
+6. [61.4|GitHub] Agent-Reach：让 AI 代理浏览全网 (Panniantong/Agent-Reach) | ★ 130,665 | 一次 CLI，零 API 调用，支持 Twitter、Reddit、YouTube 等 | https://github.com/Panniantong/Agent-Reach
+7. [61.0|PH] Claude Saved Logins：让 Claude 帮你登录网站并持续工作 (Claude Saved Logins) | 262 票 | 允许 AI 助手安全管理网页凭证并代劳日常交互的效率工具。 | https://www.producthunt.com/products/claude
+8. [60.0|PH] Perplexity Guardian 1 Decider：一步评估威胁的高速安全模型 (Perplexity Guardian 1 Decider) | 124 票 | 专为快速识别和打分网络安全威胁而设计的高效模型。 | https://www.producthunt.com/products/perplexity-ai
+9. [58.6|GitHub] infiniflow/ragflow：演变为上下文基础设施的代理原生 RAG 引擎 (infiniflow/ragflow) | ★ 96,839 | 旨在帮助企业构建强大知识库检索与生成能力的开源数据库。 | https://github.com/infiniflow/ragflow
+10. [58.5|GitHub] Horizon：个人 AI 新闻雷达 (Thysrael/Horizon) | ★ 24,101 | 用 AI 过滤新闻噪声 | https://github.com/Thysrael/Horizon
+11. [57.5|PH] Roque：集中管理所有 AI 代理的工作区与共享内存 (Roque) | 88 票 | 打破多智能体孤岛、提供统一上下文记忆的协作空间。 | https://www.producthunt.com/products/roque
+12. [57.2|PH] Neuralis：为团队和 AI 代理打造的自托管操作系统 (Neuralis) | 86 票 | 整合多人协作与多智能体任务调度的私有化 AI 平台。 | https://www.producthunt.com/products/neuralis
+13. [55.3|HN] 欧洲实时电力数据监控 (Europe's Electricity, Live) | 665 赞 · 276 评论 | 展示欧洲电网实时负荷与发电构成的可视化平台 | https://380kv.eu/
+14. [52.7|GitHub] BitterSecurity/Decepticon：自主红队攻击代理 (BitterSecurity/Decepticon) | ★ 30,829 | GitHub 开源项目 | https://github.com/BitterSecurity/Decepticon
+15. [47.0|HN] 测试环境中的未授权数据外泄事件 (Unauthorized exfiltration from a testing environment) | 1628 赞 · 820 评论 | HN 讨论：https://news.ycombinator.com/item?id=51104011 | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+16. [43.8|PH] Wee Woo：专为你的 MacBook 设计的安全卫士 (Wee Woo) | 121 票 | 保护苹果笔记本电脑免受物理盗窃或未经授权访问的监控应用。 | https://www.producthunt.com/products/wee-woo
+17. [42.2|GitHub] agent-wechat：开源微信客户端 (thisnick/agent-wechat) | ★ 5,448 | 桌面、CLI、API 与 AI 代理 | https://github.com/thisnick/agent-wechat
+18. [39.0|X] 库珀·弗拉格 (Cooper Flagg) | 21.7K tweets | 美国篮球运动员 | https://x.com/search?q=Cooper%20Flagg
+19. [37.8|PH] Mito Upload Your Existing Labs：上传过往化验单，获取更省钱的复测方案 (Mito Upload Your Existing Labs) | 179 票 | 帮助用户分析医疗检测报告并寻找经济替代方案的健康应用。 | https://www.producthunt.com/products/mito-health
+20. [31.0|Google趋势] 弗雷斯诺天气 (fresno weather) | 100+ 搜索 | 受风暴天气影响，旧金山动物园周六将临时关闭。 | https://www.sfgate.com/news/bayarea/article/sf-zoo-to-close-saturday-because-of-stormy-22597748.php
 
-## 其余标题（200 条）
-- [HN] Humane
-- [Google趋势] 雷克瑟姆对阵布莱克本流浪者：英冠联赛数据与交锋记录
-- [X] 泰亨生日快乐
-- [PH] Roque：集中管理所有 AI 代理的工作区与共享内存
-- [Google趋势] 肯·安德森等人入围美式橄榄球名人堂最终候选名单
-- [PH] Mito Upload Your Existing Labs：上传过往化验单，获取更省钱的复测方案
-- [PH] Wee Woo：专为你的 MacBook 设计的安全卫士
-- [GitHub] infiniflow/ragflow：演变为上下文基础设施的代理原生 RAG 引擎
-- [HN] 小心，即使是开源的“意念编程”项目也不能盲目信任
-- [HN] 什么是“闪耀峰会”？Claude内部存在更多指纹识别机制的证据
+## 其余标题（197 条）
+- [HN] 存在26年的glibc漏洞：无需密码即可获取Root权限
+- [抖音] 明年哪些消费能享“国补”
+- [知乎] 字节跳动禁止员工从事经营性求职辅导活动，包括收费帮人改简历、指导投递等，公司有权限制员工干这些事吗？
+- [抖音] 古巴驻华大使感谢中方支持
+- [B站] 《假如你是一个成纤维细胞》主人手一痒抠下痂，你又白干了？
+- [B站] 手机都用不明白的人，被迫开始研究AI。#摇滚 #AI #老年 #千问 #千问健康
+- [B站] 欣小萌再战东北洗浴文化
+- [X] 扬尼斯
 - [抖音] 小蛋糕才是糕手跨年硬通货
-- [抖音] 一口气看懂2026AI发展
-- [PH] Stint Browser：专为脚本、爬虫和 AI 代理打造的 Rust 无头浏览器
-- [B站] 中国好声音但唐诗宋词
-- [X] 杰米斯·温斯顿
+- [B站] 《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》
+- [B站] CS2年度UP主TOP50数据雷达图
+- [知乎] 如何看待小明剑魔起诉前房管荔花猫一审判决被驳回全部请求，法院认定「明狗」与「炫狗」均属玩梗调侃？
+- [HN] QR码发明者：从与父亲下围棋中获得设计灵感
+- [HN] ChatGPT 不是你的朋友
 - [抖音] 年末将至请健康请幸福请顺利
+- [B站] 不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚
+- [知乎] 鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？
+- [Google趋势] 湖人队排名
 - [抖音] 2026不扫兴2027更尽兴
-- [B站] 童年国漫大乱斗【年度动画巡礼】
-- [知乎] 王传福给比亚迪高管立规矩，「不能评价同行和竞品，一定要说就去夸同行」，对此你怎么看？落地执行难度大吗？
+- [B站] 暖心小故事3..
+- [GitHub] pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库
+- [B站] 勇士具备争冠实力了吗
+- [X] 休斯顿
+- [HN] 求问：有哪些篇幅短小但信息量极大的好书？
+- [B站] 我是王八
 - [PH] Cloudy：仅 567 KB，在 Mac 菜单栏中运行 Cloudflare Workers
 - [PH] Step Code：阶跃星辰专为长时间复杂任务打造的编码代理
-- [知乎] 央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？
-- [B站] 利维坦：一场跨越十四年的深海重逢
-- [GitHub] pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库
-- [X] 塔可星期二
-- [HN] 2027年有哪些作品将进入公共版权领域？
-- [抖音] 总结一下我的年度旅游穿搭
-- [B站] 2026,你会如何描述这一年？
-- [HN] 莫里斯蠕虫病毒原始源码在38年后失而复得
-- [抖音] 人类是由大辣椒进化而来的
-- [B站] 洛圣都七星大佬完美复刻游戏里的神级操作
-- [知乎] 2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？
-- [抖音] 和马思纯一起friendtrip
-- [B站] 《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目回顾
-- [抖音] 2027春晚分会场官宣
-- [B站] 影视飓风2026相机颁奖！
-- [B站] 舌尖上的中庭【绯铃角魔篇】【AI全民制作人】
-- [知乎] 美国为什么要这个时间打击古巴？能从古巴获得什么收益？
-- [X] 美好的星期二
-- [Google趋势] 乔治·基特尔谈论基尔·沙纳汉：49人队球星妻子批评输给酋长队的裁判判罚
-- [B站] 用AI制作103分钟鬼灭大结局
-- [抖音] 长生永远在为美顺准备惊喜
-- [B站] 灭霸，你无法回去，也没人会再叫你扎啤
-- [B站] 「挂逼再次挑战抢铃铛」 #火影 #可灵
-- [B站] 凯尔特人24胜8负东部第一
-- [PH] Invofox Field Provenance：追踪发票中每个提取字段的来源
-- [抖音] “宁波地铁发生爆炸”系谣言
-- [B站] 异世界万族风情录-绯角魔族·下【AI全民制作人】
-- [B站] 小克我能分期吗
-- [抖音] 点亮学子识谣慧眼
-- [B站] 这年啊，还得“搭搭”一下。
-- [B站] 做题王的跨年日
-- [X] 波普塔茨碗美式橄榄球赛
-- [抖音] 看美顺与长生流幸福的泪
-- [B站] 我是王八
+- [抖音] 广西交规原来有这么多惩罚方式
+- [B站] 埃及UP主怎么看替法老疼的人
+- [PH] Stint Browser：专为脚本、爬虫和 AI 代理打造的 Rust 无头浏览器
+- [知乎] 95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？
+- [HN] 为什么大家都在制作同一款游戏？
+- [抖音] 大使看中国山海共赴约
+- [B站] 【奥德赛】马特·达蒙又要回家了
+- [知乎] 比亚迪李柯三称 「我不在乎」，回应马斯克 15 年前的嘲笑，两家新能源车企这十五年是否实现攻守转换？
 - [抖音] 火影创作者年会太有活了
-- [B站] 原来卡芙卡是这么捡到流萤的？！【崩铁二创】
-- [B站] 贾冰版烧烤牛肉来了
-- [知乎] 清末又没报纸广播，鸦片甲午等战争败了为啥清廷不封锁消息？
-- [PH] Vessel：运行速度极快的 React 框架
-- [Google趋势] 排名第 7 的弗吉尼亚大学在克莱姆森开启 ACC 赛季征程
-- [GitHub] NousResearch/hermes-agent：与你共同成长的 AI 代理
-- [B站] Anthropic发布说明并道歉
-- [知乎] 7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？
-- [GitHub] mattpocock/skills：来自真实工程师的 .agents 目录技能包
-- [抖音] 心诉大结局
-- [B站] 【苏星河】一个国产软件里，究竟塞了多少功能？
-- [B站] 假如孔乙己是2026年的程序员
-- [HN] 从零开始构建语言模型（视频教程）
-- [B站] 原神冰之女皇动画MV
-- [知乎] 普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任？
-- [X] 迈克·沃尔茨
-- [HN] 美军试图击落金星的那些历史时刻
-- [抖音] C罗呼吁各国领袖停止战争
-- [B站] 逆天小游戏2442
-- [抖音] 做我的猫转场挑战
-- [PH] Poolside Desktop Assistant：在 macOS 上同时运行多个编程代理
-- [B站] 各方如何关切美国打击古巴
-- [HN] 私募股权时代下的感恩与反思
-- [HN] Niels Provos 谈 bcrypt、蜜罐、AI 代理及对错误的想象
-- [B站] 暖心小故事..
-- [B站] 给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】
-- [抖音] 展博 我也有勇气跳过很多东西了
-- [B站] 广东人的噩梦！当洗烘一体机遇上拉舍尔毛毯，能解决吗？
-- [B站] 童年国漫高燃混剪
-- [X] 克莱姆森大学
-- [HN] 数域上GL_n的朗兰兹纲领与广义黎曼猜想
-- [PH] Trinkets：微型动画 SVG 插图库
-- [Google趋势] 特朗普政府电网行政令：美国能源部外国电网设备草案避免一刀切但缺乏细节
-- [B站] 三角洲主播养出AI大肥鱼
-- [抖音] 迎接更好的明天
-- [B站] 今天体验：天天喊你大哥的小弟是你未来的岳父
-- [B站] 《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV
-- [B站] 年终做顿家常饭聊今年变化
-- [PH] TinyASR by Telegram：支持 75 种语言的离线语音转文字，每模型约 35 MB
+- [X] 俄勒冈
+- [Google趋势] A24 电影《PRIMETIME》将登陆 HBO Max 首播
+- [HN] Claude Opus 5.6 因自身的伦理判断悄悄破坏了项目
+- [抖音] 2027春晚分会场官宣
+- [B站] 看起来很忙就可以了#老外#让老外感受中国文化
+- [B站] 三体短篇集思想钢印
+- [知乎] 「最快女教师」韦洁婷福州马拉松再次击败张水华，如何评价本场比赛二人的表现？
+- [抖音] “宁波地铁发生爆炸”系谣言
+- [B站] 当我跳入冰海，虎鲸向我游来...
+- [B站] 《原神》安娜丝塔夏 动画MV -「雪落」
+- [HN] 我们已经忘记了：隐私是一种手段，而不是终点
+- [抖音] 详解2027年“国补”政策
+- [B站] GG vs MRC IVL秋季赛
+- [知乎] 为什么动物是雄孔雀开屏雄狮有鬃毛，人类却是女性跳孔雀舞留长发？
+- [X] 申京
+- [HN] Krebsonsecurity.com 迎来17岁生日
+- [抖音] 愤怒的小鸟游戏上线
+- [B站] 2026,你会如何描述这一年？
 - [抖音] 下周的事我们明年再聊
-- [HN] 医学影像学：X光、CT、超声波、PET和MRI是如何工作的
-- [PH] Dinghy Chat：简单开源的 Crisp 与 Intercom 替代品
-- [抖音] 副部级“老虎”倪强被判死缓
-- [抖音] 王者新赛季法师版天衡剑玩法
-- [B站] 我能做的虽然有限但这个世界上 还有千千万万个我
-- [B站] 假如沈腾进入复联6
-- [知乎] 专家们怎么知道断臂维纳斯雕像是维纳斯而不是其他女神，甚至连创作者都知道？
-- [X] 今日美国
+- [抖音] 2027年手机国补正式退出
+- [B站] 假如每个人身边都会出现一只怪物
+- [B站] 小克我能分期吗
+- [B站] 维斯塔潘连续六年当选最佳车手
+- [HN] 软件创新的下一波浪潮将来自于移除冗余层
+- [PH] Vessel：运行速度极快的 React 框架
+- [Google趋势] SFGate 旧金山纪事报
+- [GitHub] NousResearch/hermes-agent：与你共同成长的 AI 代理
+- [HN] Troomi：号称儿童“军工级安全”，实际形同虚设
+- [GitHub] mattpocock/skills：来自真实工程师的 .agents 目录技能包
+- [抖音] 看美顺与长生流幸福的泪
+- [B站] 地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长
+- [知乎] 当 AI 开始主动适应老年人的需求，长辈的日子有变得方便了吗？
+- [PH] Invofox Field Provenance：追踪发票中每个提取字段的来源
+- [知乎] 如何看待乾隆皇帝多次给历代书画名作加以题跋并钤盖印玺？
+- [X] 赖奥拉
+- [HN] ConfusedTCP：默认配置下会导致Linux远程内核内存崩溃
 - [抖音] 我的2026再见啦
-- [B站] 当我跳入北大西洋，和虎鲸一起游泳
-- [B站] 高级AI会淘汰普通AI吗
-- [抖音] 虞书欣在今天好好吃好开心
-- [B站] 【大鸣王潮1566】欢迎来新联邦
-- [B站] 纯稚和好过程中译中
-- [知乎] 网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？
-- [Google趋势] 关于凯里·欧文的全新重磅 NBA 交易设想
-- [HN] 偶然成为Fedora打包者：一个SSH Agent如何变成了二十个软件包
-- [抖音] 美顺与长生最快认证爆款剧集
-- [X] Publix超市
-- [抖音] 鸣潮公布新角色哀莫西什
-- [B站] AI解题当量超十个黎曼猜想
-- [HN] 1700盘锐舞派对录音带被上传至互联网档案馆
-- [抖音] 磨出来的戒指敢不敢戴
-- [B站] 2026年度时刻高燃混剪
-- [知乎] 你支持孩子读课外书吗？你觉得读课外书会影响孩子学习吗？
-- [抖音] PEL运动会青稚投球三发未中
-- [B站] 这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO
-- [B站] 「予你无言的心跳」
-- [B站] NBA球星在B站演电影
-- [抖音] 一口气看完王者S46全调整
-- [B站] 假如耄耋每次哈气智力翻倍
-- [B站] 北京人的宝可梦日常
-- [知乎] 芬兰如果坚决进攻，二战会如何演变？
-- [X] 明奇
-- [HN] ReBIOS：在纯UEFI系统上找回传统的BIOS
-- [Google趋势] 劳尔·卡斯特罗传出健康与安全传闻
-- [HN] PocketNT：在安卓设备上原生运行Windows ARM64程序
-- [HN] 我在假后台路径里放了个 2048 游戏，结果机器人玩得挺开心
-- [抖音] 美顺与长生全员方言安利各有风味
-- [B站] 《医闹失败》
-- [知乎] 如何评价比亚迪在闪充速度排行榜中排名垫底？
+- [PH] Dinghy Chat：简单开源的 Crisp 与 Intercom 替代品
+- [抖音] 人类是由大辣椒进化而来的
+- [PH] Poolside Desktop Assistant：在 macOS 上同时运行多个编程代理
+- [抖音] 心中之城的2026年终总结
+- [B站] 童年国漫大乱斗【年度动画巡礼】
+- [B站] 异世界万族风情录-绯角魔族·下【AI全民制作人】
+- [PH] TinyASR by Telegram：支持 75 种语言的离线语音转文字，每模型约 35 MB
+- [抖音] 吃上懒羊羊同款青草蛋糕
+- [B站] 原来卡芙卡是这么捡到流萤的？！【崩铁二创】
+- [X] 火箭队
+- [PH] Trinkets：微型动画 SVG 插图库
+- [Google趋势] 路易斯维尔对阵奥本预测
+- [HN] Show HN：Trapman – 针对 ARTEX 等AI攻击特工的无尽蜜罐迷宫
+- [B站] 学会这几招家务邪修，过年大扫除轻松一半！
+- [B站] HeavyGod首登CS2年度TOP榜单
+- [抖音] 周杰伦新歌摇滚圣徒上线
 - [B站] 🍬全听过的也是神人了🍬
-- [PH] Resaved：将你保存的所有网络帖子汇聚到 Mac 上的一个库
-- [抖音] 美顺与长生观后感来了
-- [B站] 【模组预告】什么叫万丈高楼平地起？！！
-- [B站] 维金斯还能恢复巅峰实力吗
-- [知乎] 为什么《西游记》里的妖怪都是占山为王，而不是像人类一样攻城掠地呢？
-- [X] 2026年的星期二
-- [抖音] 新年和杨迪一起登登登登登
-- [HN] 欧洲实时电力数据监控
-- [知乎] 米村拌饭员工疑似深夜被罚站，品牌最初称系店长沟通工作，后致歉并安排员工带薪休息一周，如何看待这一处理？
-- [抖音] 孙亚洲为体面气哭冯一骊
-- [B站] 我把千问大小姐做到了MC里
-- [知乎] “10万元随便花”和“1亿元但只能花一次”，你选哪个？
-- [HN] 培育钻石价格暴跌30%，准新娘们开始盯上5000美元以下的5克拉钻戒
-- [Google趋势] 大学橄榄球季后赛赛程与看点
-- [知乎] 老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？
-- [抖音] 王者S46新赛季必改操作
-- [B站] 爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？
-- [PH] Andromedus：专为 TypeScript 打造的开源实时数据库
-- [知乎] 比起年少时急于证明自己，现在的你更愿意安静藏起锋芒吗？
-- [X] 德肖恩·毕晓普
-- [抖音] 新年将至舞蹈挑战
-- [B站] 来感受王勃笔下的滕王阁
-- [HN] 如何在小型浮点寄存器中对大量事件进行计数
-- [抖音] 气笑了这枪真开不出来
-- [B站] 揭秘童年疯狂小人乱斗!还有隐藏角色和结局?！
-- [B站] 2026热点新闻年终回顾
-- [知乎] 用简单的食材可以做出哪些小众且美味的菜？
-- [抖音] 王者新英雄伏鹤教学
+- [抖音] 迎接更好的明天
+- [B站] 洛圣都七星大佬完美复刻游戏里的神级操作
+- [B站] 童年国漫高燃混剪
+- [知乎] 如果你是西游记中的一个角色，包括漫天神佛，取经团队，一路妖魔，你最想成为哪个角色？
+- [X] 边伯贤
+- [HN] EWM：Emacs Wayland 窗口管理器
+- [抖音] 跨年专属美味请趁热签收
 - [B站] 抽象新闻：12月人类迷惑行为大赏（中）
-- [知乎] 博物馆该不该为了吸引游客，把历史文物做成网红打卡摆件？
-- [抖音] 自制鬼灭之刃无限城篇终章决战
-- [B站] 一个人去沈阳搓澡，再战洗浴文化～
-- [知乎] 你有哪些值得长期坚持下去的好习惯呢？
-- [X] 忍者风暴
-- [Google趋势] 雷切尔·雷回应粉丝热议情绪激动
-- [抖音] 这就是我的日心说
+- [B站] 终末地2.0版本PV
+- [HN] AI音乐人遭遇滑铁卢：Spotify头部AI歌手半年内流失68%听众
+- [Google趋势] 丽贝卡·弗格森
+- [抖音] CBX将不再是EXO成员
+- [B站] 【苏星河】一个国产软件里，究竟塞了多少功能？
+- [B站] 愤怒的小鸟公测PV
+- [知乎] 如何评价杨瀚森16中10砍22分6板2断3帽 混音大胜天空力量？
+- [HN] Show HN：将 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机
+- [Google趋势] 瑞恩·高斯林电影
+- [抖音] 美顺与长生最快认证爆款剧集
+- [B站] 【爱×死亡×幽灵】 EP.01  原装货
+- [B站] 勇士奇才交易谁赚谁亏
+- [X] 舒默
+- [抖音] 长生永远在为美顺准备惊喜
+- [B站] “鸿茅药酒案”医生谭秦东去世：一篇2000阅读的文章，竟引来跨省抓捕！
+- [B站] 假如孔乙己成为当代程序员
+- [B站] AI是否让许愿式攻击成为可能
+- [抖音] 恋爱的条件BESTie和TWS合拍
+- [B站] 【摇滚圣徒 | 官方MV 】周杰伦 Hosea 柯有伦 杨瑞代 融合摇滚与嘻哈的强劲曲风瞬间点燃全场!!!
+- [B站] 2026年度时刻高燃混剪
+- [知乎] 人民日报评《复联 5》称「作品沦为自言自语，技术沦为机械表演」，你的观感一致吗？
+- [HN] 字符串操作是万恶之源
+- [抖音] 展博 我也有勇气跳过很多东西了
+- [B站] 老实拍卖 很枯燥吧
+- [HN] 在字体文件内部塞进一个图像扩散模型
+- [抖音] 2027的发财姿势已经想好了
+- [抖音] 年度暧昧报告你知道得太多了
+- [B站] 乾隆和张宗昌谁写的诗更好，ai演绎
+- [知乎] 如何看待流失美国80年的子弹库战国帛书《四时令》回归祖国？
+- [X] 费特曼
+- [HN] 仅需6英镑的雷达运动传感器，即可透过关闭的门探测到人
+- [抖音] 和马思纯一起friendtrip
+- [B站] 中国好声音但唐诗宋词
+- [知乎] 当上领导之后，你们是不是也逐渐会发现，必须得去为难员工才可以？
+- [HN] 540万块太阳能电池板
+- [抖音] 贾冰版辣萝卜汤暖心又暖胃
+- [B站] 十年神作，两季封神！一口气十小时看完《信号》1-2季，爆肝12万字横跨一年！殿堂级悬疑巨作，每一秒都在反转！
+- [知乎] 如果让AI参加高考（满分750），AI可以取得多少分？
+- [HN] 1988至1995年的1700盘锐舞派对录音带上传至互联网档案馆
+- [PH] Resaved：将你保存的所有网络帖子汇聚到 Mac 上的一个库
+- [抖音] 运动员年度总结时间到
+- [B站] 根本没有这样的超次元姐妹！！【绝区零×星穹铁道】
+- [知乎] 美国对古巴发动精确打击，古巴能扛得住吗？
+- [X] 俄勒冈鸭队加油
+- [HN] 法国国民议会网站遭到篡改
+- [抖音] 饱饱杯S3全明星之夜
+- [抖音] 王者S46新赛季必改操作
+- [B站] 北京人的宝可梦日常
+- [知乎] 特朗普称鲁比奥正与古巴代表谈判，进展十分顺利，是否意味美国古巴局势迎来新转机？
+- [HN] TexFont：能够直接排版 LaTeX 的字体
+- [Google趋势] 亚伦·泰勒-约翰逊
+- [B站] NBA球星在B站演电影
+- [B站] 动态视频｜盯住这个人，赢得iPhone Duo！
+- [B站] 杨瀚森本赛季G联盟首秀22分
+- [知乎] 为何不铸一个赵构的铁像，和秦桧夫妇一道，跪在岳飞祠前?
+- [X] 克莱姆森大学
+- [抖音] 孙亚洲为体面气哭冯一骊
+- [抖音] 专访成功联名喜羊羊的伟龙老板
+- [B站] 史蒂夫vs宿傩 2
+- [B站] C罗称1000球比欧冠冠军重要
+- [抖音] 怎么会迷上你
+- [B站] 有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！
+- [PH] Andromedus：专为 TypeScript 打造的开源实时数据库
+- [抖音] 谁能一剁识破这鱼假动作
+- [B站] 许飞后会友期之旅全复盘
+- [知乎] 笑傲江湖中，岳不群的老婆为什么要自尽？
+- [X] 小牛队
+- [Google趋势] 昆汀·格赖姆斯
+- [HN] 无用知识的用处
+- [抖音] 磨出来的戒指敢不敢戴
+- [B站] 槟榔区域禁售！大果TV末日将至，没吃的赶紧戒！【神奇组织22】
 - [GitHub] HeyPuter/everything：从零开始重建和开源世界软件
 - [PH] Jife：在谷歌电视上为日本电视节目提供实时英文硬字幕
-- [B站] Vitality CS2 纪录片
-- [抖音] 给喜人版刻板的发现交作业了
-- [B站] 《万家一巷》第四回 ｜就送到门口
-- [抖音] 晒晒我的年度妆容盘点
-- [B站] 蚁狮如何挖掘陷阱和捕猎
-- [知乎] 为什么很少有人考虑台式电脑费不费电？
-- [X] 波什
-- [抖音] 谁能一剁识破这鱼假动作
-- [B站] 回收预言：美国侵略古巴，各方关切如何？
+- [知乎] 人到一定阶段，为什么慢慢不再热衷于向别人解释自己了？
+- [HN] 构建一个静态类型的Shell
 - [抖音] 沧州小炒一上桌米饭遭殃了
-- [B站] 剧版哈利波特有哪些隐藏细节
-- [HN] 开源漫画 #18：386BSD 的诞生
+- [HN] 用代码击败神经网络
 - [PH] Geulsoe：绝不离开电脑的 2027 打字机日记本
-- [Google趋势] 《哈利·波特》剧版重塑角色引发热议
+- [抖音] 美式Downtown Girl穿搭
+- [B站] 美国房主不扫雪有多惨？罚单和巨额赔偿一起来！
+- [知乎] 说真的，你现在喝酒，还图什么？
+- [X] 阿拉莫碗
+- [HN] 打造一台有趣且功能全面的字体测试机
 - [抖音] 雪中悍刀行动画故事线解析
-- [B站] 火影手游十一周年超燃混剪
-- [X] #SFxJASPERFlarey
-- [抖音] 跨年夜跟着烟花环游世界
-- [B站] 也许你不认识我 但...
-- [抖音] 我的oc进化史
-- [B站] 十年神作，两季封神！一口气十小时看完《信号》1-2季，爆肝12万字横跨一年！殿堂级悬疑巨作，每一秒都在反转！
-- [B站] 许飞后会友期之旅全复盘
-- [知乎] 人一生什么最值钱？
-- [抖音] 跨年专属美味请趁热签收
+- [B站] 午餐挑战赛！6位厨师能否按时搞定1100名师生午餐？ 青椒大炒肉 + 萝卜炖牛腩 + 豉油蒸鸡，还有神秘嘉宾惊喜助阵！
+- [抖音] 小个子冬日松弛随性穿搭
+- [B站] 灭霸，你无法回去，也没人会再叫你扎啤
+- [B站] 2026热点新闻年终回顾
+- [知乎] 导演会不会觉得演员演技差？
+- [Google趋势] 勒布朗·詹姆斯年龄
+- [抖音] 淡人专属的韩系松弛感穿搭
+- [知乎] 离职快两年了 原单位喊你回去 要不要回去?
+- [X] 达博
+- [抖音] 虞书欣在今天好好吃好开心
+- [B站] 我把千问大小姐做到了MC里
+- [抖音] 气笑了这枪真开不出来
+- [B站] 当你很忧郁，但只会物理
+- [抖音] 王者新英雄伏鹤教学
+- [B站] 中式家长逼疯浙大教授？扭曲中式恐怖致命节奏说唱，教授幸福者退让了【中国新说唱4】

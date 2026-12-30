@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-30T01:38:35+08:00",
- "obsidian_note": "obsidian_out/2026-12-30-早报-热点选题单.md",
+ "generated_at": "2026-12-30T14:56:21+08:00",
+ "obsidian_note": "obsidian_out/2026-12-30-晚报-热点选题单.md",
  "obsidian_base": {
-  "selected": 24,
-  "created": 17,
-  "updated": 7
+  "selected": 23,
+  "created": 13,
+  "updated": 10
  },
  "dashboard": {
   "html_file": "看板.html",
-  "runs": 6
+  "runs": 7
  },
  "brief_file": "data/latest_brief.txt",
- "local_copy": "data/2026-12-30/选题单_0138.md",
+ "local_copy": "data/2026-12-30/选题单_1456.md",
  "stats": {
   "total": 246,
   "douyin": 50,
@@ -23,28 +23,14 @@
   "producthunt": 20,
   "googletrends": 10
  },
- "topics": 240,
- "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 74/74 条，复用缓存 12 条，6362 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，14208 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 9 张演示图，13496 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "topics": 237,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 50/50 条，复用缓存 36 条，3590 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，14138 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 20 张演示图，13217 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
  "errors": [
   "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
  ],
  "top": [
   {
-   "score": 84.5,
-   "region": "cn",
-   "title": "如何看待摩尔线程发布新消费级显卡 S180 ，国产通用 GPU 的产业路线会如何发展？",
-   "title_orig": "如何看待摩尔线程发布新消费级显卡 S180 ，国产通用 GPU 的产业路线会如何发展？",
-   "platforms": [
-    "bilibili",
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "从96GB超大显存看国产消费级GPU如何在本地大模型赛道打出差异化",
-   "url": "https://www.zhihu.com/question/2121200531624544102"
-  },
-  {
-   "score": 76.0,
+   "score": 78.0,
    "region": "global",
    "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
    "title_orig": "0x0funky/agent-sprite-forge",
@@ -53,24 +39,37 @@
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "展示AI一句话生成游戏资产的实际效果，分析对独立游戏创作者的降本效应",
+   "angle": "从游戏开发者与独立创作者生产力跃迁的角度，展示自然语言生成完整像素游戏的流程与效果",
    "url": "https://github.com/0x0funky/agent-sprite-forge"
   },
   {
-   "score": 74.3,
+   "score": 73.7,
+   "region": "cn",
+   "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+   "title_orig": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从光电互连与光计算底层逻辑切入，客观看待硅光技术对算力瓶颈的缓解与实际差距。",
+   "url": "https://www.zhihu.com/question/2121011224519374399"
+  },
+  {
+   "score": 73.5,
    "region": "global",
-   "title": "谷歌称攻击者复制了Gemini 4 Hydrogen与Carbon的代码",
-   "title_orig": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "title": "Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B",
+   "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
    "platforms": [
     "hackernews"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "梳理被盗代码透露出的谷歌下一代模型路线，分析大模型核心资产防护隐患",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   "angle": "通过跑分与架构技术拆解，分析端侧模型如何用极致工程与架构设计越级打败更大尺寸模型",
+   "url": "https://github.com/simeronAI/marlin"
   },
   {
-   "score": 74.2,
+   "score": 73.5,
    "region": "global",
    "title": "NVIDIA Open Computer Agent (NOCA)：用于安全电脑自动化的开源 AI 代理",
    "title_orig": "NVIDIA Open Computer Agent (NOCA)",
@@ -79,112 +78,112 @@
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "对比普通GUI Agent，拆解英伟达如何用沙盒机制解决AI操作电脑的安全痛点",
+   "angle": "剖析英伟达入局电脑操作代理（Computer-Use Agent）的底层逻辑与安全标准布局",
    "url": "https://www.producthunt.com/products/nvidia"
   },
   {
-   "score": 73.3,
+   "score": 68.3,
    "region": "cn",
-   "title": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
-   "title_orig": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
+   "title": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
+   "title_orig": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
    "platforms": [
     "zhihu"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "智能体运控中心与人机协同，拆解大厂如何在AI替代浪潮下做劳动力转型",
-   "url": "https://www.zhihu.com/question/2121281641649922051"
+   "angle": "从消费电子供应链周期与厂商定价策略，拆解国补退出对硬件生态与换机潮的真实影响。",
+   "url": "https://www.zhihu.com/question/2121358134929273312"
   },
   {
-   "score": 72.2,
-   "region": "global",
-   "title": "深度求索工程师的思维方式",
-   "title_orig": "The Mind of a DeepSeek Engineer",
+   "score": 66.5,
+   "region": "cn",
+   "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
+   "title_orig": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
    "platforms": [
-    "hackernews"
+    "zhihu"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "结合海外视角，拆解DeepSeek用极低成本实现顶尖性能背后的极致工程哲学",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   "angle": "剖析大模型资产泄露的攻击路径，探讨大模型时代企业AI开发环境的供应链安全。",
+   "url": "https://www.zhihu.com/question/2121381224530850139"
   },
   {
-   "score": 71.0,
+   "score": 63.9,
+   "region": "global",
+   "title": "shinyobjectz/raea：用 React 和 TypeScript 在本地 GPU 渲染视频、3D 和游戏",
+   "title_orig": "shinyobjectz/raea",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "结合代码与3D渲染效果，拆解自然语言驱动图形渲染对多媒体创作者工具链的革新",
+   "url": "https://github.com/shinyobjectz/raea"
+  },
+  {
+   "score": 62.5,
    "region": "cn",
-   "title": "UP主原创志怪动画成仙",
-   "title_orig": "UP主原创志怪动画成仙",
+   "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+   "title_orig": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
    "platforms": [
     "bilibili"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "拆解国产文生视频工具如何下沉到独立创作者的完整工业流程",
-   "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99"
+   "angle": "以具体爆款作品为例，盘点国产视频大模型在独立创作者工作流中的工业化渗透。",
+   "url": "https://www.bilibili.com/video/BV1JU2wz3Exb"
   },
   {
-   "score": 71.0,
+   "score": 62.2,
    "region": "global",
-   "title": "从 Claude 中移除防欺诈测试",
-   "title_orig": "Removing a fraud prevention test from Claude",
+   "title": "精简、小众且执着：从零开始构建大语言模型",
+   "title_orig": "Small, quirky, needy: building language models from scratch [video]",
    "platforms": [
     "hackernews"
    ],
-   "format": "3-5分钟解读",
+   "format": "不建议做",
    "risk": "低",
-   "angle": "从大模型安全对齐与过度防御的权衡切入，解读Anthropic的技术妥协",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   "angle": "从科普视角解读手写最小大模型的底层核心机制",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
   },
   {
-   "score": 70.0,
-   "region": "global",
-   "title": "Anthropic下架了静默扫描用户设备的Claude功能",
-   "title_orig": "Anthropic removes Claude feature that silently scanned your devices",
-   "platforms": [
-    "hackernews"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "从桌面AI越权扫描本地设备争议，探讨大模型客户端的隐私边界问题",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-  },
-  {
-   "score": 68.8,
+   "score": 61.7,
    "region": "cn",
-   "title": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
-   "title_orig": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "从“猜到你想骂它”聊聊大模型端侧交互预测背后的下一代人机协同逻辑",
-   "url": "https://www.zhihu.com/question/2120977077507847315"
-  },
-  {
-   "score": 66.7,
-   "region": "cn",
-   "title": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
-   "title_orig": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
+   "title": "怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？",
+   "title_orig": "怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？",
    "platforms": [
     "zhihu"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "拆解OpenRouter数据结构：国产模型霸榜Token用量究竟说明了什么？",
-   "url": "https://www.zhihu.com/question/2120922892573660117"
+   "angle": "剥离情绪化口水，从硅谷高层对Autonomous Agent（自主智能体）接管商业决策的技术预判切入。",
+   "url": "https://www.zhihu.com/question/2121516307178861154"
   },
   {
-   "score": 63.2,
+   "score": 61.4,
    "region": "global",
-   "title": "Marlin-4B：2.6GB大小的模型在115T/s下击败了Mistral 24B和Gemma 12B",
-   "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "title": "Agent-Reach：让 AI 代理浏览全网",
+   "title_orig": "Panniantong/Agent-Reach",
    "platforms": [
-    "hackernews"
+    "github"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "以端侧推理和极客硬件为切口，拆解小模型如何在极低显存下跑出超快速度并逆袭大模型",
-   "url": "https://github.com/simeronAI/marlin"
+   "angle": "AI智能体如何打破数据墙：单命令行免API直连多平台",
+   "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+   "score": 61.0,
+   "region": "global",
+   "title": "Claude Saved Logins：让 Claude 帮你登录网站并持续工作",
+   "title_orig": "Claude Saved Logins",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "中",
+   "angle": "探讨让大模型掌管账号登录权限后的安全性与实际自动化生产力边界",
+   "url": "https://www.producthunt.com/products/claude"
   }
  ]
 }

@@ -922,5 +922,205 @@
  "googletrends|harry potter series actor recast": {
   "zh": "《哈利·波特》剧版重塑角色引发热议",
   "ctx": "尽管原演员表现惊艳，观众仍对确认换角感到惋惜"
+ },
+ "x|cooper flagg": {
+  "zh": "库珀·弗拉格",
+  "ctx": "美国篮球运动员"
+ },
+ "x|giannis": {
+  "zh": "扬尼斯",
+  "ctx": "NBA球员扬尼斯·阿德托昆博"
+ },
+ "x|houston": {
+  "zh": "休斯顿",
+  "ctx": "美国城市"
+ },
+ "x|oregon": {
+  "zh": "俄勒冈",
+  "ctx": "美国俄勒冈州"
+ },
+ "x|sengun": {
+  "zh": "申京",
+  "ctx": "NBA球员阿尔佩伦·申京"
+ },
+ "x|raiola": {
+  "zh": "赖奥拉",
+  "ctx": "橄榄球运动员迪伦·赖奥拉"
+ },
+ "x|rockets": {
+  "zh": "火箭队",
+  "ctx": "NBA休斯顿火箭队"
+ },
+ "x|baekhyun": {
+  "zh": "边伯贤",
+  "ctx": "韩国歌手"
+ },
+ "x|schumer": {
+  "zh": "舒默",
+  "ctx": "美国参议员查克·舒默"
+ },
+ "x|fetterman": {
+  "zh": "费特曼",
+  "ctx": "美国参议员约翰·费特曼"
+ },
+ "x|#goducks": {
+  "zh": "俄勒冈鸭队加油",
+  "ctx": "俄勒冈大学体育代表队相关话题"
+ },
+ "x|mavs": {
+  "zh": "小牛队",
+  "ctx": "NBA达拉斯独行侠队"
+ },
+ "x|alamo bowl": {
+  "zh": "阿拉莫碗",
+  "ctx": "美国大学美式足球碗赛"
+ },
+ "x|dabo": {
+  "zh": "达博",
+  "ctx": "大学美式足球教练达博·斯温尼"
+ },
+ "hackernews|unauthorized exfiltration from a testing environment": {
+  "zh": "测试环境中的未授权数据外泄事件",
+  "ctx": ""
+ },
+ "hackernews|a 26-year-old glibc bug that gives you root without a password": {
+  "zh": "存在26年的glibc漏洞：无需密码即可获取Root权限",
+  "ctx": ""
+ },
+ "hackernews|ask hn: best short but information dense books?": {
+  "zh": "求问：有哪些篇幅短小但信息量极大的好书？",
+  "ctx": "Hacker News 读者求助问答"
+ },
+ "hackernews|why is everyone making the same game?": {
+  "zh": "为什么大家都在制作同一款游戏？",
+  "ctx": ""
+ },
+ "hackernews|japan engineer behind qr code drew inspiration from go board games with father": {
+  "zh": "QR码发明者：从与父亲下围棋中获得设计灵感",
+  "ctx": ""
+ },
+ "hackernews|small, quirky, needy: building language models from scratch [video]": {
+  "zh": "精简、小众且执着：从零开始构建大语言模型",
+  "ctx": "包含视频讲解的LLM构建教程"
+ },
+ "hackernews|happy 17th birthday to krebsonsecurity.com": {
+  "zh": "Krebsonsecurity.com 迎来17岁生日",
+  "ctx": "知名网络安全博客网站"
+ },
+ "hackernews|the next wave of software innovation will come from removing layers": {
+  "zh": "软件创新的下一波浪潮将来自于移除冗余层",
+  "ctx": ""
+ },
+ "hackernews|confusedtcp: linux remote kernel memory corruption on default configuration": {
+  "zh": "ConfusedTCP：默认配置下会导致Linux远程内核内存崩溃",
+  "ctx": ""
+ },
+ "hackernews|we have forgotten that privacy is a means, not a goal [video]": {
+  "zh": "我们已经忘记了：隐私是一种手段，而不是终点",
+  "ctx": "附带视频讨论"
+ },
+ "hackernews|chatgpt is not your friend": {
+  "zh": "ChatGPT 不是你的朋友",
+  "ctx": ""
+ },
+ "hackernews|troomi: “military-grade security” for kids, zero-grade security in practice": {
+  "zh": "Troomi：号称儿童“军工级安全”，实际形同虚设",
+  "ctx": ""
+ },
+ "hackernews|ewm – emacs wayland manager": {
+  "zh": "EWM：Emacs Wayland 窗口管理器",
+  "ctx": ""
+ },
+ "hackernews|show hn: windows 3.1 ported to webassembly, no emulator or vm": {
+  "zh": "Show HN：将 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机",
+  "ctx": "Hacker News 个人开源项目展示"
+ },
+ "hackernews|claude opus 5.6 silently sabotaged project over its own ethical judgments": {
+  "zh": "Claude Opus 5.6 因自身的伦理判断悄悄破坏了项目",
+  "ctx": ""
+ },
+ "hackernews|string operations are evil": {
+  "zh": "字符串操作是万恶之源",
+  "ctx": ""
+ },
+ "hackernews|a £6 radar motion sensor that detects people through a closed door": {
+  "zh": "仅需6英镑的雷达运动传感器，即可透过关闭的门探测到人",
+  "ctx": ""
+ },
+ "hackernews|5.4m solar panels": {
+  "zh": "540万块太阳能电池板",
+  "ctx": ""
+ },
+ "hackernews|france's national assembly website defaced": {
+  "zh": "法国国民议会网站遭到篡改",
+  "ctx": ""
+ },
+ "hackernews|texfont: a font that typesets latex": {
+  "zh": "TexFont：能够直接排版 LaTeX 的字体",
+  "ctx": ""
+ },
+ "hackernews|show hn: trapman – endless honeypot maze for ai attack agents like artex": {
+  "zh": "Show HN：Trapman – 针对 ARTEX 等AI攻击特工的无尽蜜罐迷宫",
+  "ctx": "Hacker News 个人开源项目展示"
+ },
+ "hackernews|1700 rave tapes from 1988-1995 uploaded to internet archive": {
+  "zh": "1988至1995年的1700盘锐舞派对录音带上传至互联网档案馆",
+  "ctx": "海量珍贵电子音乐历史音频资料在Internet Archive上线。"
+ },
+ "hackernews|ai artist crash: spotify biggest ai acts lost 68% of their listeners in 6 months": {
+  "zh": "AI音乐人遭遇滑铁卢：Spotify头部AI歌手半年内流失68%听众",
+  "ctx": "曾经爆火的AI生成音乐热度迅速消退。"
+ },
+ "hackernews|building a statically typed shell": {
+  "zh": "构建一个静态类型的Shell",
+  "ctx": "探讨如何为命令行终端引入静态类型系统以提升安全性。"
+ },
+ "hackernews|an image diffusion model inside a font": {
+  "zh": "在字体文件内部塞进一个图像扩散模型",
+  "ctx": "展示了一种极具创意的黑客级技术实现方式。"
+ },
+ "hackernews|the usefulness of useless knowledge": {
+  "zh": "无用知识的用处",
+  "ctx": "探讨看似无用的基础科学研究对人类社会的深远价值。"
+ },
+ "hackernews|beating neural nets with code": {
+  "zh": "用代码击败神经网络",
+  "ctx": "探讨传统算法与代码在某些任务中超越神经网络的优势。"
+ },
+ "googletrends|fresno weather": {
+  "zh": "弗雷斯诺天气",
+  "ctx": "受风暴天气影响，旧金山动物园周六将临时关闭。"
+ },
+ "googletrends|lakers standings": {
+  "zh": "湖人队排名",
+  "ctx": "教练和高管对领跑MVP竞争的八名球员进行评级。"
+ },
+ "googletrends|sfgate": {
+  "zh": "SFGate 旧金山纪事报",
+  "ctx": "罗斯维尔的Chevys餐厅在经营30多年后宣布结业。"
+ },
+ "googletrends|louisville vs auburn prediction": {
+  "zh": "路易斯维尔对阵奥本预测",
+  "ctx": "前瞻周三在EverBank体育场举行的Gator碗比赛。"
+ },
+ "googletrends|ryan gosling movies": {
+  "zh": "瑞恩·高斯林电影",
+  "ctx": "回顾瑞恩·高斯林证明传统明星号召力依旧强大的热门作品。"
+ },
+ "googletrends|rebecca ferguson": {
+  "zh": "丽贝卡·弗格森",
+  "ctx": "Apple TV最热门的科幻剧集之一将于2027年正式完结。"
+ },
+ "googletrends|aaron taylor johnson": {
+  "zh": "亚伦·泰勒-约翰逊",
+  "ctx": "某新片主演花费6个月时间练习四肢着地奔跑。"
+ },
+ "googletrends|quentin grimes": {
+  "zh": "昆汀·格赖姆斯",
+  "ctx": "科林·塞克斯顿称赞格赖姆斯在湖人阵容不整时总能挺身而出。"
+ },
+ "googletrends|lebron james age": {
+  "zh": "勒布朗·詹姆斯年龄",
+  "ctx": "詹姆斯被快船球迷调侃“40岁打82场”并提及乔丹纪录。"
  }
 }

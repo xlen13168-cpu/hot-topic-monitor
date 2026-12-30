@@ -4,58 +4,58 @@ title: "agent-sprite-forge：将请求转化为 2D 游戏艺术"
 title_orig: "0x0funky/agent-sprite-forge"
 region: "全球"
 status: "待看"
-score: 76.0
+score: 78.0
 rule_score: 40.0
-video_score: 36
+video_score: 38
 platforms: ["GitHub"]
 platform_count: 1
-heat_summary: "GitHub #1 · ★ 12,600"
+heat_summary: "GitHub #1 · ★ 13,656"
 format: "60秒竖屏快讯"
 risk: "低"
-angle: "展示AI一句话生成游戏资产的实际效果，分析对独立游戏创作者的降本效应"
-title_idea: "GitHub飙升第一：用一句话让AI画全套游戏动作"
+angle: "从游戏开发者与独立创作者生产力跃迁的角度，展示自然语言生成完整像素游戏的流程与效果"
+title_idea: "输入一句话做款像素游戏？这个开源项目火了"
 primary_url: "https://github.com/0x0funky/agent-sprite-forge"
 first_seen: 2026-12-29
-last_seen: "2026-12-30T01:38:35+08:00"
+last_seen: "2026-12-30T14:56:21+08:00"
 latest_date: 2026-12-30
-latest_slot: "早报"
+latest_slot: "晚报"
 tags: [选题卡片, 热点监控]
 ---
 
 # agent-sprite-forge：将请求转化为 2D 游戏艺术
 
-> **总分 76.0** ｜全球｜GitHub｜GitHub #1 · ★ 12,600｜建议形式：**60秒竖屏快讯**｜风险：**低**（开源代码与独立游戏开发工具，无合规风险。）
+> **总分 78.0** ｜全球｜GitHub｜GitHub #1 · ★ 13,656｜建议形式：**60秒竖屏快讯**｜风险：**低**（技术开源项目，无合规或舆论风险）
 
 - **原文标题**：0x0funky/agent-sprite-forge
 - **背景说明**：将 AI 请求生成游戏角色、动作、地图等
-- **是什么**：开源项目agent-sprite-forge实现通过自然语言自动生成2D游戏素材甚至可玩网页游戏。
-- **切入角度**：展示AI一句话生成游戏资产的实际效果，分析对独立游戏创作者的降本效应
-- **候选标题**：GitHub飙升第一：用一句话让AI画全套游戏动作
-- **打分理由**：视觉演示效果极佳，精准击中内容创作者与AI应用受众，契合度高。
-- **得分构成**：热度 25.0，跨平台 0，赛道 15，视频适配 36，风险扣分 0｜命中赛道词：AI、Agent、Browser
-- **AI 分项**：画面素材 9/10 · 解读空间 7/10 · 受众传播 8/10 · 账号契合 9/10 · 时效 3/5
+- **是什么**：开源工具 agent-sprite-forge 可根据提示词生成2D游戏素材并直接在浏览器运行游戏。
+- **切入角度**：从游戏开发者与独立创作者生产力跃迁的角度，展示自然语言生成完整像素游戏的流程与效果
+- **候选标题**：输入一句话做款像素游戏？这个开源项目火了
+- **打分理由**：开源热度高且画面效果极佳，高度契合创作者生态与AI工具应用场景。
+- **得分构成**：热度 25.0，跨平台 0，赛道 15，视频适配 38，风险扣分 0｜命中赛道词：AI、Agent、Browser
+- **AI 分项**：画面素材 9/10 · 解读空间 8/10 · 受众传播 8/10 · 账号契合 9/10 · 时效 4/5
 
 ## 中文深度速读
 
-> 开源的 2D 像素与游戏资产生成器，让多 AI 协作一句话产出动作与游戏。
+> 开源AI游戏美术工具，一句提示词自动生成可玩2D游戏、分层场景及全套骨骼动作帧。
 
 **核心干货要点**
-- 支持 Claude Code、Codex、Grok 和 Antigravity，只需订阅其一即可运行且无需 API Key。
-- 官方主推搭配为 Grok 产出动态片段、Codex 绘制每张图、Claude 负责把控指挥与审查。
-- 实测单个飞踢跑动：Codex 耗时 13 分钟产 6 图，组合模式产 13 图 2 片段耗时 65 分钟。
-- 高级战斗与横版卷轴场景渲染支持集成免费的 Blender 4.2+ 与 ffmpeg 5.1+。
+- 免API密钥且只需单个AI订阅，支持Claude Code调度协同Codex、Grok绘图
+- 实测Codex仅用6张画作和13分钟即跑完一套飞踢动作全帧与跑步动画
+- 支持11层复杂深度场景拆解与光影重构，涵盖受击形变、多武器待机呼吸动画
+- 内置已在浏览器可玩的双Boss动作试玩Demo《HUNDRED BONES》
 
-- **开头 3 秒钩子**：不用会画画，只要一句话，AI 就把全套 2D 动作和游戏直接揉出来！
-- **画面与素材建议**：展示输入一段提示词后，多 AI 分工实时生成水獭伐木工挥斧动作帧的过程。；对比 Codex 单刷（13分钟）与 Claude+Codex+Grok 组合协作方案的效率与成片。；演示生成的 2D 游戏角色直接在浏览器内操控试玩的画面。
-- **快捷资料**：[中文 README](https://github.com/0x0funky/agent-sprite-forge/blob/main/README.zh-CN.md) · [what is new in v1.1 (75 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0) · [what each AI can do (66 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2) · [the three games above (1:43)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0)
+- **开头 3 秒钩子**：别再手动切精灵图了！一句话让AI画出带11层光影的完整2D动作游戏！
+- **画面与素材建议**：录制README里神庙场景11个图层层层拆解并重组光影的动态过程；展示女主角15种待机姿势和拆解成8张连续动作帧的飞踢对比演示；录制浏览器直接试玩《HUNDRED BONES》的Boss实机战斗画面
+- **快捷资料**：[中文 README](https://github.com/0x0funky/agent-sprite-forge/blob/main/README.zh-CN.md) · [▶ Play the game in the film:](https://bones.suixu.ai/?lang=en&amp;from=readme-en) · [what is new in v1.1 (75 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0) · [what each AI can do (66 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2)
 
-![A fox swordswoman sends three fox fires at a giant made of a stone lantern; its arm breaks off with ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/giant.webp)
-![A courier boy in a yellow raincoat runs along a harbour street on a rainy night and fights frogs and](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/street.webp)
-![A little painter with a straw hat and a big brush crosses a wooden bridge below a waterfall, paints ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/playable/painter-day.webp)
+![The game: a frame chooses the arm of a stone giant, a sword of light as long as the stage breaks it ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp)
+![The second boss, a beetle with a bookcase for a shell, sends a wave of glowing ink through a ruined ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/beetle.webp)
+![A boss fight under a full moon opens like a fan into eleven panes; each lights up in turn under its ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/film/layers-en.webp)
 
 ## 来源链接
 
-- [GitHub今日飙升 #1](https://github.com/0x0funky/agent-sprite-forge) 0x0funky/agent-sprite-forge｜★ 12,600
+- [GitHub今日飙升 #1](https://github.com/0x0funky/agent-sprite-forge) 0x0funky/agent-sprite-forge｜★ 13,656
   > Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 ## 我的脚本 / 选题笔记
