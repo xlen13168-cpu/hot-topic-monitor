@@ -4,55 +4,55 @@ title: "pbakaus/impeccable：赋予编码代理精致感和审计能力的设计
 title_orig: "pbakaus/impeccable"
 region: "全球"
 status: "待看"
-score: 63.8
+score: 66.8
 rule_score: 33.8
-video_score: 30
+video_score: 33
 platforms: ["GitHub"]
 platform_count: 1
-heat_summary: "GitHub #5 · ★ 133,751"
-format: "60秒竖屏快讯"
+heat_summary: "GitHub #5 · ★ 134,253"
+format: "3-5分钟解读"
 risk: "低"
-angle: "从杜绝AI Slop视角，介绍如何通过约束设计词汇让AI写出工程级规范代码"
-title_idea: "代码越写越烂？给AI编程助手套上设计的紧箍咒"
+angle: "探讨AI写代码从能跑转向能用，如何建立机制过滤AI生成的垃圾代码"
+title_idea: "如何防范AI写出的垃圾代码？高星开源项目给出了规范"
 primary_url: "https://github.com/pbakaus/impeccable"
 first_seen: 2026-12-31
-last_seen: "2026-12-31T01:24:09+08:00"
+last_seen: "2026-12-31T14:58:19+08:00"
 latest_date: 2026-12-31
-latest_slot: "早报"
+latest_slot: "晚报"
 tags: [选题卡片, 热点监控]
 ---
 
 # pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库
 
-> **总分 63.8** ｜全球｜GitHub｜GitHub #5 · ★ 133,751｜建议形式：**60秒竖屏快讯**｜风险：**低**（开源代码审计工具，无风险）
+> **总分 66.8** ｜全球｜GitHub｜GitHub #5 · ★ 134,253｜建议形式：**3-5分钟解读**｜风险：**低**（开源工程质量管理实践）
 
 - **原文标题**：pbakaus/impeccable
 - **背景说明**：用于在 AI 编写代码时进行严格审查和防范垃圾代码的开源工具。
-- **是什么**：开源项目impeccable为AI编码代理提供一套规范设计词汇库，用于防范和审查低质垃圾代码。
-- **切入角度**：从杜绝AI Slop视角，介绍如何通过约束设计词汇让AI写出工程级规范代码
-- **候选标题**：代码越写越烂？给AI编程助手套上设计的紧箍咒
-- **打分理由**：直击AI编程代码质量差的普遍痛点，能提供有价值的方法论与工具信息。
-- **得分构成**：热度 18.8，跨平台 0，赛道 15，视频适配 30，风险扣分 0｜命中赛道词：AI、Agent
-- **AI 分项**：画面素材 6/10 · 解读空间 7/10 · 受众传播 6/10 · 账号契合 8/10 · 时效 3/5
+- **是什么**：针对AI编码Agent输出垃圾代码进行自动化代码审查与质量控制的开源规范库
+- **切入角度**：探讨AI写代码从能跑转向能用，如何建立机制过滤AI生成的垃圾代码
+- **候选标题**：如何防范AI写出的垃圾代码？高星开源项目给出了规范
+- **打分理由**：行业正面临AI代码质量下滑的真痛点，具有很强的方法论与技术理性解读价值
+- **得分构成**：热度 18.8，跨平台 0，赛道 15，视频适配 33，风险扣分 0｜命中赛道词：AI、Agent
+- **AI 分项**：画面素材 6/10 · 解读空间 8/10 · 受众传播 7/10 · 账号契合 9/10 · 时效 3/5
 
 ## 中文深度速读
 
-> 专治AI生成网页审美千篇一律的控制库，用确定性规则和设计语料库干掉界面AI味。
+> 专治AI生成网页审美疲劳的设计词汇库，用63条规则和精准指令消灭AI塑料感。
 
 **核心干货要点**
-- 解决大模型默认爱用紫色渐变、圆角卡片嵌套和Inter字体的严重审美疲劳问题。
-- 内置63条无需调用大模型的确定性规则检测UI瑕疵，并自动生成PRODUCT.md维持调性。
-- 通过critique评估可用性，audit分级检查性能、无障碍与响应式，适配Devin/Claude等多Agent。
+- 拒绝大面积蓝紫渐变、圆角卡片嵌套等千篇一律的AI套壳网页审美。
+- 免API和模型依赖，内置63条确定性规则快速扫描并拦截间距拥挤与排版缺陷。
+- 提供critique可用性打分和audit设计审计，将性能、无障碍等问题按P0-P3分级。
 
-- **开头 3 秒钩子**：AI做出的网页都是千篇一律的紫色渐变烂卡片？用这个指令一键拯救审美！
-- **画面与素材建议**：对比展示开启Impeccable前后同个提示词生成的海岸民宿网页视觉差异；展示终端中输入/impeccable audit时弹出的P0-P3分级缺陷排查清单；展示63条确定性规则拦截AI廉价界面元素的设计准则文档特写
+- **开头 3 秒钩子**：为什么AI写的网页都长一个样？装上这个插件，立刻告别塑料感！
+- **画面与素材建议**：分屏静态对比Villa Castagneto改造前后的页面质感差距；演示终端运行critique和audit命令输出P0-P3设计缺陷报告的过程；特写展示运行前后按钮样式、间距排版和全局配色的明显优化
 
 ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic ac](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp)
 ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff ](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp)
 
 ## 来源链接
 
-- [GitHub今日飙升 #5](https://github.com/pbakaus/impeccable) pbakaus/impeccable｜★ 133,751
+- [GitHub今日飙升 #5](https://github.com/pbakaus/impeccable) pbakaus/impeccable｜★ 134,253
   > The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
 ## 我的脚本 / 选题笔记

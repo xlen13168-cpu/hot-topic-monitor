@@ -1394,5 +1394,193 @@
  "googletrends|six kings slam": {
   "zh": "德约科维奇击败世界第一兹维列夫，将争夺六王大满贯 600 万奖金",
   "ctx": "网坛顶尖选手在沙特表演赛中会师决赛。"
+ },
+ "x|utah": {
+  "zh": "犹他州",
+  "ctx": ""
+ },
+ "x|mensah": {
+  "zh": "门萨",
+  "ctx": ""
+ },
+ "x|miami": {
+  "zh": "迈阿密",
+  "ctx": ""
+ },
+ "x|pro bowl": {
+  "zh": "职业碗",
+  "ctx": "美式橄榄球相关话题"
+ },
+ "x|dawson": {
+  "zh": "道森",
+  "ctx": ""
+ },
+ "x|dampier": {
+  "zh": "邓皮尔",
+  "ctx": ""
+ },
+ "x|tia chan": {
+  "zh": "蒂亚·陈",
+  "ctx": ""
+ },
+ "x|wayshawn parker": {
+  "zh": "韦肖恩·帕克",
+  "ctx": ""
+ },
+ "x|toney": {
+  "zh": "托尼",
+  "ctx": ""
+ },
+ "x|heisman": {
+  "zh": "海斯曼奖",
+  "ctx": "美国大学美式橄榄球最高个人荣誉奖项"
+ },
+ "x|mario cristobal": {
+  "zh": "马里奥·克里斯托巴尔",
+  "ctx": ""
+ },
+ "x|booker": {
+  "zh": "布克",
+  "ctx": ""
+ },
+ "x|mike brown": {
+  "zh": "迈克·布朗",
+  "ctx": ""
+ },
+ "x|big 12": {
+  "zh": "大学橄榄球大12联盟",
+  "ctx": ""
+ },
+ "hackernews|shrooms.md – recreational drugs for your agent": {
+  "zh": "Shrooms.md：为你的 AI 代理提供的精神娱乐药物",
+  "ctx": "一个面向 AI Agent 的趣味开源项目或文章"
+ },
+ "hackernews|cryptographic algorithm transitions": {
+  "zh": "密码算法的演进与过渡",
+  "ctx": ""
+ },
+ "hackernews|anthropic replaced the spyware umber finch with another: glistening summit": {
+  "zh": "Anthropic 用 Glistening Summit 替换了之前的间谍软件 Umber Finch",
+  "ctx": ""
+ },
+ "hackernews|down the usb-c rabbit hole": {
+  "zh": "深入探索 USB-C 的技术细节与奇妙世界",
+  "ctx": ""
+ },
+ "hackernews|rss is the modern web at a more sensible pace": {
+  "zh": "RSS 才是以更合理节奏运行的现代网络",
+  "ctx": ""
+ },
+ "hackernews|vegetables are now half as nutritious than 60 years ago?": {
+  "zh": "如今蔬菜的营养价值只有 60 年前的一半？",
+  "ctx": ""
+ },
+ "hackernews|ibm ends u.s. visa sponsorship for most positions in its consulting division": {
+  "zh": "IBM 咨询部门将终止对美国大多数职位的工作签证赞助",
+  "ctx": ""
+ },
+ "hackernews|request your claude data": {
+  "zh": "如何申请导出你的 Claude 数据",
+  "ctx": ""
+ },
+ "hackernews|usg follow-up joint statement on post quantum cryptography": {
+  "zh": "美国政府关于后量子密码学的后续联合声明",
+  "ctx": ""
+ },
+ "hackernews|a rare portrait of the newsroom on the night the titanic sank": {
+  "zh": "泰坦尼克号沉没之夜报社编辑部的珍贵历史影像",
+  "ctx": ""
+ },
+ "hackernews|bbb(3, 3) > 10 ↑↑↑ 3": {
+  "zh": "BBB(3, 3) 大于 10 的 3 重箭头次方",
+  "ctx": "关于超大数与数学忙碌海狸函数的讨论"
+ },
+ "hackernews|terminal graphics kit": {
+  "zh": "Terminal Graphics Kit：终端图形开发工具包",
+  "ctx": "一个在命令行终端渲染图形的项目"
+ },
+ "hackernews|computer, please": {
+  "zh": "电脑，请听令",
+  "ctx": ""
+ },
+ "hackernews|why i love julia": {
+  "zh": "为什么我如此喜爱 Julia 语言",
+  "ctx": ""
+ },
+ "hackernews|we live in a poorly written sci-fi movie": {
+  "zh": "我们正生活在一部烂俗的科幻电影里",
+  "ctx": ""
+ },
+ "hackernews|we liberated wifi-based distance measurement on the esp32-c3 [video]": {
+  "zh": "我们在 ESP32-C3 上解锁了基于 WiFi 的距离测量功能",
+  "ctx": "附带技术演示视频的硬件开源项目"
+ },
+ "hackernews|card skimmer hiding inside an icon as an invisible 1px image": {
+  "zh": "伪装成一个不可见 1 像素图标的银行卡盗刷器",
+  "ctx": "关于网页前端安全与恶意代码隐藏的讨论"
+ },
+ "hackernews|the stubborn genius of theodore major": {
+  "zh": "西奥多·迈jor 的顽固天才之路",
+  "ctx": ""
+ },
+ "hackernews|oooops they did it again [video]": {
+  "zh": "哎呀，他们又来了",
+  "ctx": "带有技术或科技圈讽刺意味的视频内容"
+ },
+ "hackernews|running windows nt on a playstation 2": {
+  "zh": "在 PlayStation 2 上运行 Windows NT",
+  "ctx": "极客将旧游戏主机运行桌面操作系统的折腾案例"
+ },
+ "hackernews|omnifixo: a different design approach to \"helping hands\" for soldering": {
+  "zh": "Omnifixo：一种全新设计的焊接辅助“第三只手”工具",
+  "ctx": "硬件创客常用的焊接固定夹具设计"
+ },
+ "hackernews|what's under vlc's santa hat?": {
+  "zh": "VLC 的圣诞帽底下藏着什么秘密？",
+  "ctx": "探索知名播放器VLC经典圣诞彩蛋背后的实现代码。"
+ },
+ "hackernews|a lightweight and fast udp to tcp obfuscator in rust": {
+  "zh": "用 Rust 编写的轻量且快速的 UDP 转 TCP 混淆工具",
+  "ctx": "一个用于网络流量混淆的高性能开源小工具。"
+ },
+ "hackernews|rig the slot machine": {
+  "zh": "操纵老虎机",
+  "ctx": "一个探讨博彩概率与机制的趣味讨论或分析项目。"
+ },
+ "github|physicsdolphin/nv-uefi-unlocker|uefi pre-driver nvidia gpu unlocker ( ss+rebar+gpc/tpc etc.) for windows linux h": {
+  "zh": "physicsdolphin/nv-uefi-unlocker：NVIDIA GPU UEFI驱动解锁工具",
+  "ctx": "支持多平台的NVIDIA显卡底层功能解锁工具。"
+ },
+ "googletrends|australian open": {
+  "zh": "澳大利亚网球公开赛",
+  "ctx": "全球网坛年度四大满贯赛事之一。"
+ },
+ "googletrends|the office": {
+  "zh": "办公室风云",
+  "ctx": "知名喜剧演员回归情景喜剧联动企划。"
+ },
+ "googletrends|the rookie cast": {
+  "zh": "《菜鸟老警》演员阵容",
+  "ctx": "热门动作美剧即将回归。"
+ },
+ "googletrends|adam driver": {
+  "zh": "亚当·德赖弗",
+  "ctx": "演员透露星球大战凯洛·伦服装带来的困扰。"
+ },
+ "googletrends|paul rudd": {
+  "zh": "保罗·路德",
+  "ctx": "演员兼活动主持人分享最喜欢的酋长队时刻。"
+ },
+ "googletrends|houston rockets vs golden state warriors": {
+  "zh": "休斯顿火箭对阵金州勇士",
+  "ctx": "NBA常规赛焦点对决的数据统计。"
+ },
+ "googletrends|hawaii women's basketball": {
+  "zh": "夏威夷大学女子篮球队",
+  "ctx": "女子篮球联赛赛程与赛事相关动态。"
+ },
+ "googletrends|what day is it": {
+  "zh": "今天是星期几",
+  "ctx": "探讨节后倦怠期与圣诞到新年之间的特殊现象。"
  }
 }

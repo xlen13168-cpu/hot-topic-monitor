@@ -4,40 +4,40 @@ title: "GitHub Copilot Automations for JetBrains：在 JetBrains 中定时执行
 title_orig: "GitHub Copilot Automations for JetBrains"
 region: "全球"
 status: "待看"
-score: 59.0
-rule_score: 28.0
-video_score: 31
+score: 54.8
+rule_score: 26.8
+video_score: 28
 platforms: ["PH"]
 platform_count: 1
-heat_summary: "PH #5 · 97 票"
+heat_summary: "PH #6 · 104 票"
 format: "60秒竖屏快讯"
 risk: "低"
-angle: "展示开发者如何让AI在夜间定时修复代码、跑测试，解放打工人双手"
-title_idea: "夜间自动修Bug？Copilot自动化功能正式支持JB全家桶"
+angle: "探讨从被动代码补全到主动定时自动化，IDE 中的 AI Agent 进化方向。"
+title_idea: "JetBrains 也能定时跑 AI 代码？GitHub Copilot 新功能实测"
 primary_url: "https://www.producthunt.com/products/github-copilot"
 first_seen: 2026-12-31
-last_seen: "2026-12-31T01:24:09+08:00"
+last_seen: "2026-12-31T14:58:19+08:00"
 latest_date: 2026-12-31
-latest_slot: "早报"
+latest_slot: "晚报"
 tags: [选题卡片, 热点监控]
 ---
 
 # GitHub Copilot Automations for JetBrains：在 JetBrains 中定时执行 AI 编程任务
 
-> **总分 59.0** ｜全球｜PH｜PH #5 · 97 票｜建议形式：**60秒竖屏快讯**｜风险：**低**（常规商业开发工具功能更新，无合规风险）
+> **总分 54.8** ｜全球｜PH｜PH #6 · 104 票｜建议形式：**60秒竖屏快讯**｜风险：**低**（官方工具功能更新，无风险）
 
 - **原文标题**：GitHub Copilot Automations for JetBrains
 - **背景说明**：帮助开发者在 JetBrains IDE 中自动化处理代码。
-- **是什么**：GitHub Copilot针对JetBrains IDE推出的定时自动化AI编程与重构任务扩展。
-- **切入角度**：展示开发者如何让AI在夜间定时修复代码、跑测试，解放打工人双手
-- **候选标题**：夜间自动修Bug？Copilot自动化功能正式支持JB全家桶
-- **打分理由**：开发者受众基础广泛，产品演示明确，适合制作利好程序员效率提升的短平快内容。
-- **得分构成**：热度 20.0，跨平台 0，赛道 8，视频适配 31，风险扣分 0｜命中赛道词：AI
-- **AI 分项**：画面素材 7/10 · 解读空间 6/10 · 受众传播 7/10 · 账号契合 8/10 · 时效 3/5
+- **是什么**：GitHub Copilot 推出针对 JetBrains IDE 的自动化功能，支持定时运行 AI 编程任务。
+- **切入角度**：探讨从被动代码补全到主动定时自动化，IDE 中的 AI Agent 进化方向。
+- **候选标题**：JetBrains 也能定时跑 AI 代码？GitHub Copilot 新功能实测
+- **打分理由**：属于常规生产力工具更新，逻辑清晰，适合快讯形态展示工作流变动。
+- **得分构成**：热度 18.8，跨平台 0，赛道 8，视频适配 28，风险扣分 0｜命中赛道词：AI
+- **AI 分项**：画面素材 6/10 · 解读空间 6/10 · 受众传播 6/10 · 账号契合 7/10 · 时效 3/5
 
 ## 来源链接
 
-- [PH今日新品 #5](https://www.producthunt.com/products/github-copilot) GitHub Copilot Automations for JetBrains｜97 票
+- [PH今日新品 #6](https://www.producthunt.com/products/github-copilot) GitHub Copilot Automations for JetBrains｜104 票
   > Schedule recurring AI coding tasks in JetBrains IDEs
 
 ## 我的脚本 / 选题笔记
