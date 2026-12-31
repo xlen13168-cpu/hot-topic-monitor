@@ -1,189 +1,190 @@
 {
- "generated_at": "2026-12-31T14:58:19+08:00",
- "obsidian_note": "obsidian_out/2026-12-31-晚报-热点选题单.md",
+ "generated_at": "2027-01-01T01:38:18+08:00",
+ "obsidian_note": "obsidian_out/2027-01-01-早报-热点选题单.md",
  "obsidian_base": {
-  "selected": 26,
-  "created": 15,
-  "updated": 11
+  "selected": 23,
+  "created": 21,
+  "updated": 2
  },
  "dashboard": {
   "html_file": "看板.html",
-  "runs": 9
+  "runs": 10
  },
  "brief_file": "data/latest_brief.txt",
- "local_copy": "data/2026-12-31/选题单_1458.md",
+ "local_copy": "data/2027-01-01/选题单_0138.md",
  "stats": {
-  "total": 251,
+  "total": 246,
   "douyin": 50,
   "bilibili": 80,
   "zhihu": 30,
   "x": 15,
   "hackernews": 30,
-  "github": 16,
+  "github": 11,
   "producthunt": 20,
   "googletrends": 10
  },
- "topics": 239,
- "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 47/47 条，复用缓存 42 条，3199 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，12573 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 14 张演示图，12106 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "topics": 230,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 74/74 条，复用缓存 10 条，5970 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，13569 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 4 张演示图，10904 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
  "errors": [
   "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
  ],
  "top": [
   {
-   "score": 77.5,
-   "region": "cn",
-   "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
-   "title_orig": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "从技术与商业伦理拆解大模型蒸馏潜规则及对AI竞争格局的影响",
-   "url": "https://www.zhihu.com/question/2121886807457521907"
-  },
-  {
-   "score": 75.3,
-   "region": "global",
-   "title": "大模型是如何工作的：直观且可视化的完全指南",
-   "title_orig": "How LLMs work, an intuitive and visual guide",
-   "platforms": [
-    "hackernews"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "结合原作者的可视化图表，拆解大模型从Token预测到注意力机制的底层逻辑",
-   "url": "https://www.jonathanlhuang.com/llms/"
-  },
-  {
-   "score": 71.4,
+   "score": 77.0,
    "region": "global",
    "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
    "title_orig": "0x0funky/agent-sprite-forge",
    "platforms": [
     "github"
    ],
-   "format": "60秒竖屏快讯",
+   "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "从游戏开发者降本增效角度展示AI生成像素素材到可玩Demo的完整链路",
+   "angle": "剖析AI Agent如何重构独立游戏研发流水线与生成素材实操",
    "url": "https://github.com/0x0funky/agent-sprite-forge"
   },
   {
-   "score": 70.7,
-   "region": "cn",
-   "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？",
-   "title_orig": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "复盘谷歌泄密风波到社区开盒乌龙：AI大厂的代码安全与虚假权重",
-   "url": "https://www.zhihu.com/question/2121637234361364601"
-  },
-  {
-   "score": 69.0,
+   "score": 70.2,
    "region": "global",
-   "title": "cursor/plugins：Cursor 插件规范与官方插件",
-   "title_orig": "cursor/plugins",
+   "title": "Unsloth Creative Studio：使用本地AI创作图像、视频和音频",
+   "title_orig": "Unsloth Creative Studio",
    "platforms": [
-    "github"
+    "producthunt"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "剖析Cursor如何通过插件生态构建开发者壁垒，迈向IDE平台化时代",
-   "url": "https://github.com/cursor/plugins"
+   "angle": "全流程本地离线多模态创作工具实测与创作者算力门槛评测",
+   "url": "https://www.producthunt.com/products/unsloth"
   },
   {
-   "score": 66.8,
+   "score": 68.8,
    "region": "global",
-   "title": "pbakaus/impeccable：赋予编码代理精致感和审计能力的设计词汇库",
-   "title_orig": "pbakaus/impeccable",
-   "platforms": [
-    "github"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "探讨AI写代码从能跑转向能用，如何建立机制过滤AI生成的垃圾代码",
-   "url": "https://github.com/pbakaus/impeccable"
-  },
-  {
-   "score": 65.5,
-   "region": "cn",
-   "title": "中国AI应该停止开源吗",
-   "title_orig": "中国AI应该停止开源吗",
-   "platforms": [
-    "bilibili"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "梳理全球开源模型生态演进，理性算清中国AI坚持开源的技术与商业账",
-   "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E8%AF%A5%E5%81%9C%E6%AD%A2%E5%BC%80%E6%BA%90%E5%90%97"
-  },
-  {
-   "score": 64.2,
-   "region": "global",
-   "title": "Left on README：查看你如何对待你的 AI 编程助手及成本",
-   "title_orig": "Left on README",
+   "title": "0security：自动发现并修复安全漏洞的开源AI代理",
+   "title_orig": "0security",
    "platforms": [
     "producthunt"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "从开发团队账单切入，展示开发者如何管理AI编程助手的成本黑洞",
-   "url": "https://www.producthunt.com/products/left-on-readme"
+   "angle": "从人工审计到AI自主修补：DevSecOps智能体落地现状",
+   "url": "https://www.producthunt.com/products/0security"
   },
   {
-   "score": 63.3,
+   "score": 68.5,
    "region": "global",
-   "title": "OpenBMB/VoxCPM：支持多语言语音生成、创意配音和真实克隆的无 Token 语音合成模型",
-   "title_orig": "OpenBMB/VoxCPM",
+   "title": "ActionMeshV2 by Meta：将视频转化为动态3D模型",
+   "title_orig": "ActionMeshV2 by Meta",
    "platforms": [
-    "github"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "拆解 Tokenizer-Free 架构与声音克隆效果，对比当前主流开源 TTS 优劣。",
-   "url": "https://github.com/OpenBMB/VoxCPM"
-  },
-  {
-   "score": 62.5,
-   "region": "global",
-   "title": "coreyhaines31/marketingskills：为 Claude Code 和 AI 智能体准备的营销技能包",
-   "title_orig": "coreyhaines31/marketingskills",
-   "platforms": [
-    "github"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "从程序员做独立开发视角，分析如何用 Agent 技能包把 AI 变成全栈营销增长黑客。",
-   "url": "https://github.com/coreyhaines31/marketingskills"
-  },
-  {
-   "score": 60.6,
-   "region": "global",
-   "title": "infiniflow/ragflow：演变为上下文基础设施的代理原生 RAG 引擎",
-   "title_orig": "infiniflow/ragflow",
-   "platforms": [
-    "github"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "从企业知识库落地难点切入，解析 RAG 走向 Agent 基础设施的演进趋势。",
-   "url": "https://github.com/infiniflow/ragflow"
-  },
-  {
-   "score": 59.9,
-   "region": "global",
-   "title": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
-   "title_orig": "mattpocock/skills",
-   "platforms": [
-    "github"
+    "producthunt"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "剖析高级前端工程师如何通过.agents规则包给AI打补丁、规范输出",
-   "url": "https://github.com/mattpocock/skills"
+   "angle": "从视频到可驱动3D网格：Meta新技术给3D内容创作带来的变革",
+   "url": "https://www.producthunt.com/products/meta"
+  },
+  {
+   "score": 68.3,
+   "region": "global",
+   "title": "OpenAI 在3个月内亏损的金额超过了 Anthropic 历史总和",
+   "title_orig": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "对比OpenAI与Anthropic的商业化路径与算力烧钱模型",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+  },
+  {
+   "score": 66.2,
+   "region": "both",
+   "title": "B站跨年晚会全程回顾",
+   "title_orig": "B站跨年晚会全程回顾",
+   "platforms": [
+    "bilibili",
+    "x"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从青年亚文化与内容平台破圈运营角度看B站晚会的海内外传播。",
+   "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%85%A8%E7%A8%8B%E5%9B%9E%E9%A1%BE"
+  },
+  {
+   "score": 66.0,
+   "region": "global",
+   "title": "Claude 筛选并核查证据功能",
+   "title_orig": "Claude Sift Beacon Evidence",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "实测Claude在大数据量事实交叉验证中的逻辑表现与幻觉控制",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  {
+   "score": 64.7,
+   "region": "global",
+   "title": "Kimi 3.2 Flash (332B)",
+   "title_orig": "Kimi 3.2 Flash (332B)",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "快速提炼Kimi 3.2 Flash核心参数亮点与推理速度突破",
+   "url": "https://twitter.com/casper_hansen_/status/2138353458055131327"
+  },
+  {
+   "score": 64.5,
+   "region": "global",
+   "title": "性能提示词工程",
+   "title_orig": "Performance Prompts",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解提升LLM推理速度并降低Token开销的高性能Prompt写法",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+  },
+  {
+   "score": 63.2,
+   "region": "cn",
+   "title": "华为Mate90系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗？",
+   "title_orig": "华为Mate90系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "国补退潮与厂商自掏腰包降价并存，2027智能手机价格战的攻防博弈。",
+   "url": "https://www.zhihu.com/question/2121914420951638864"
+  },
+  {
+   "score": 62.6,
+   "region": "global",
+   "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
+   "title_orig": "firecrawl/firecrawl",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "解析AI Agent数据接入瓶颈及Firecrawl如何解决网页解析难题",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "score": 62.2,
+   "region": "global",
+   "title": "在 Mac 上实现“足够好”的本地大模型推理",
+   "title_orig": "\"Good Enough\" Local Inference on Mac",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从统一内存架构与量化策略，算清在Mac上跑大模型的性价比账",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
   }
  ]
 }

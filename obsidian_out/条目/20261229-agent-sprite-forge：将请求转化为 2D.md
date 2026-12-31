@@ -4,48 +4,48 @@ title: "agent-sprite-forge：将请求转化为 2D 游戏艺术"
 title_orig: "0x0funky/agent-sprite-forge"
 region: "全球"
 status: "待看"
-score: 71.4
-rule_score: 38.4
-video_score: 33
+score: 77.0
+rule_score: 40.0
+video_score: 37
 platforms: ["GitHub"]
 platform_count: 1
-heat_summary: "GitHub #2 · ★ 15,121"
-format: "60秒竖屏快讯"
+heat_summary: "GitHub #1 · ★ 15,713"
+format: "3-5分钟解读"
 risk: "低"
-angle: "从游戏开发者降本增效角度展示AI生成像素素材到可玩Demo的完整链路"
-title_idea: "用一句话生成2D像素游戏？这个开源智能体火了"
+angle: "剖析AI Agent如何重构独立游戏研发流水线与生成素材实操"
+title_idea: "GitHub万星：用自然语言直接生成可玩2D游戏？"
 primary_url: "https://github.com/0x0funky/agent-sprite-forge"
 first_seen: 2026-12-29
-last_seen: "2026-12-31T14:58:19+08:00"
-latest_date: 2026-12-31
-latest_slot: "晚报"
+last_seen: "2027-01-01T01:38:18+08:00"
+latest_date: 2027-01-01
+latest_slot: "早报"
 tags: [选题卡片, 热点监控]
 ---
 
 # agent-sprite-forge：将请求转化为 2D 游戏艺术
 
-> **总分 71.4** ｜全球｜GitHub｜GitHub #2 · ★ 15,121｜建议形式：**60秒竖屏快讯**｜风险：**低**（开源技术项目演示与应用探讨）
+> **总分 77.0** ｜全球｜GitHub｜GitHub #1 · ★ 15,713｜建议形式：**3-5分钟解读**｜风险：**低**（开源技术演示与展示，无明显合规风险）
 
 - **原文标题**：0x0funky/agent-sprite-forge
 - **背景说明**：将 AI 请求生成游戏角色、动作、地图等
-- **是什么**：开源项目通过智能体将自然语言提示词转化为像素游戏素材与可玩游戏
-- **切入角度**：从游戏开发者降本增效角度展示AI生成像素素材到可玩Demo的完整链路
-- **候选标题**：用一句话生成2D像素游戏？这个开源智能体火了
-- **打分理由**：视觉呈现直观，对独立游戏开发者和创作者有启发，契合AI应用与创作者生态
-- **得分构成**：热度 23.4，跨平台 0，赛道 15，视频适配 33，风险扣分 0｜命中赛道词：AI、Agent、Browser
-- **AI 分项**：画面素材 8/10 · 解读空间 7/10 · 受众传播 7/10 · 账号契合 8/10 · 时效 3/5
+- **是什么**：GitHub开源项目通过AI代理将自然语言指令生成2D游戏美术素材与动作并在浏览器运行。
+- **切入角度**：剖析AI Agent如何重构独立游戏研发流水线与生成素材实操
+- **候选标题**：GitHub万星：用自然语言直接生成可玩2D游戏？
+- **打分理由**：演示效果极强、技术信息差高，与AI赋能创作者生态高度贴合。
+- **得分构成**：热度 25.0，跨平台 0，赛道 15，视频适配 37，风险扣分 0｜命中赛道词：AI、Agent、Browser
+- **AI 分项**：画面素材 9/10 · 解读空间 8/10 · 受众传播 8/10 · 账号契合 9/10 · 时效 3/5
 
 ## 中文深度速读
 
-> 让编码Agent通过自然语言一键生成2D游戏角色、动作、光影与完整关卡的开源资产库。
+> 开源工作流ASF让AI直接生成可玩的2D游戏，涵盖全套美术、动作分层与可试玩DEMO。
 
 **核心干货要点**
-- 无需额外API Key，单AI订阅即可驱动Codex、Grok绘图或由Claude Code协同调度。
-- 支持一键生成11层战斗场景、呼吸动画、5种武器派生姿势与分步序列帧动作。
-- 实测单个飞踢与跑动动作仅耗时13分钟、生成6张图即可完成标准精灵帧。
+- 支持Claude Code、Codex、Grok等，只需单个AI订阅且无需API Key即可出图。
+- 分工机制明确：Claude负责指挥策划，Codex或Grok负责逐帧绘制与动作拆解。
+- 实测单个飞踢动作与奔跑仅需6张图耗时13分钟，已做出含Boss战的完整网页DEMO。
 
-- **开头 3 秒钩子**：一句提示词直接生成2D格斗游戏，AI画动作连招已经这么逆天了？
-- **画面与素材建议**：播放Demo中包含11个图层拆解合并的2D横版BOSS战实机演示；快放展示Codex从线稿到8张连招序列帧并自动播放动作的过程；录制浏览器端试玩开源项目同款游戏《HUNDRED BONES》的画面
+- **开头 3 秒钩子**：别再单张生成了！现在一句提示词，AI直接打包画出整套可玩的2D动作游戏！
+- **画面与素材建议**：录制浏览器试玩DEMO《HUNDRED BONES》的Boss战动态实机画面。；展示11层战斗场景的拆解透视动画，呈现废墟、光影与角色图层。；对比Codex和Grok协同生成的8张逐帧飞踢动作序列图。
 - **快捷资料**：[中文 README](https://github.com/0x0funky/agent-sprite-forge/blob/main/README.zh-CN.md) · [▶ Play the game in the film:](https://bones.suixu.ai/?lang=en&amp;from=readme-en) · [what is new in v1.1 (75 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0) · [what each AI can do (66 s)](https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2)
 
 ![The game: a frame chooses the arm of a stone giant, a sword of light as long as the stage breaks it ](https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/bones/giant.webp)
@@ -54,7 +54,7 @@ tags: [选题卡片, 热点监控]
 
 ## 来源链接
 
-- [GitHub今日飙升 #2](https://github.com/0x0funky/agent-sprite-forge) 0x0funky/agent-sprite-forge｜★ 15,121
+- [GitHub今日飙升 #1](https://github.com/0x0funky/agent-sprite-forge) 0x0funky/agent-sprite-forge｜★ 15,713
   > Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 ## 我的脚本 / 选题笔记

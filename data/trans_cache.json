@@ -1582,5 +1582,301 @@
  "googletrends|what day is it": {
   "zh": "今天是星期几",
   "ctx": "探讨节后倦怠期与圣诞到新年之间的特殊现象。"
+ },
+ "x|tell hn: happy new year": {
+  "zh": "Hacker News 读者：新年快乐",
+  "ctx": "HN 社区的跨年节日问候帖"
+ },
+ "x|happy nye": {
+  "zh": "跨年夜快乐",
+  "ctx": "X 平台上的新年倒计时与节日祝福热搜"
+ },
+ "x|happy 2027": {
+  "zh": "2027新年快乐",
+  "ctx": "X 平台上关于迎接2027年的热门话题"
+ },
+ "x|feliz año nuevo": {
+  "zh": "新年快乐",
+  "ctx": "西语区的新年祝福热搜标签"
+ },
+ "x|somalia": {
+  "zh": "索马里",
+  "ctx": "东非国家索马里相关的新闻热点"
+ },
+ "x|nebraska": {
+  "zh": "内布拉斯加州",
+  "ctx": "美国内布拉斯加州相关的新闻话题"
+ },
+ "x|here's to 2027": {
+  "zh": "干杯，2027",
+  "ctx": "X 平台上展望2027年的热门讨论"
+ },
+ "x|optimus gen 3": {
+  "zh": "Optimus 第三代",
+  "ctx": "特斯拉人形机器人最新进展相关讨论"
+ },
+ "x|cheers to 2027": {
+  "zh": "为2027干杯",
+  "ctx": "X 平台上的新年庆祝热搜"
+ },
+ "x|good thursday": {
+  "zh": "美好的星期四",
+  "ctx": "X 平台上关于星期四的日常心情话题"
+ },
+ "x|florida": {
+  "zh": "佛罗里达州",
+  "ctx": "美国佛罗里达州相关的新闻与突发事件"
+ },
+ "x|goodbye 2026": {
+  "zh": "再见，2026",
+  "ctx": "X 平台上告别2026年的热门话题"
+ },
+ "x|feliz 2027": {
+  "zh": "2027年快乐",
+  "ctx": "西语区的新年祝福热搜"
+ },
+ "hackernews|claude sift beacon evidence": {
+  "zh": "Claude 筛选并核查证据功能",
+  "ctx": "探讨 Claude 在数据分析与证据筛选方面的应用"
+ },
+ "hackernews|chatgpt desktop uploads local code with training and analytics off": {
+  "zh": "ChatGPT 桌面端在关闭训练和分析后仍会上传本地代码",
+  "ctx": "引发隐私争议的 ChatGPT 客户端代码上传问题"
+ },
+ "hackernews|sri lankan 'academy' trains hundreds to flood britain with ai-generated hate": {
+  "zh": "斯里兰卡某“学院”培训数百人用AI生成仇恨内容刷爆英国网络",
+  "ctx": "探讨AI生成内容被滥用于跨国舆论战的现象"
+ },
+ "hackernews|4chan has now banned real pornography site-wide": {
+  "zh": "4chan 现已在全站范围内禁止真人色情内容",
+  "ctx": "知名匿名论坛 4chan 调整内容审核政策"
+ },
+ "hackernews|chromium, the open-source web browser google chrome is built from, is in f-droid": {
+  "zh": "Google Chrome 底层的开源浏览器 Chromium 现已登陆 F-Droid",
+  "ctx": "开源应用商店 F-Droid 上架 Chromium 浏览器"
+ },
+ "hackernews|performance prompts": {
+  "zh": "性能提示词工程",
+  "ctx": "关于如何编写能提升大模型运行效率的提示词技巧"
+ },
+ "hackernews|us enacts first law banning prediction market contracts tied to war, terrorism": {
+  "zh": "美国颁布首部法律，禁止将预测市场合约与战争及恐怖主义挂钩",
+  "ctx": "美国针对预测市场衍生出的敏感博弈行为立法"
+ },
+ "hackernews|show hn: picgrep – ripgrep for images: cat{2} on sofa -dog, ocr, clip": {
+  "zh": "Picgrep：图片专属的 ripgrep，支持 OCR 与 CLIP 检索",
+  "ctx": "开源命令行工具：让你像搜文本一样在本地搜索图片"
+ },
+ "hackernews|artex attacks and how to stop them": {
+  "zh": "ARTEX 攻击及其防御方法",
+  "ctx": "网络安全领域的特定攻击手段与防护策略"
+ },
+ "hackernews|\"good enough\" local inference on mac": {
+  "zh": "在 Mac 上实现“足够好”的本地大模型推理",
+  "ctx": "探讨利用苹果硬件运行本地AI的最佳实践"
+ },
+ "hackernews|openai lost more money in 3 months than anthropic has in its history": {
+  "zh": "OpenAI 在3个月内亏损的金额超过了 Anthropic 历史总和",
+  "ctx": "关于两大AI巨头财务状况与烧钱速度的对比"
+ },
+ "hackernews|9,502 programming languages in one self-reproducing loop": {
+  "zh": "在单个自我复制循环中包含 9,502 种编程语言",
+  "ctx": "极客圈展示的跨语言套娃编程与代码复现项目"
+ },
+ "hackernews|kimi 3.2 flash (332b)": {
+  "zh": "Kimi 3.2 Flash (332B)",
+  "ctx": "月之暗面大模型 Kimi 最新版本发布讨论"
+ },
+ "hackernews|niri 26.12 released": {
+  "zh": "Niri 26.12 发布",
+  "ctx": "可滚动平铺式 Wayland 窗口管理器更新"
+ },
+ "hackernews|maybe we're all a bit liable?": {
+  "zh": "难道我们每个人都有点责任？",
+  "ctx": "Hacker News 上的反思性技术与社会议题讨论"
+ },
+ "hackernews|home assistant, beyond the light switch": {
+  "zh": "Home Assistant：超越基础的智能开关控制",
+  "ctx": "探索开源智能家居系统的高级玩法与自动化场景"
+ },
+ "hackernews|jd.com to train 100k engineers to run robots remotely": {
+  "zh": "京东计划培训 10 万名工程师远程操控机器人",
+  "ctx": "关于企业布局机器人远程运维与劳动力转型的报道"
+ },
+ "hackernews|researcher used an iphone camera and ai to reconstruct sound from a vinyl record": {
+  "zh": "研究员利用 iPhone 相机和 AI 从黑胶唱片中还原出声音",
+  "ctx": "展示计算机视觉与AI在非传统音频恢复领域的应用"
+ },
+ "hackernews|nice plaintext formats": {
+  "zh": "优秀的纯文本格式",
+  "ctx": "探讨结构清晰且长久耐用的纯文本数据格式设计"
+ },
+ "hackernews|goodbye ec-256": {
+  "zh": "再见，EC-256",
+  "ctx": "密码学领域关于废弃特定椭圆曲线算法的讨论"
+ },
+ "hackernews|unrequested \"safety\" changes by claude": {
+  "zh": "Claude 带来的未经请求的“安全”调整",
+  "ctx": "用户吐槽 Anthropic 对 Claude 进行的强制性安全更新"
+ },
+ "hackernews|nimony 6.0.0 – the final evolution of nim": {
+  "zh": "Nimony 6.0.0：Nim 语言的最终演进形态",
+  "ctx": "编程语言 Nim 相关生态的重大版本更新"
+ },
+ "hackernews|most frontier labs are tracking you, and you cannot stop them": {
+  "zh": "大多数前沿AI实验室都在追踪你，而且你无法阻止",
+  "ctx": "Hacker News 热议话题"
+ },
+ "hackernews|show hn: a word folding puzzle featuring a daily fox cartoon": {
+  "zh": "Show HN：文字折纸解谜游戏，内含每日小狐狸漫画",
+  "ctx": "Hacker News 创意展示项目"
+ },
+ "hackernews|microsoft's ai chief: 15 predictions for 2027": {
+  "zh": "微软AI主管：2027年的15个预测",
+  "ctx": "Hacker News 热门文章"
+ },
+ "hackernews|show hn: raxis – i rebuilt pytorch's core to understand how it works": {
+  "zh": "Show HN：Raxis – 我重构了 PyTorch 的核心来理解其工作原理",
+  "ctx": "Hacker News 创意展示项目"
+ },
+ "github|keygraphhq/shannon|shannon is an ai pentester for web applications and apis. it analyzes your sourc": {
+  "zh": "KeygraphHQ/shannon：面向Web应用和API的AI渗透测试工具",
+  "ctx": "GitHub 热门开源项目"
+ },
+ "github|soxoj/maigret|🕵️‍♂️ collect a dossier on a person by username from 30k websites": {
+  "zh": "soxoj/maigret：通过用户名从3万个网站收集个人数字档案的工具",
+  "ctx": "GitHub 热门开源项目"
+ },
+ "github|hatchet-dev/hatchet|🪓 an orchestration engine for background tasks, ai agents, and durable workflows": {
+  "zh": "hatchet-dev/hatchet：用于后台任务、AI代理和持久化工作流的编排引擎",
+  "ctx": "GitHub 热门开源项目"
+ },
+ "github|bytedance/deer-flow|an open-source long-horizon superagent harness that researches, codes, and creat": {
+  "zh": "bytedance/deer-flow：支持沙盒、记忆与工具调用的长周期开源超级智能体框架",
+  "ctx": "GitHub 热门开源项目"
+ },
+ "github|openbmb/minicpm-o|see, listen, and speak while thinking and acting.": {
+  "zh": "OpenBMB/MiniCPM-o：集思考与行动于一体的视听说全能模型",
+  "ctx": "GitHub 热门开源项目"
+ },
+ "producthunt|firecrawl people search|search 250m+ people directly in chatgpt and claude": {
+  "zh": "Firecrawl People Search：在 ChatGPT 和 Claude 中直接搜索2.5亿+人物信息",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|0security|open source ai agents that find and fix security holes": {
+  "zh": "0security：自动发现并修复安全漏洞的开源AI代理",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|blood-dav|webdav in one binary. written in blood.": {
+  "zh": "blood-dav：单二进制文件的WebDAV服务，用Blood语言编写",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|unsloth creative studio|create images, video and audio with local ai": {
+  "zh": "Unsloth Creative Studio：使用本地AI创作图像、视频和音频",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|notion custom blocks|build your own tools inside notion by describing them": {
+  "zh": "Notion Custom Blocks：通过文字描述在Notion中构建自定义工具",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|murror: practice care|practice giving care, and feel it come back": {
+  "zh": "Murror: Practice Care：练习给予关怀，感受爱意回馈",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|actionmeshv2 by meta|turn a video into a moving 3d model": {
+  "zh": "ActionMeshV2 by Meta：将视频转化为动态3D模型",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|stem fission by meta|split any song into vocals, drums, bass and the rest": {
+  "zh": "Stem Fission by Meta：将任意歌曲拆分为人声、鼓点、贝斯及其他音轨",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|travv world|plan the trip together, from first idea to who owes what": {
+  "zh": "Travv World：从最初灵感到费用分摊，团队协作规划旅行",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|gabriel operator 4.0|multiplayer ai agents for teams. humans stay in control.": {
+  "zh": "Gabriel Operator 4.0：面向团队的多人协同AI代理，人类全程掌控",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|sumora people api|see who runs a company, with the page that proves it": {
+  "zh": "Sumora People API：通过官方证明页面查看谁在运营一家公司",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|waycurve icons|the only icon library your ai needs.": {
+  "zh": "WayCurve Icons：专为AI打造的图标库",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|brandy agents|like claude, but for marketing. local, open-source, agentic": {
+  "zh": "Brandy Agents：像 Claude 一样好用但专注于营销的本地开源智能体",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|izitok|top ai models for less than list price, with a hard cost cap": {
+  "zh": "IZITOK：以低于官方价购买顶级AI模型，并设有硬性成本上限",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|ask10k|ai agents grade 2,186 b2b apps on what they'd actually buy": {
+  "zh": "Ask10K：用AI代理评估2186款B2B应用的实际采购价值",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|clipanda|ai built your app. now it can demo it.": {
+  "zh": "Clipanda：AI为你构建应用，现在它还能帮你做产品演示",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|supermux channels|don't be a meat proxy: add your agents to your group chats": {
+  "zh": "Supermux Channels：告别机器代理，将你的AI智能体加入群聊",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|axartools|112 local browser tools: images, pdfs, dev & calculators": {
+  "zh": "AXARTOOLS：包含112个本地浏览器工具的套件，覆盖图像、PDF、开发与计算",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|memro|shared memory and coordination for your ai coding agents": {
+  "zh": "Memro：为你的AI编程智能体提供共享记忆与协作能力",
+  "ctx": "Product Hunt 新品"
+ },
+ "producthunt|codeyst 2.0|build web and mobile apps with ai. keep the code.": {
+  "zh": "Codeyst 2.0：用AI构建Web和移动应用，并完全掌控源代码",
+  "ctx": "Product Hunt 新品"
+ },
+ "googletrends|james pearce jr": {
+  "zh": "詹姆斯·皮尔斯·儒勒",
+  "ctx": "猎鹰队球员皮尔斯因违反球队纪律缺席训练"
+ },
+ "googletrends|gator game": {
+  "zh": "短吻鳄比赛",
+  "ctx": "奥本大学实现惊人逆转，让更大型的大学橄榄球季后赛（CFP）变得可以接受"
+ },
+ "googletrends|duke clark": {
+  "zh": "杜克克拉克",
+  "ctx": "今日碗赛赛程：解析12月31日的四场大学橄榄球比赛"
+ },
+ "googletrends|anthony colandrea": {
+  "zh": "安东尼·科兰德雷亚",
+  "ctx": "从莱克伍德到林肯：阳光之州如何塑造了安东尼·科兰德雷亚"
+ },
+ "googletrends|spurs vs hornets": {
+  "zh": "马刺对阵黄蜂",
+  "ctx": "比赛前瞻：圣安东尼奥马刺对阵夏洛特黄蜂"
+ },
+ "googletrends|glorilla": {
+  "zh": "GloRilla",
+  "ctx": "说唱歌手GloRilla被指控犯有重罪大麻持有罪"
+ },
+ "googletrends|4-star quarterback michigan recruiting": {
+  "zh": "密歇根大学招募四星四分卫",
+  "ctx": "四星四分卫心仪密歇根大学"
+ },
+ "googletrends|kaia gerber quinn hughes relationship": {
+  "zh": "凯雅·杰柏与奎恩·休斯恋情曝光",
+  "ctx": "队友妻子们似乎证实了这段恋情"
+ },
+ "googletrends|al-ittihad vs al-taawoun": {
+  "zh": "吉达联合对阵布赖代合作",
+  "ctx": "比赛前瞻、预测与球队阵容"
+ },
+ "googletrends|marcel reed": {
+  "zh": "马塞尔·里德预计进入转会市场",
+  "ctx": "德州农大四分卫经历失望赛季后将转会"
  }
 }
