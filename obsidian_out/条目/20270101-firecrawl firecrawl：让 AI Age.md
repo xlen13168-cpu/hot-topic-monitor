@@ -4,40 +4,56 @@ title: "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施"
 title_orig: "firecrawl/firecrawl"
 region: "全球"
 status: "待看"
-score: 59.6
-rule_score: 28.6
-video_score: 31
+score: 72.7
+rule_score: 36.7
+video_score: 36
 platforms: ["GitHub"]
 platform_count: 1
-heat_summary: "GitHub #6 · ★ 227,594"
-format: "3-5分钟解读"
+heat_summary: "GitHub #3 · ★ 228,049"
+format: "60秒竖屏快讯"
 risk: "低"
-angle: "深度解读AI Agent为何普遍存在'联网难题'，以及Firecrawl类网页解析基建的核心逻辑"
-title_idea: "为什么AI总读不懂网页？拆解爆火的Agent基础设施"
+angle: "盘点Agent联网落地的最大瓶颈，以及结构化网页清洗基础设施的核心价值"
+title_idea: "星标破22万！Firecrawl凭什么成为AI智能体的数据底座"
 primary_url: "https://github.com/firecrawl/firecrawl"
 first_seen: 2027-01-01
-last_seen: "2027-01-01T15:23:34+08:00"
-latest_date: 2027-01-01
-latest_slot: "晚报"
+last_seen: "2027-01-02T01:50:25+08:00"
+latest_date: 2027-01-02
+latest_slot: "早报"
 tags: [选题卡片, 热点监控]
 ---
 
 # firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施
 
-> **总分 59.6** ｜全球｜GitHub｜GitHub #6 · ★ 227,594｜建议形式：**3-5分钟解读**｜风险：**低**（AI数据抓取与转换基础设施，技术框架探讨合规。）
+> **总分 72.7** ｜全球｜GitHub｜GitHub #3 · ★ 228,049｜建议形式：**60秒竖屏快讯**｜风险：**低**（开源数据提取工具，无敏感内容。）
 
 - **原文标题**：firecrawl/firecrawl
 - **背景说明**：将各种网站内容转化为适合 AI Agent 读取的数据。
-- **是什么**：Firecrawl项目持续火爆，作为数据基础设施帮助AI Agent更稳定高效地抓取与理解网页知识。
-- **切入角度**：深度解读AI Agent为何普遍存在'联网难题'，以及Firecrawl类网页解析基建的核心逻辑
-- **候选标题**：为什么AI总读不懂网页？拆解爆火的Agent基础设施
-- **打分理由**：高星开源基建项目，适合做3-5分钟理性技术架构解读，帮助受众建立对Agent底层链路的认知。
-- **得分构成**：热度 13.6，跨平台 0，赛道 15，视频适配 31，风险扣分 0｜命中赛道词：AI、Agent、数据
-- **AI 分项**：画面素材 6/10 · 解读空间 8/10 · 受众传播 6/10 · 账号契合 9/10 · 时效 2/5
+- **是什么**：GitHub开源工具Firecrawl，专门用于将网页转化为适合AI Agent消化的数据格式。
+- **切入角度**：盘点Agent联网落地的最大瓶颈，以及结构化网页清洗基础设施的核心价值
+- **候选标题**：星标破22万！Firecrawl凭什么成为AI智能体的数据底座
+- **打分理由**：超高星标明星开源项目，直击AI Agent数据清洗关键环节，开发者关注度极高。
+- **得分构成**：热度 21.7，跨平台 0，赛道 15，视频适配 36，风险扣分 0｜命中赛道词：AI、Agent、数据
+- **AI 分项**：画面素材 7/10 · 解读空间 8/10 · 受众传播 8/10 · 账号契合 10/10 · 时效 3/5
+
+## 中文深度速读
+
+> 专为AI Agent设计的全网数据抓取与结构化提取开源基础设施。
+
+**核心干货要点**
+- 能处理动态JavaScript重度页面，将网页转为干净的Markdown、JSON或截图节省Token。
+- 提供单文件二进制Local版本、MCP服务端、开源自部署，及免API Key每日限额模式。
+- 引入Alexandria库，让智能体不仅能爬取网页，还能直接调用公司财报、法庭记录和论文原件。
+
+- **开头 3 秒钩子**：别再自己手写爬虫了！这个GitHub超火项目直接让AI看懂整个互联网。
+- **画面与素材建议**：录制终端执行一条curl命令直接抓取JS动态页面并输出清晰Markdown的过程。；展示GitHub仓库主页Star走势与架构生态图示。
+
+![Downloads](https://static.pepy.tech/badge/firecrawl-py)
+![contributors](https://contrib.rocks/image?repo=firecrawl/firecrawl)
+![Open Source vs Cloud](https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/open-source-cloud.png)
 
 ## 来源链接
 
-- [GitHub今日飙升 #6](https://github.com/firecrawl/firecrawl) firecrawl/firecrawl｜★ 227,594
+- [GitHub今日飙升 #3](https://github.com/firecrawl/firecrawl) firecrawl/firecrawl｜★ 228,049
   > Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## 我的脚本 / 选题笔记

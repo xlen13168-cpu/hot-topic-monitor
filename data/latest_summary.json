@@ -1,76 +1,36 @@
 {
- "generated_at": "2027-01-01T15:23:34+08:00",
- "obsidian_note": "obsidian_out/2027-01-01-晚报-热点选题单.md",
+ "generated_at": "2027-01-02T01:50:25+08:00",
+ "obsidian_note": "obsidian_out/2027-01-02-早报-热点选题单.md",
  "obsidian_base": {
-  "selected": 27,
-  "created": 16,
-  "updated": 11
+  "selected": 28,
+  "created": 21,
+  "updated": 7
  },
  "dashboard": {
   "html_file": "看板.html",
-  "runs": 11
+  "runs": 12
  },
  "brief_file": "data/latest_brief.txt",
- "local_copy": "data/2027-01-01/选题单_1523.md",
+ "local_copy": "data/2027-01-02/选题单_0150.md",
  "stats": {
-  "total": 246,
+  "total": 235,
   "douyin": 50,
   "bilibili": 80,
   "zhihu": 30,
-  "x": 15,
   "hackernews": 30,
-  "github": 11,
+  "github": 15,
   "producthunt": 20,
   "googletrends": 10
  },
- "topics": 232,
- "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 49/49 条，复用缓存 36 条，3684 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，13122 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 4 张演示图，10919 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "topics": 215,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 62/62 条，复用缓存 11 条，5035 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，15229 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 13 张演示图，11175 tok｜⚠️ X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway；Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
  "errors": [
+  "X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway",
   "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
  ],
  "top": [
   {
-   "score": 77.7,
-   "region": "cn",
-   "title": "特斯拉第三代人形机器人Optimus亮相，能全自动踢球、抬沙发，这一代机器人属于什么水平的？",
-   "title_orig": "特斯拉第三代人形机器人Optimus亮相，能全自动踢球、抬沙发，这一代机器人属于什么水平的？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "拆解Optimus Gen 3运动控制与运载力升级背后的技术突破与商业落地节奏",
-   "url": "https://www.zhihu.com/question/2122285328727925292"
-  },
-  {
    "score": 77.0,
-   "region": "global",
-   "title": "agent-sprite-forge：将请求转化为 2D 游戏艺术",
-   "title_orig": "0x0funky/agent-sprite-forge",
-   "platforms": [
-    "github"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "演示自然语言直接生成游戏角色的完整链路，分析AI Agent在独立游戏资产制作中的落地边界",
-   "url": "https://github.com/0x0funky/agent-sprite-forge"
-  },
-  {
-   "score": 73.0,
-   "region": "both",
-   "title": "Grok 5",
-   "title_orig": "Grok 5",
-   "platforms": [
-    "hackernews",
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "对比主流前沿模型，深度解析Grok 5的基准能力与算力支撑",
-   "url": "https://spacexsi.com/news/grok-5"
-  },
-  {
-   "score": 72.3,
    "region": "global",
    "title": "River-1-Base：参数量达2.66T的开源权重模型",
    "title_orig": "River-1-Base: 2.66T-parameter open-weight model",
@@ -79,112 +39,154 @@
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "解读2.66T超大规模参数模型的架构特点与训练成本，理性分析开源大模型对算力与行业的冲击",
+   "angle": "从超大参数开源模型的架构创新、训练成本与落地可行性进行硬核拆解",
    "url": "https://river.ai/river-1-base"
   },
   {
-   "score": 72.0,
-   "region": "cn",
-   "title": "异世界食鉴【海獭篇】",
-   "title_orig": "异世界食鉴【海獭篇】",
-   "platforms": [
-    "bilibili"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "从B站高赞二次元短片看可灵4.5生成能力及创作者生态门槛的降低",
-   "url": "https://www.bilibili.com/video/BV1v12DzqEM1"
-  },
-  {
-   "score": 69.5,
+   "score": 74.0,
    "region": "global",
-   "title": "ActionMeshV2 by Meta：将视频转化为动态3D模型",
-   "title_orig": "ActionMeshV2 by Meta",
+   "title": "Skope：赋予你的AI智能体出色的设计品味",
+   "title_orig": "Skope",
    "platforms": [
     "producthunt"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "展示视频直接转动态3D网格的视觉对比效果，剖析其对游戏建模和影视特效工作流的颠覆",
-   "url": "https://www.producthunt.com/products/meta"
+   "angle": "展示AI Agent如何摆脱程序员审美、自主生成高颜值专业前端界面",
+   "url": "https://www.producthunt.com/products/skope-4"
+  },
+  {
+   "score": 72.7,
+   "region": "global",
+   "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
+   "title_orig": "firecrawl/firecrawl",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "盘点Agent联网落地的最大瓶颈，以及结构化网页清洗基础设施的核心价值",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "score": 70.0,
+   "region": "both",
+   "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+   "title_orig": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+   "platforms": [
+    "bilibili",
+    "douyin",
+    "hackernews",
+    "zhihu"
+   ],
+   "format": "不建议做",
+   "risk": "低",
+   "angle": "无契合角度，偏向泛情感与跨年碎碎念",
+   "url": "https://www.zhihu.com/question/2119180341357442103"
+  },
+  {
+   "score": 69.7,
+   "region": "global",
+   "title": "硅谷对AI的狂热越来越像是一种宗教",
+   "title_orig": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "结合硅谷投资狂热与落地困境，理性剖析当下AI崇拜背后的资本逻辑与心理机制",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
   },
   {
    "score": 69.0,
+   "region": "global",
+   "title": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
+   "title_orig": "t8y2/motty",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "通过实机演示，呈现AI Agent协议MCP如何深度嵌入下一代开发者运维工具",
+   "url": "https://github.com/t8y2/motty"
+  },
+  {
+   "score": 68.7,
    "region": "cn",
-   "title": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
-   "title_orig": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
+   "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
+   "title_orig": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
    "platforms": [
     "zhihu"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "从PCG缺席全员信，看大厂在AI重构浪潮下的组织架构洗牌与业务重心转移",
-   "url": "https://www.zhihu.com/question/2121975079169016096"
+   "angle": "拆解具身偶像定位背后的自由度指标、电机控制与商业化落地路径",
+   "url": "https://www.zhihu.com/question/2121268018382628385"
   },
   {
-   "score": 68.7,
+   "score": 67.8,
    "region": "global",
-   "title": "HN求助：Claude 的好替代品有哪些？",
-   "title_orig": "Ask HN: Good alternatives to Claude?",
-   "platforms": [
-    "hackernews"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "盘点海外开发者在编程与写作场景下对主流大模型的最新横向测评与优劣对比",
-   "url": "https://news.ycombinator.com/item?id=51139409"
-  },
-  {
-   "score": 68.2,
-   "region": "global",
-   "title": "Unsloth Creative Studio：使用本地AI创作图像、视频和音频",
-   "title_orig": "Unsloth Creative Studio",
-   "platforms": [
-    "producthunt"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "结合Unsloth的微调与加速能力，分析本地一站式部署多模态创作工具的实操价值与门槛",
-   "url": "https://www.producthunt.com/products/unsloth"
-  },
-  {
-   "score": 68.0,
-   "region": "global",
-   "title": "擎天柱人形机器人第三代踢足球演示",
-   "title_orig": "Optimus Gen 3 plays soccer [video]",
-   "platforms": [
-    "hackernews"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "从踢球动作切入，拆解Optimus Gen3在足部自由度、动态平衡与实时视觉伺服上的软硬件升级",
-   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
-  },
-  {
-   "score": 67.2,
-   "region": "global",
-   "title": "Claude 筛选并核查证据功能",
-   "title_orig": "Claude Sift Beacon Evidence",
-   "platforms": [
-    "hackernews"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "拆解Claude在长文本事实核查与证据链提取上的表现，探讨大模型在严肃研究中的可靠度",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-  },
-  {
-   "score": 65.8,
-   "region": "global",
-   "title": "0security：自动发现并修复安全漏洞的开源AI代理",
-   "title_orig": "0security",
+   "title": "Claude Live Translation：将一部手机变成双向实时语音翻译器",
+   "title_orig": "Claude Live Translation",
    "platforms": [
     "producthunt"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "从DevSecOps自动化切入，展示AI代理不仅会写代码还能自动化修复漏洞的落地案例",
-   "url": "https://www.producthunt.com/products/0security"
+   "angle": "实测对比大模型端到端实时翻译效果，探讨出境游与跨语种沟通的体验代差",
+   "url": "https://www.producthunt.com/products/claude"
+  },
+  {
+   "score": 67.3,
+   "region": "global",
+   "title": "AlexsJones/llmfit：支持数百个模型与服务商，用一条命令找出能在你本地硬件上跑起来的AI",
+   "title_orig": "AlexsJones/llmfit",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "手把手演示小白如何用一条命令搞清电脑到底能跑多大的本地大模型",
+   "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+   "score": 64.5,
+   "region": "cn",
+   "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+   "title_orig": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从热门参赛作品看国产AI视频工具在个人创作者中的落地与商业激励",
+   "url": "https://www.bilibili.com/video/BV1332tzaELy"
+  },
+  {
+   "score": 64.3,
+   "region": "global",
+   "title": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
+   "title_orig": "mattpocock/skills",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从顶级工程师的.agents配置拆解：如何给AI写出真正高效的Agent指令",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "score": 63.7,
+   "region": "cn",
+   "title": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
+   "title_orig": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "梳理AI在形式化证明与前沿理论物理中的应用，厘清反例对传统引力理论的冲击",
+   "url": "https://www.zhihu.com/question/2122245020744996650"
   }
  ]
 }

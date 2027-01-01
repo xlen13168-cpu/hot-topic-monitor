@@ -1,0 +1,192 @@
+{
+ "generated_at": "2027-01-02T01:50:25+08:00",
+ "obsidian_note": "obsidian_out/2027-01-02-早报-热点选题单.md",
+ "obsidian_base": {
+  "selected": 28,
+  "created": 21,
+  "updated": 7
+ },
+ "dashboard": {
+  "html_file": "看板.html",
+  "runs": 12
+ },
+ "brief_file": "data/latest_brief.txt",
+ "local_copy": "data/2027-01-02/选题单_0150.md",
+ "stats": {
+  "total": 235,
+  "douyin": 50,
+  "bilibili": 80,
+  "zhihu": 30,
+  "hackernews": 30,
+  "github": 15,
+  "producthunt": 20,
+  "googletrends": 10
+ },
+ "topics": 215,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 62/62 条，复用缓存 11 条，5035 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，15229 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 13 张演示图，11175 tok｜⚠️ X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway；Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "errors": [
+  "X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway",
+  "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
+ ],
+ "top": [
+  {
+   "score": 77.0,
+   "region": "global",
+   "title": "River-1-Base：参数量达2.66T的开源权重模型",
+   "title_orig": "River-1-Base: 2.66T-parameter open-weight model",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从超大参数开源模型的架构创新、训练成本与落地可行性进行硬核拆解",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "score": 74.0,
+   "region": "global",
+   "title": "Skope：赋予你的AI智能体出色的设计品味",
+   "title_orig": "Skope",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "展示AI Agent如何摆脱程序员审美、自主生成高颜值专业前端界面",
+   "url": "https://www.producthunt.com/products/skope-4"
+  },
+  {
+   "score": 72.7,
+   "region": "global",
+   "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
+   "title_orig": "firecrawl/firecrawl",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "盘点Agent联网落地的最大瓶颈，以及结构化网页清洗基础设施的核心价值",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "score": 70.0,
+   "region": "both",
+   "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+   "title_orig": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+   "platforms": [
+    "bilibili",
+    "douyin",
+    "hackernews",
+    "zhihu"
+   ],
+   "format": "不建议做",
+   "risk": "低",
+   "angle": "无契合角度，偏向泛情感与跨年碎碎念",
+   "url": "https://www.zhihu.com/question/2119180341357442103"
+  },
+  {
+   "score": 69.7,
+   "region": "global",
+   "title": "硅谷对AI的狂热越来越像是一种宗教",
+   "title_orig": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "结合硅谷投资狂热与落地困境，理性剖析当下AI崇拜背后的资本逻辑与心理机制",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+  },
+  {
+   "score": 69.0,
+   "region": "global",
+   "title": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
+   "title_orig": "t8y2/motty",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "通过实机演示，呈现AI Agent协议MCP如何深度嵌入下一代开发者运维工具",
+   "url": "https://github.com/t8y2/motty"
+  },
+  {
+   "score": 68.7,
+   "region": "cn",
+   "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
+   "title_orig": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "拆解具身偶像定位背后的自由度指标、电机控制与商业化落地路径",
+   "url": "https://www.zhihu.com/question/2121268018382628385"
+  },
+  {
+   "score": 67.8,
+   "region": "global",
+   "title": "Claude Live Translation：将一部手机变成双向实时语音翻译器",
+   "title_orig": "Claude Live Translation",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "实测对比大模型端到端实时翻译效果，探讨出境游与跨语种沟通的体验代差",
+   "url": "https://www.producthunt.com/products/claude"
+  },
+  {
+   "score": 67.3,
+   "region": "global",
+   "title": "AlexsJones/llmfit：支持数百个模型与服务商，用一条命令找出能在你本地硬件上跑起来的AI",
+   "title_orig": "AlexsJones/llmfit",
+   "platforms": [
+    "github"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "手把手演示小白如何用一条命令搞清电脑到底能跑多大的本地大模型",
+   "url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+   "score": 64.5,
+   "region": "cn",
+   "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+   "title_orig": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从热门参赛作品看国产AI视频工具在个人创作者中的落地与商业激励",
+   "url": "https://www.bilibili.com/video/BV1332tzaELy"
+  },
+  {
+   "score": 64.3,
+   "region": "global",
+   "title": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
+   "title_orig": "mattpocock/skills",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从顶级工程师的.agents配置拆解：如何给AI写出真正高效的Agent指令",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "score": 63.7,
+   "region": "cn",
+   "title": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
+   "title_orig": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "梳理AI在形式化证明与前沿理论物理中的应用，厘清反例对传统引力理论的冲击",
+   "url": "https://www.zhihu.com/question/2122245020744996650"
+  }
+ ]
+}

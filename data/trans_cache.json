@@ -2074,5 +2074,253 @@
  "googletrends|emilia clarke": {
   "zh": "艾米莉亚·克拉克",
   "ctx": "《混乱之子》主演查理·汉纳姆在2027年回归犯罪题材。"
+ },
+ "hackernews|localhost has automatic subdomains": {
+  "zh": "本地开发环境支持自动分配子域名",
+  "ctx": "讨论如何实现本地服务器的自动化子域名配置"
+ },
+ "hackernews|silicon valley's obsession with ai looks a lot like religion (2024)": {
+  "zh": "硅谷对AI的狂热越来越像是一种宗教",
+  "ctx": "探讨科技界对人工智能盲目崇拜的现象"
+ },
+ "hackernews|a toy phone sold on amazon had a hidden program in it to check in and send texts": {
+  "zh": "亚马逊在售的一款儿童玩具内置了秘密程序，会自动发送短信",
+  "ctx": "曝光消费级电子产品存在的隐私安全隐患"
+ },
+ "hackernews|the frustrations of show hn in the ai age": {
+  "zh": "AI时代下发布Show HN项目的种种困惑与挫折",
+  "ctx": "开发者分享在AI浪潮中展示个人项目的尴尬处境"
+ },
+ "hackernews|how not to release historic source code (2024)": {
+  "zh": "历史开源代码的错误公开方式反思",
+  "ctx": "探讨早期软件源码公开时的不当操作及经验教训"
+ },
+ "hackernews|we exposed customer account details on december 30": {
+  "zh": "我们在12月30日不慎泄露了客户账户详情",
+  "ctx": "某科技公司复盘重大数据安全事故"
+ },
+ "hackernews|public domain day 2027 in literature": {
+  "zh": "2027年文学领域的公共版权日",
+  "ctx": "盘点即将失去版权保护并进入公有领域的文学作品"
+ },
+ "hackernews|show hn: plan all 12 months on one screen like a wall calendar, no scrolling": {
+  "zh": "Show HN：像墙上的年历一样在一屏内规划全年，无需滚动",
+  "ctx": "展示一款免滚动的全景日程规划工具"
+ },
+ "hackernews|welp, my thesis problem is probably solved now": {
+  "zh": "完蛋，我的毕业论文课题好像刚刚被解决了",
+  "ctx": "研究者调侃某项新技术的发布直接终结了自己的研究方向"
+ },
+ "hackernews|what if the bottleneck is software demand, not supply?": {
+  "zh": "如果瓶颈在于软件需求而非供给呢？",
+  "ctx": "反思当前软件开发与市场需求的错位现象"
+ },
+ "hackernews|lisp interpreter in sql (2025)": {
+  "zh": "用SQL编写的Lisp解释器",
+  "ctx": "极客展示如何用非图灵完备的SQL实现Lisp语言解释"
+ },
+ "hackernews|ask hn: what career will you switch to when ai replaces developers?": {
+  "zh": "向HN提问：当AI取代开发者时，你会转行做什么职业？",
+  "ctx": "程序员社区关于未来职业生存的热议话题"
+ },
+ "hackernews|trellis.3": {
+  "zh": "TRELLIS.3 模型发布",
+  "ctx": "关注3D生成与AI前沿技术进展"
+ },
+ "hackernews|chongqing on cyberpunk 35mm": {
+  "zh": "35毫米胶片镜头下的赛博朋克山城重庆",
+  "ctx": "用复古胶片摄影展现重庆独特的赛博朋克美学"
+ },
+ "hackernews|functor, applicative, monad": {
+  "zh": "函子、应用函子与单子解析",
+  "ctx": "深入探讨函数式编程中的核心抽象概念"
+ },
+ "hackernews|crusader kings iii and ai use": {
+  "zh": "《十字军之王3》与AI技术的使用争议",
+  "ctx": "讨论知名策略游戏在开发中引入人工智能的利弊"
+ },
+ "hackernews|dino.mp4: a tiny vision model compiled to h.264": {
+  "zh": "DINO.mp4：编译为H.264格式的微型视觉模型",
+  "ctx": "展示将轻量级AI视觉模型直接塞进视频编码的神级极客操作"
+ },
+ "hackernews|alternative firmware for oasis mini sand tables": {
+  "zh": "Oasis Mini 智能沙盘的替代固件",
+  "ctx": "为桌面艺术沙盘设备开发的第三方开源固件"
+ },
+ "hackernews|newer claude seems more willing to implement user tracking": {
+  "zh": "新版Claude似乎更乐意帮用户植入代码追踪",
+  "ctx": "探讨新版大模型在协助编写用户行为追踪代码时的态度变化"
+ },
+ "hackernews|a list of disposable email domains": {
+  "zh": "临时一次性电子邮箱域名汇总清单",
+  "ctx": "收集用于注册防骚扰的临时邮箱服务列表"
+ },
+ "hackernews|show hn: big wide – a social network built on rss": {
+  "zh": "Show HN：Big Wide —— 一个基于RSS构建的社交网络",
+  "ctx": "推介回归开放网络的去中心化RSS社交平台"
+ },
+ "hackernews|the bell: a muon detecting christmas ornament": {
+  "zh": "The Bell：一个能检测缪子的圣诞节装饰品",
+  "ctx": "极客将高能物理粒子探测器做成节日装饰的趣味项目"
+ },
+ "hackernews|i built an image forensics tool. then it lost a boat": {
+  "zh": "我开发了一个图像取证工具，然后它弄丢了一艘船",
+  "ctx": "开发者分享自己用图像分析技术协助寻船的趣味经历"
+ },
+ "hackernews|nvidia woes could be forgotten in 2027 – all it needs to do is release new gpus": {
+  "zh": "Nvidia的困境或在2027年被遗忘：IT行业只需发布新GPU",
+  "ctx": "分析硬件算力供需关系及英伟达未来的市场走向"
+ },
+ "hackernews|statular (yc s23) is hiring a founding legal engineer": {
+  "zh": "Statular 正在招聘创始法务工程师",
+  "ctx": "YC孵化企业公开招募兼具技术与法律背景的核心团队成员"
+ },
+ "github|t8y2/motty|ssh, sftp, port forwarding, vnc/rdp, ai assistant and mcp in one native window —": {
+  "zh": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
+  "ctx": "使用Go语言开发的跨平台原生终端与运维管理工具"
+ },
+ "github|alexsjones/llmfit|hundreds of models & providers. one command to find what runs on your hardware.": {
+  "zh": "AlexsJones/llmfit：支持数百个模型与服务商，用一条命令找出能在你本地硬件上跑起来的AI",
+  "ctx": "帮助用户快速检测本地设备兼容哪些大模型的命令行工具"
+ },
+ "github|google/osv-scanner|vulnerability scanner written in go which uses the data provided by https://osv.": {
+  "zh": "google/osv-scanner：基于osv.dev数据源、用Go语言编写的开源漏洞扫描工具",
+  "ctx": "Google官方推出的开源项目安全漏洞扫描器"
+ },
+ "github|ladybirdbrowser/ladybird|truly independent web browser": {
+  "zh": "LadybirdBrowser/ladybird：真正完全独立开发的开源网页浏览器",
+  "ctx": "摆脱主流内核引擎束缚、从零开始构建的独立浏览器项目"
+ },
+ "github|unslothai/unsloth|run and train llms and diffusion models locally. supports gguf, mlx, qwen4, deep": {
+  "zh": "unslothai/unsloth：在本地运行与训练大模型及扩散模型的效率神器",
+  "ctx": "大幅降低显存占用并加速LLM本地训练的开源加速库"
+ },
+ "github|huggingface/speech-to-speech|build voice agents with open-source models": {
+  "zh": "huggingface/speech-to-speech：使用开源模型快速构建语音AI代理",
+  "ctx": "Hugging Face推出的端到端实时语音交互开发框架"
+ },
+ "github|nvidia/skillevaluator|multi-tier framework for evaluating ai agent skills and plugins with quality gat": {
+  "zh": "NVIDIA/SkillEvaluator：用于评估AI智能体技能与插件的多层级质量测试框架",
+  "ctx": "英伟达开源的AI Agent质量、安全与兼容性综合评估系统"
+ },
+ "github|davidhdev/react-bits|the largest open-source library of animated, interactive, and customizable react": {
+  "zh": "DavidHDev/react-bits：拥有最丰富动画、交互与自定义组件的开源React/Next.js动画库",
+  "ctx": "帮助开发者打造炫酷网页界面的前端UI组件库"
+ },
+ "producthunt|skope|give your ai agent taste in design": {
+  "zh": "Skope：赋予你的AI智能体出色的设计品味",
+  "ctx": "让AI生成符合专业审美和设计规范界面的创意工具"
+ },
+ "producthunt|claude live translation|turn one phone into a two-way voice translator": {
+  "zh": "Claude Live Translation：将一部手机变成双向实时语音翻译器",
+  "ctx": "基于Claude能力打造的跨语言无障碍语音实时翻译应用"
+ },
+ "producthunt|metal|run coding agents in parallel on your mac": {
+  "zh": "Metal：在Mac上并行运行编程代理",
+  "ctx": "Product Hunt新品，可在本地Mac并行执行代码任务的工具"
+ },
+ "producthunt|grumbo|a goblin that forces you back to work when your agent’s done": {
+  "zh": "Grumbo：当AI代理完工时强迫你回去工作的地精工具",
+  "ctx": "Product Hunt新品，用趣味化方式督促用户继续工作的趣味软件"
+ },
+ "producthunt|kelvin|design circuit boards by hand or by prompt": {
+  "zh": "Kelvin：通过手绘或提示词设计电路板",
+  "ctx": "Product Hunt新品，支持手绘与文字提示的电路板设计工具"
+ },
+ "producthunt|graphify|shared context for your team and ai coding agents": {
+  "zh": "Graphify：为团队和AI编程代理提供共享上下文",
+  "ctx": "Product Hunt新品，帮助团队与AI协同开发的共享上下文工具"
+ },
+ "producthunt|ziptwig|self-hosted short links on your own domain": {
+  "zh": "ZipTwig：在自有域名上部署的自托管短链接服务",
+  "ctx": "Product Hunt新品，主打私有部署的短链接管理工具"
+ },
+ "producthunt|spotyum|see food in a video? get its name, then order or cook it": {
+  "zh": "Spotyum：视频里看到美食？识别菜名并直接订购或烹饪",
+  "ctx": "Product Hunt新品，通过视频识别美食并提供订购或食谱的工具"
+ },
+ "producthunt|omi teamup|ai teammates with their own computer": {
+  "zh": "Omi TeamUp：拥有独立电脑的AI队友",
+  "ctx": "Product Hunt新品，具备独立虚拟电脑环境的AI协作助手"
+ },
+ "producthunt|sturdy|workflow automation that doesn't crash in production": {
+  "zh": "Sturdy：生产环境不会崩溃的工作流自动化工具",
+  "ctx": "Product Hunt新品，主打高稳定性与可靠性的工作流自动化平台"
+ },
+ "producthunt|devrevenue|monetize your chrome extensions, no backend needed": {
+  "zh": "DevRevenue：零后端实现Chrome插件的商业化变现",
+  "ctx": "Product Hunt新品，帮助浏览器插件开发者快速接入付费功能的工具"
+ },
+ "producthunt|hum|let your agents talk to each other": {
+  "zh": "Hum：让你的AI代理之间互相交流",
+  "ctx": "Product Hunt新品，支持多AI代理之间直接进行对话与协作的平台"
+ },
+ "producthunt|autumn|open-source skydive alternative: control windows by voice": {
+  "zh": "Autumn：开源Skydive替代品：通过语音控制Windows",
+  "ctx": "Product Hunt新品，支持语音操控Windows系统的开源替代工具"
+ },
+ "producthunt|vm bridge|run google antigravity on cloud vms that sleep when idle": {
+  "zh": "VM Bridge：在闲置时自动休眠的云虚拟机上运行Google Antigravity",
+  "ctx": "Product Hunt新品，优化云端计算资源开销的虚拟机桥接工具"
+ },
+ "producthunt|dotell|an endless canvas where ai maps out your ideas": {
+  "zh": "DoTell：AI帮你梳理点子的无限画布工具",
+  "ctx": "Product Hunt新品，利用AI在无限画布上整理和规划创意的应用"
+ },
+ "producthunt|lucebox|run your coding agents on a box under your desk": {
+  "zh": "Lucebox：在桌下主机上运行你的编程代理",
+  "ctx": "Product Hunt新品，支持将AI编程任务调度到本地物理设备的工具"
+ },
+ "producthunt|starvessel|a coding agent that shows what went into each model request": {
+  "zh": "StarVessel：展示每次模型请求具体细节的编程代理",
+  "ctx": "Product Hunt新品，能可视化追踪模型底层请求数据的AI编程助手"
+ },
+ "producthunt|blober.io|move files between 25+ clouds, icloud and proton included": {
+  "zh": "Blober.io：在25个以上云盘之间传输文件，含iCloud和Proton",
+  "ctx": "Product Hunt新品，支持多云存储平台之间便捷互传文件的工具"
+ },
+ "producthunt|audial audio to midi|turn any stem into midi. 94% of drum notes right.": {
+  "zh": "Audial Audio to MIDI：将任意音轨转为MIDI，鼓点准确率高达94%",
+  "ctx": "Product Hunt新品，面向音乐制作的高精度音频转MIDI工具"
+ },
+ "producthunt|meadow|a computer in a link to build small apps & share them": {
+  "zh": "meadow：一个包含在链接中的电脑，用于构建并分享小应用",
+  "ctx": "Product Hunt新品，通过网页链接就能构建和分享迷你应用的工具"
+ },
+ "googletrends|the rookie 2027 release news": {
+  "zh": "《菜鸟老警》2027年回归与发布新闻",
+  "ctx": "《菜鸟老警》宣布新档期，并正式开启没有内森·菲利安的新篇章"
+ },
+ "googletrends|leonard moore": {
+  "zh": "伦纳德·摩尔与职业体育摆烂现象讨论",
+  "ctx": "探讨职业体育为追求优势而故意摆烂的现象及其规则弊端"
+ },
+ "googletrends|hbo max": {
+  "zh": "HBO Max一月新片上线动态",
+  "ctx": "HBO Max公布一月份将上线《The Pitt》等全新作品"
+ },
+ "googletrends|youtube tv": {
+  "zh": "YouTube TV在疯狂三月前夕对体育迷发布坏消息",
+  "ctx": "YouTube TV在NCAA赛事前夕调整相关体育赛事服务或政策引发关注"
+ },
+ "googletrends|when do democrats take over congress": {
+  "zh": "国会民主党人何时接管国会",
+  "ctx": "探讨国会共和党人面临的新困境：是选择合作还是妥协"
+ },
+ "googletrends|jonaz walton": {
+  "zh": "乔纳斯·沃尔顿如何在CFP中冲击圣母大学纪录",
+  "ctx": "大学橄榄球季后赛中乔纳斯·沃尔顿的个人表现与纪录冲刺看点"
+ },
+ "googletrends|directv": {
+  "zh": "CFP每场四分之一决赛的胜负复盘与后续展望",
+  "ctx": "大学橄榄球季后赛四分之一决赛赛况复盘与未来赛程前瞻"
+ },
+ "googletrends|sam roush": {
+  "zh": "山姆·劳什带伤出战后被美洲狮队列入伤病名单",
+  "ctx": "NFL球员山姆·劳什在带伤打完对阵包装工队的比赛后确认肾脏撕裂"
+ },
+ "googletrends|michigan vs purdue": {
+  "zh": "密歇根大学对阵普渡大学：西拉·斯沃兹缺阵",
+  "ctx": "密歇根大学女篮后卫西拉·斯沃兹因伤缺席对阵普渡大学的比赛"
  }
 }
