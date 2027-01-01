@@ -4,40 +4,40 @@ title: "MinerU：将复杂文档转换为 LLM 可读格式"
 title_orig: "opendatalab/MinerU"
 region: "全球"
 status: "待看"
-score: 61.2
+score: 62.2
 rule_score: 26.2
-video_score: 35
+video_score: 36
 platforms: ["GitHub"]
 platform_count: 1
-heat_summary: "GitHub #4 · ★ 90,373"
+heat_summary: "GitHub #4 · ★ 90,766"
 format: "60秒竖屏快讯"
 risk: "低"
-angle: "演示复杂学术排版与表格解析效果，解决大模型知识库预处理痛点"
-title_idea: "彻底解决PDF转Markdown难点：开源工具MinerU"
+angle: "针对知识库搭建与大模型Agent痛点，测评其文档多模态解析能力"
+title_idea: "啃硬骨头PDF：这款开源工具专为大模型Agent准备"
 primary_url: "https://github.com/opendatalab/MinerU"
 first_seen: 2027-01-01
-last_seen: "2027-01-01T01:38:18+08:00"
+last_seen: "2027-01-01T15:23:34+08:00"
 latest_date: 2027-01-01
-latest_slot: "早报"
+latest_slot: "晚报"
 tags: [选题卡片, 热点监控]
 ---
 
 # MinerU：将复杂文档转换为 LLM 可读格式
 
-> **总分 61.2** ｜全球｜GitHub｜GitHub #4 · ★ 90,373｜建议形式：**60秒竖屏快讯**｜风险：**低**（开源文档处理工具，合规安全。）
+> **总分 62.2** ｜全球｜GitHub｜GitHub #4 · ★ 90,766｜建议形式：**60秒竖屏快讯**｜风险：**低**（常规开源数据处理工具，无敏感风险）
 
 - **原文标题**：opendatalab/MinerU
 - **背景说明**：PDF、Office 转 Markdown/JSON
-- **是什么**：开源工具MinerU致力于将PDF与Office等复杂格式文档精准转换为适合LLM读取的格式。
-- **切入角度**：演示复杂学术排版与表格解析效果，解决大模型知识库预处理痛点
-- **候选标题**：彻底解决PDF转Markdown难点：开源工具MinerU
-- **打分理由**：直击AI知识库与RAG落地的最大痛点，前后效果对比画面直观，极易引发开发者和从业者收藏转发。
-- **得分构成**：热度 18.2，跨平台 0，赛道 8，视频适配 35，风险扣分 0｜命中赛道词：LLM
-- **AI 分项**：画面素材 8/10 · 解读空间 7/10 · 受众传播 8/10 · 账号契合 9/10 · 时效 3/5
+- **是什么**：开源工具MinerU支持将复杂PDF与Office文档高效转为大模型与智能体可读的格式。
+- **切入角度**：针对知识库搭建与大模型Agent痛点，测评其文档多模态解析能力
+- **候选标题**：啃硬骨头PDF：这款开源工具专为大模型Agent准备
+- **打分理由**：契合大模型落地痛点，界面演示与对比效果直观，受众广泛
+- **得分构成**：热度 18.2，跨平台 0，赛道 8，视频适配 36，风险扣分 0｜命中赛道词：LLM
+- **AI 分项**：画面素材 8/10 · 解读空间 7/10 · 受众传播 8/10 · 账号契合 10/10 · 时效 3/5
 
 ## 来源链接
 
-- [GitHub今日飙升 #4](https://github.com/opendatalab/MinerU) opendatalab/MinerU｜★ 90,373
+- [GitHub今日飙升 #4](https://github.com/opendatalab/MinerU) opendatalab/MinerU｜★ 90,766
   > Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
 ## 我的脚本 / 选题笔记

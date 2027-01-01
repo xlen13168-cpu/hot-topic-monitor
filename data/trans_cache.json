@@ -1878,5 +1878,201 @@
  "googletrends|marcel reed": {
   "zh": "马塞尔·里德预计进入转会市场",
   "ctx": "德州农大四分卫经历失望赛季后将转会"
+ },
+ "x|ravens": {
+  "zh": "巴尔的摩乌鸦队",
+  "ctx": "美国职业橄榄球大联盟（NFL）球队"
+ },
+ "x|bengals": {
+  "zh": "辛辛那提孟加拉虎队",
+  "ctx": "美国职业橄榄球大联盟（NFL）球队"
+ },
+ "x|#pvalley": {
+  "zh": "#P谷风云",
+  "ctx": "热门电视剧相关讨论标签"
+ },
+ "x|baylor": {
+  "zh": "贝勒大学",
+  "ctx": "美国知名高校及体育代表队"
+ },
+ "x|chase": {
+  "zh": "贾马尔·蔡斯",
+  "ctx": "NFL美式橄榄球明星球员"
+ },
+ "x|#whodey": {
+  "zh": "#谁呀",
+  "ctx": "孟加拉虎队球迷的标志性助威口号"
+ },
+ "x|jacoby brissett": {
+  "zh": "雅各布·布里谢特",
+  "ctx": "NFL美式橄榄球运动员"
+ },
+ "x|#cnnnye": {
+  "zh": "#CNN跨年夜",
+  "ctx": "CNN电视台跨年特别节目话题"
+ },
+ "x|zac taylor": {
+  "zh": "扎克·泰勒",
+  "ctx": "辛辛那提孟加拉虎队主教练"
+ },
+ "x|afc north": {
+  "zh": "美联北区",
+  "ctx": "NFL美联分区之一"
+ },
+ "x|mizzou": {
+  "zh": "密苏里大学",
+  "ctx": "美国知名高校及体育代表队"
+ },
+ "x|#rockineve": {
+  "zh": "#跨年摇滚夜",
+  "ctx": "美国经典跨年电视直播节目话题"
+ },
+ "x|#balvscin": {
+  "zh": "#乌鸦对阵孟加拉虎",
+  "ctx": "NFL焦点比赛实况讨论标签"
+ },
+ "hackernews|river-1-base: 2.66t-parameter open-weight model": {
+  "zh": "River-1-Base：参数量达2.66T的开源权重模型",
+  "ctx": "科技社区热议的大语言或基础AI模型"
+ },
+ "hackernews|tell hn: opus 5.5 is aggressively checking licenses": {
+  "zh": "HN热议：Opus 5.5 正在严格检查许可证",
+  "ctx": "关于某软件或AI工具许可证审查的讨论"
+ },
+ "hackernews|ask hn: good alternatives to claude?": {
+  "zh": "HN求助：Claude 的好替代品有哪些？",
+  "ctx": "程序员和AI用户寻找同类大模型的讨论"
+ },
+ "hackernews|the last shelf – a project to decentralize anna's archive": {
+  "zh": "最后一层书架：旨在去中心化“安娜档案”的项目",
+  "ctx": "关于知名开源电子书库的去中心化备份项目"
+ },
+ "hackernews|honest errors or fraud? ai audits of scientific papers raise host of questions": {
+  "zh": "诚实错误还是欺诈？AI对科学论文的审计引发诸多疑问",
+  "ctx": "关于利用AI工具检测学术论文真伪的争议话题"
+ },
+ "hackernews|open problems in history": {
+  "zh": "历史学中的未解之谜与开放问题",
+  "ctx": "探讨历史研究中尚未被解答的关键方向"
+ },
+ "hackernews|fil-c forks": {
+  "zh": "Fil-C 分支项目",
+  "ctx": "计算机内存安全相关的编译器或编程语言分支"
+ },
+ "hackernews|the $25b eigenvector (2006) [pdf]": {
+  "zh": "价值250亿美元的特征向量（2006）",
+  "ctx": "回顾谷歌早期核心算法的经典论文"
+ },
+ "hackernews|optimus gen 3 plays soccer [video]": {
+  "zh": "擎天柱人形机器人第三代踢足球演示",
+  "ctx": "特斯拉机器人最新动态的视频展示"
+ },
+ "hackernews|humans will walk on the moon again before hs2 is finished": {
+  "zh": "HS2高铁建好之前，人类可能就已经再次登上月球了",
+  "ctx": "英国高铁项目进度缓慢的讽刺性讨论"
+ },
+ "hackernews|keeping ssh keys off my laptop": {
+  "zh": "如何让SSH密钥远离我的笔记本电脑",
+  "ctx": "探讨更安全管理服务器登录凭证的技术实践"
+ },
+ "hackernews|bliss lies on the other side of boredom": {
+  "zh": "幸福就藏在无聊的另一面",
+  "ctx": "关于心理状态与生活哲学的思考"
+ },
+ "hackernews|brain scans show children with adhd fall into 2 opposite neurological profiles": {
+  "zh": "脑部扫描显示多动症儿童分为两种截然相反的神经类型",
+  "ctx": "医学界对ADHD神经病理学的新发现"
+ },
+ "hackernews|squid reveal a different evolutionary route to complex nervous systems": {
+  "zh": "头足类动物揭示了通往复杂神经系统的另一条进化路径",
+  "ctx": "生物学关于乌贼和章鱼神经系统演化的研究"
+ },
+ "hackernews|the joy of kintsugi": {
+  "zh": "金缮之美",
+  "ctx": "探讨日本传统器物修复工艺的哲学与美学"
+ },
+ "hackernews|freebsd is ready for 2038": {
+  "zh": "FreeBSD 已做好应对 2038 年问题的准备",
+  "ctx": "关于操作系统时间戳溢出漏洞修复的进展"
+ },
+ "hackernews|espix: a small unix-like operating system for the esp32": {
+  "zh": "Espix：专为 ESP32 打造的轻量级类 Unix 操作系统",
+  "ctx": "面向微控制器芯片的嵌入式系统开源项目"
+ },
+ "hackernews|when dennis hopper learned his father faked his death to spy in wwii": {
+  "zh": "当丹尼斯·霍珀发现父亲为了二战间谍任务伪造死讯时",
+  "ctx": "好莱坞传奇演员身世之谜的轶事趣闻"
+ },
+ "hackernews|another jaguar spotted in arizona, raising hope for species in us": {
+  "zh": "亚利桑那州再次发现美洲豹，点燃美国境内物种恢复希望",
+  "ctx": "野生动物保护与生态环境的乐观进展"
+ },
+ "hackernews|tinygo on a macintosh plus": {
+  "zh": "在 Macintosh Plus 老电脑上运行 TinyGo",
+  "ctx": "复古硬件与现代轻量级Go语言的极客极限折腾"
+ },
+ "hackernews|a new generation of futexes": {
+  "zh": "新一代的 futex 同步机制",
+  "ctx": "Linux内核底层多线程同步原语的演进"
+ },
+ "hackernews|1950s television – 6 channels, live streaming": {
+  "zh": "1950年代的电视：6个频道，实时直播",
+  "ctx": "复古电视广播历史与怀旧内容"
+ },
+ "hackernews|the rest is noise": {
+  "zh": "喧嚣之外：嘈杂世界中的深度思考",
+  "ctx": ""
+ },
+ "hackernews|the art of spying": {
+  "zh": "间谍的艺术：隐蔽与情报获取之道",
+  "ctx": ""
+ },
+ "hackernews|show hn: photobomb3d – print any image and fold it into a 3d cube": {
+  "zh": "Show HN: PhotoBomb3D – 打印任意图片并将其折叠成3D立方体",
+  "ctx": "一个能把平面照片折叠成立体方块的有趣工具。"
+ },
+ "hackernews|dow dumped record amount of likely cancer-causing toxin into mississippi river": {
+  "zh": "陶氏化学向密西西比河倾倒创纪录数量的疑似致癌毒素",
+  "ctx": ""
+ },
+ "googletrends|ryan gosling": {
+  "zh": "瑞恩·高斯林",
+  "ctx": "Connor Storrie 将在瑞恩·高斯林的《恶灵骑士》中黑化。"
+ },
+ "googletrends|elle fanning": {
+  "zh": "艾丽·范宁",
+  "ctx": "艾丽·范宁宣布与 Gus Wenner 订婚。"
+ },
+ "googletrends|star wars starfighter": {
+  "zh": "星球大战：星际战斗机",
+  "ctx": "关于《星球大战：星际战斗机》我们所知道的一切。"
+ },
+ "googletrends|willem dafoe": {
+  "zh": "威廉·达福",
+  "ctx": "柯南·奥布莱恩为在现场秀中捏造与威廉·达福的不和而道歉。"
+ },
+ "googletrends|lindsay lohan": {
+  "zh": "琳赛·罗韩",
+  "ctx": "基特·哈灵顿与琳赛·罗韩主演根据热门小说改编的8集惊悚新剧。"
+ },
+ "googletrends|ken jeong": {
+  "zh": "郑肯",
+  "ctx": ""
+ },
+ "googletrends|ktvb": {
+  "zh": "KTVB",
+  "ctx": "爱达荷州渔猎局第三方网站遭安全入侵，多州可能受影响。"
+ },
+ "googletrends|space needle fireworks": {
+  "zh": "太空针塔烟花",
+  "ctx": "西雅图准备以烟花、激光和高级安保迎接2027年。"
+ },
+ "googletrends|stranger things": {
+  "zh": "怪奇物语",
+  "ctx": "《怪奇物语》官方宣布将于2028年带着新内容回归Netflix。"
+ },
+ "googletrends|emilia clarke": {
+  "zh": "艾米莉亚·克拉克",
+  "ctx": "《混乱之子》主演查理·汉纳姆在2027年回归犯罪题材。"
  }
 }
