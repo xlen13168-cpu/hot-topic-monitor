@@ -1,34 +1,47 @@
 {
- "generated_at": "2027-01-02T01:50:25+08:00",
- "obsidian_note": "obsidian_out/2027-01-02-早报-热点选题单.md",
+ "generated_at": "2027-01-02T14:53:02+08:00",
+ "obsidian_note": "obsidian_out/2027-01-02-晚报-热点选题单.md",
  "obsidian_base": {
-  "selected": 28,
-  "created": 21,
-  "updated": 7
+  "selected": 27,
+  "created": 13,
+  "updated": 14
  },
  "dashboard": {
   "html_file": "看板.html",
-  "runs": 12
+  "runs": 13
  },
  "brief_file": "data/latest_brief.txt",
- "local_copy": "data/2027-01-02/选题单_0150.md",
+ "local_copy": "data/2027-01-02/选题单_1453.md",
  "stats": {
-  "total": 235,
+  "total": 250,
   "douyin": 50,
   "bilibili": 80,
   "zhihu": 30,
+  "x": 15,
   "hackernews": 30,
   "github": 15,
   "producthunt": 20,
   "googletrends": 10
  },
- "topics": 215,
- "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 62/62 条，复用缓存 11 条，5035 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，15229 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 13 张演示图，11175 tok｜⚠️ X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway；Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "topics": 240,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 46/46 条，复用缓存 44 条，3612 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，16167 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 11 张演示图，11810 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
  "errors": [
-  "X 抓取失败：请求失败 https://getdaytrends.com/united-states/: HTTP Error 502: Bad Gateway",
   "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
  ],
  "top": [
+  {
+   "score": 77.2,
+   "region": "global",
+   "title": "TRELLIS.3 模型发布",
+   "title_orig": "TRELLIS.3",
+   "platforms": [
+    "hackernews"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "对比上一代演示其在单图生成3D资产上的速度与网格质量突破",
+   "url": "https://microsoft.github.io/TRELLIS.3/"
+  },
   {
    "score": 77.0,
    "region": "global",
@@ -39,8 +52,22 @@
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "从超大参数开源模型的架构创新、训练成本与落地可行性进行硬核拆解",
+   "angle": "从2.66T超大参数拆解该开源模型的技术底座、训练成本及对开源生态的冲击",
    "url": "https://river.ai/river-1-base"
+  },
+  {
+   "score": 75.7,
+   "region": "cn",
+   "title": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
+   "title_orig": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
+   "platforms": [
+    "douyin",
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从“全AI晚会”的尴尬切入，探讨生成式AI在文娱落地中面临的恐怖谷效应与观众审美疲劳。",
+   "url": "https://www.zhihu.com/question/2122029336039518243"
   },
   {
    "score": 74.0,
@@ -52,79 +79,50 @@
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "展示AI Agent如何摆脱程序员审美、自主生成高颜值专业前端界面",
+   "angle": "展示AI智能体如何从'代码跑通'走向'设计审美达标'的工具进化趋势",
    "url": "https://www.producthunt.com/products/skope-4"
   },
   {
-   "score": 72.7,
-   "region": "global",
-   "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
-   "title_orig": "firecrawl/firecrawl",
+   "score": 71.5,
+   "region": "cn",
+   "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+   "title_orig": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
    "platforms": [
-    "github"
+    "bilibili"
    ],
-   "format": "60秒竖屏快讯",
+   "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "盘点Agent联网落地的最大瓶颈，以及结构化网页清洗基础设施的核心价值",
-   "url": "https://github.com/firecrawl/firecrawl"
-  },
-  {
-   "score": 70.0,
-   "region": "both",
-   "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
-   "title_orig": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
-   "platforms": [
-    "bilibili",
-    "douyin",
-    "hackernews",
-    "zhihu"
-   ],
-   "format": "不建议做",
-   "risk": "低",
-   "angle": "无契合角度，偏向泛情感与跨年碎碎念",
-   "url": "https://www.zhihu.com/question/2119180341357442103"
+   "angle": "聚焦“AI Agent化导演工作流”，拆解创作者如何利用多模型协同在极短时间内完成中长视频制作。",
+   "url": "https://www.bilibili.com/video/BV1xn2xzmEG8"
   },
   {
    "score": 69.7,
+   "region": "cn",
+   "title": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+   "title_orig": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+   "platforms": [
+    "zhihu"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "从“企业数据信任破灭”切入，梳理事件来龙去脉及其对大模型企业级B端市场的深远冲击。",
+   "url": "https://www.zhihu.com/question/2122456834690832045"
+  },
+  {
+   "score": 69.5,
    "region": "global",
-   "title": "硅谷对AI的狂热越来越像是一种宗教",
-   "title_orig": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "title": "向HN提问：当AI取代开发者时，你会转行做什么职业？",
+   "title_orig": "Ask HN: What career will you switch to when AI replaces developers?",
    "platforms": [
     "hackernews"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "结合硅谷投资狂热与落地困境，理性剖析当下AI崇拜背后的资本逻辑与心理机制",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+   "angle": "梳理海外程序员真实转型样本，理性分析AI时代技术红利消退下的职业突围路径",
+   "url": "https://news.ycombinator.com/item?id=51146328"
   },
   {
-   "score": 69.0,
-   "region": "global",
-   "title": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
-   "title_orig": "t8y2/motty",
-   "platforms": [
-    "github"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "通过实机演示，呈现AI Agent协议MCP如何深度嵌入下一代开发者运维工具",
-   "url": "https://github.com/t8y2/motty"
-  },
-  {
-   "score": 68.7,
-   "region": "cn",
-   "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
-   "title_orig": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "拆解具身偶像定位背后的自由度指标、电机控制与商业化落地路径",
-   "url": "https://www.zhihu.com/question/2121268018382628385"
-  },
-  {
-   "score": 67.8,
+   "score": 68.8,
    "region": "global",
    "title": "Claude Live Translation：将一部手机变成双向实时语音翻译器",
    "title_orig": "Claude Live Translation",
@@ -133,8 +131,21 @@
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "实测对比大模型端到端实时翻译效果，探讨出境游与跨语种沟通的体验代差",
+   "angle": "现场实测模拟跨国交流，展现大模型语音理解对传统机翻的体验降维打击",
    "url": "https://www.producthunt.com/products/claude"
+  },
+  {
+   "score": 68.7,
+   "region": "global",
+   "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
+   "title_orig": "firecrawl/firecrawl",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "解析Agent落地为什么被网页读取卡脖子，以及Firecrawl如何解决数据瓶颈",
+   "url": "https://github.com/firecrawl/firecrawl"
   },
   {
    "score": 67.3,
@@ -146,47 +157,34 @@
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "手把手演示小白如何用一条命令搞清电脑到底能跑多大的本地大模型",
+   "angle": "直击普通电脑跑AI的痛点，一行命令算清显存、算力并推荐可跑模型",
    "url": "https://github.com/AlexsJones/llmfit"
   },
   {
-   "score": 64.5,
+   "score": 67.0,
    "region": "cn",
-   "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
-   "title_orig": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+   "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+   "title_orig": "我有一个超能力，按住这本书，我的声音就会变成字",
    "platforms": [
     "bilibili"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "从热门参赛作品看国产AI视频工具在个人创作者中的落地与商业激励",
-   "url": "https://www.bilibili.com/video/BV1332tzaELy"
+   "angle": "单条视频深度有限，更适合整合多部参赛作品切入谈国产AI视频工具与工作流的降门槛演进。",
+   "url": "https://www.bilibili.com/video/BV1fk2azdENe"
   },
   {
-   "score": 64.3,
+   "score": 66.0,
    "region": "global",
-   "title": "mattpocock/skills：来自真实工程师的 .agents 目录技能包",
-   "title_orig": "mattpocock/skills",
+   "title": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
+   "title_orig": "t8y2/motty",
    "platforms": [
     "github"
    ],
-   "format": "3-5分钟解读",
+   "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "从顶级工程师的.agents配置拆解：如何给AI写出真正高效的Agent指令",
-   "url": "https://github.com/mattpocock/skills"
-  },
-  {
-   "score": 63.7,
-   "region": "cn",
-   "title": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
-   "title_orig": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
-   "platforms": [
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "梳理AI在形式化证明与前沿理论物理中的应用，厘清反例对传统引力理论的冲击",
-   "url": "https://www.zhihu.com/question/2122245020744996650"
+   "angle": "体验原生Go终端如何打通运维工具与MCP协议，打造开发者的一站式工作台",
+   "url": "https://github.com/t8y2/motty"
   }
  ]
 }

@@ -2322,5 +2322,189 @@
  "googletrends|michigan vs purdue": {
   "zh": "密歇根大学对阵普渡大学：西拉·斯沃兹缺阵",
   "ctx": "密歇根大学女篮后卫西拉·斯沃兹因伤缺席对阵普渡大学的比赛"
+ },
+ "x|iran": {
+  "zh": "伊朗",
+  "ctx": "中东国家相关热点话题"
+ },
+ "x|israel": {
+  "zh": "以色列",
+  "ctx": "中东地缘政治相关热议"
+ },
+ "x|moab": {
+  "zh": "巨型炸弹 MOAB",
+  "ctx": "美国军方的大型空爆炸弹"
+ },
+ "x|paul george": {
+  "zh": "保罗·乔治",
+  "ctx": "NBA知名篮球运动员"
+ },
+ "x|tel aviv": {
+  "zh": "特拉维夫",
+  "ctx": "以色列核心城市相关动态"
+ },
+ "x|fentanyl": {
+  "zh": "芬太尼",
+  "ctx": "药物管制与公共安全议题"
+ },
+ "x|mother of all bombs": {
+  "zh": "炸弹之母",
+  "ctx": "常规大型燃料空气炸弹代称"
+ },
+ "x|farsi island": {
+  "zh": "法尔西岛",
+  "ctx": "波斯湾海域的战略岛屿"
+ },
+ "x|tucker": {
+  "zh": "塔克·卡尔森",
+  "ctx": "美国知名政治评论员"
+ },
+ "x|#smackdown": {
+  "zh": "WWE 摔角狂热",
+  "ctx": "美国职业摔角节目话题"
+ },
+ "x|tehran": {
+  "zh": "德黑兰",
+  "ctx": "伊朗首都相关突发动态"
+ },
+ "x|c-130": {
+  "zh": "C-130 运输机",
+  "ctx": "洛克希德公司生产的军用运输机"
+ },
+ "x|geórgia": {
+  "zh": "佐治亚州",
+  "ctx": "美国东南部州份相关讨论"
+ },
+ "hackernews|ask hn: what tools are you using to avoid ai lock in?": {
+  "zh": "请问大家：你在用什么工具来避免被 AI 深度绑定？",
+  "ctx": "Hacker News 社区提问讨论"
+ },
+ "hackernews|tell hn: travis ci shutting down by july 2027": {
+  "zh": "Travis CI 宣布将于 2027 年 7 月关停",
+  "ctx": "知名持续集成服务商即将终止运营"
+ },
+ "hackernews|stewart brand has died": {
+  "zh": "斯图尔特·布兰德逝世",
+  "ctx": "《全地球目录》创始人、作家离世"
+ },
+ "hackernews|174 new polymarket accounts bet 18.6x normal before the iran strike": {
+  "zh": "伊朗空袭前夕，174 个 Polymarket 新账户异常下注，倍率超常 18.6 倍",
+  "ctx": "预测市场出现的异常资金流动现象"
+ },
+ "hackernews|show hn: ooopsie – out-of-order pipeline simulator and interactive explorer": {
+  "zh": "OoOpsie：乱序流水线模拟器与交互式浏览器",
+  "ctx": "Hacker News 上的开源展示项目"
+ },
+ "hackernews|the 1931 joy of cooking’s epub is ready for your phone or e-reader": {
+  "zh": "1931 年版《烹饪的乐趣》电子书现已适配手机与电纸书",
+  "ctx": "经典菜谱推出适合移动设备的电子版"
+ },
+ "hackernews|vim flaw allows linux, macos command execution when opening files": {
+  "zh": "Vim 漏洞允许用户在打开文件时在 Linux 和 macOS 上执行命令",
+  "ctx": "Vim 编辑器被曝光的安全漏洞"
+ },
+ "hackernews|detecting speech without ai in just 18 kib of c": {
+  "zh": "仅用 18 KiB 的 C 语言代码实现不依赖 AI 的语音检测",
+  "ctx": "轻量级纯代码语音识别方案"
+ },
+ "hackernews|2026 in llms: the year of tools in a loop": {
+  "zh": "2026 年大模型趋势：循环中的工具之年",
+  "ctx": "业内对大语言模型未来发展的思考"
+ },
+ "hackernews|ask hn: what hidden gems did you ship in 2026?": {
+  "zh": "请问大家：你在 2026 年发布了哪些不为人知的小工具？",
+  "ctx": "开发者社区年度成果分享征集"
+ },
+ "hackernews|ask hn: print magazines worth supporting?": {
+  "zh": "请问有哪些值得支持的纸质杂志？",
+  "ctx": "关于实体独立出版物的社区讨论"
+ },
+ "hackernews|6k monitors": {
+  "zh": "6K 分辨率显示器",
+  "ctx": "超高清显示器硬件相关讨论"
+ },
+ "hackernews|is there anything left in the dream of cold fusion?": {
+  "zh": "冷聚变的梦想还留存着什么吗？",
+  "ctx": "关于新能源科学探索的探讨"
+ },
+ "hackernews|starcraft ghost full game restored (mostly)": {
+  "zh": "《星际争霸：幽灵》完整游戏内容基本修复完成",
+  "ctx": "暴雪夭折的经典战术动作游戏复刻进展"
+ },
+ "hackernews|turn your mermaid architecture into claymotion": {
+  "zh": "把你的 Mermaid 架构图变成黏土动画风格",
+  "ctx": "将技术图表转换为趣味动画的工具"
+ },
+ "hackernews|the kernel is optional: running wi-fi drivers in userspace [video]": {
+  "zh": "内核是可选的：在用户空间运行 Wi-Fi 驱动程序",
+  "ctx": "操作系统架构的极客探索"
+ },
+ "hackernews|weirdstuff warehouse reopens": {
+  "zh": "传奇极客杂货铺 Weirdstuff Warehouse 重新开业",
+  "ctx": "硅谷知名的电子元件二手淘宝圣地复活"
+ },
+ "hackernews|openaudible has been discontinued": {
+  "zh": "OpenAudible 宣布停止维护与支持",
+  "ctx": "有声书管理工具项目终止"
+ },
+ "hackernews|outperforming rust's hashmap with 300 lines of c": {
+  "zh": "用 300 行 C 语言代码性能超越 Rust 的 HashMap",
+  "ctx": "系统编程领域关于哈希表性能优化的讨论"
+ },
+ "hackernews|3d printing: how we print our own server parts": {
+  "zh": "3D 打印：我们是如何自己打印服务器零件的",
+  "ctx": "硬件极客分享利用 3D 打印自制机房配件"
+ },
+ "hackernews|fatal runaway reaction and explosion at givaudan sense colour [pdf]": {
+  "zh": "奇华顿感官色彩公司发生致命失控反应与爆炸事故",
+  "ctx": "化学工业安全事故官方调查报告"
+ },
+ "hackernews|blood language: more sweat and tears than proper benchmarking": {
+  "zh": "血腥语言：与其认真做基准测试，不如多流点汗水",
+  "ctx": "关于软件性能基准测试的行业吐槽"
+ },
+ "hackernews|helios (yc f26) is hiring a founding engineer in boston": {
+  "zh": "Helios (YC F26) 正在波士顿招募创始工程师",
+  "ctx": "来自 YC F26 批次的初创公司 Helios 招聘创始工程师。"
+ },
+ "googletrends|joseph baena": {
+  "zh": "约瑟夫·巴埃纳",
+  "ctx": "凯瑟琳·施瓦辛格分享了与父母玛丽亚·施赖弗和阿诺德的家庭圣诞照。"
+ },
+ "googletrends|cuban drones": {
+  "zh": "古巴无人机",
+  "ctx": "走进遭到美军空袭的古巴军事无人机设施。"
+ },
+ "googletrends|mortgage loan rates today": {
+  "zh": "今日房贷利率",
+  "ctx": "美国30年期平均房贷利率升至7.25%，创下六周新高。"
+ },
+ "googletrends|how many episodes in season 3 of p valley": {
+  "zh": "《谷镇幽魂》第三季有多少集",
+  "ctx": "《谷镇幽魂》第三季第七集预告：发布日期、时间和观看地点。"
+ },
+ "googletrends|iphone 20": {
+  "zh": "iPhone 20",
+  "ctx": "iPhone 20 Pro 秘密曝光：苹果如何用新型曲面屏隐藏黑边。"
+ },
+ "googletrends|hayden christensen": {
+  "zh": "海登·克里斯滕森",
+  "ctx": "在《阿索卡》第二季中，海登融入了另一位天行者扮演者的表演元素。"
+ },
+ "googletrends|rosario dawson": {
+  "zh": "罗莎里奥·道森",
+  "ctx": "《星球大战：阿索卡》第二季最终预告片发布。"
+ },
+ "googletrends|superbad": {
+  "zh": "《超级坏》",
+  "ctx": "希拉里·达芙携手电影《超级坏》中的 McLovin 共同进行跨年表演。"
+ },
+ "googletrends|in a world full of zombies i'm the only one who doesn't get attacked": {
+  "zh": "丧尸世界中唯独我不被攻击",
+  "ctx": "2027年冬季动画预览指南：丧尸题材成人向作品。"
+ },
+ "googletrends|chris evans": {
+  "zh": "克里斯·埃文斯",
+  "ctx": "克里斯·埃文斯谈女儿阿尔玛出生后节日发生的最大变化。"
  }
 }
