@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-02T14:53:02+08:00",
- "obsidian_note": "obsidian_out/2027-01-02-晚报-热点选题单.md",
+ "generated_at": "2027-01-03T00:43:36+08:00",
+ "obsidian_note": "obsidian_out/2027-01-03-早报-热点选题单.md",
  "obsidian_base": {
-  "selected": 27,
-  "created": 13,
-  "updated": 14
+  "selected": 28,
+  "created": 16,
+  "updated": 12
  },
  "dashboard": {
   "html_file": "看板.html",
-  "runs": 13
+  "runs": 14
  },
  "brief_file": "data/latest_brief.txt",
- "local_copy": "data/2027-01-02/选题单_1453.md",
+ "local_copy": "data/2027-01-03/选题单_0043.md",
  "stats": {
   "total": 250,
   "douyin": 50,
@@ -23,14 +23,27 @@
   "producthunt": 20,
   "googletrends": 10
  },
- "topics": 240,
- "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 46/46 条，复用缓存 44 条，3612 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，16167 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 11 张演示图，11810 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
+ "topics": 238,
+ "llm_status": "海外意译(gemini-3.5-flash-lite)：新翻 64/64 条，复用缓存 25 条，4861 tok｜云端模型 gemini-3.8-flash 评估 40/40 个候选，13922 tok（国内 20 + 全球 20）｜中文深读(gemini-3.8-flash)：16/16 条，含 8 张演示图，10750 tok｜⚠️ Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked",
  "errors": [
   "Reddit 抓取失败：请求失败 https://www.reddit.com/r/LocalLLaMA+artificial+MachineLearning+singularity+technology/hot.json?limit=25: HTTP Error 403: Blocked"
  ],
  "top": [
   {
-   "score": 77.2,
+   "score": 76.3,
+   "region": "cn",
+   "title": "机构警告今年AI算力或将过剩",
+   "title_orig": "机构警告今年AI算力或将过剩",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "结合大模型调用成本下降与资本开支周期，拆解AI算力过剩论调背后的供需逻辑",
+   "url": "https://search.bilibili.com/all?keyword=%E6%9C%BA%E6%9E%84%E8%AD%A6%E5%91%8A%E4%BB%8A%E5%B9%B4AI%E7%AE%97%E5%8A%9B%E6%88%96%E5%B0%86%E8%BF%87%E5%89%A9"
+  },
+  {
+   "score": 75.2,
    "region": "global",
    "title": "TRELLIS.3 模型发布",
    "title_orig": "TRELLIS.3",
@@ -39,11 +52,24 @@
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "对比上一代演示其在单图生成3D资产上的速度与网格质量突破",
+   "angle": "从单图到高质量3D资产：TRELLIS.3给创作者带来的管线革命",
    "url": "https://microsoft.github.io/TRELLIS.3/"
   },
   {
-   "score": 77.0,
+   "score": 75.0,
+   "region": "global",
+   "title": "Pastry：一款可与 Claude、Codex 和 Cursor 共享的 Mac 设计应用",
+   "title_orig": "Pastry",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "AI代码助手接入设计端：Pastry如何让AI直接帮你画UI？",
+   "url": "https://www.producthunt.com/products/pastry-2"
+  },
+  {
+   "score": 74.0,
    "region": "global",
    "title": "River-1-Base：参数量达2.66T的开源权重模型",
    "title_orig": "River-1-Base: 2.66T-parameter open-weight model",
@@ -52,38 +78,63 @@
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "从2.66T超大参数拆解该开源模型的技术底座、训练成本及对开源生态的冲击",
+   "angle": "2.66万亿参数开源模型River-1-Base发布背后的架构亮点与行业影响",
    "url": "https://river.ai/river-1-base"
   },
   {
-   "score": 75.7,
-   "region": "cn",
-   "title": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
-   "title_orig": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
-   "platforms": [
-    "douyin",
-    "zhihu"
-   ],
-   "format": "3-5分钟解读",
-   "risk": "低",
-   "angle": "从“全AI晚会”的尴尬切入，探讨生成式AI在文娱落地中面临的恐怖谷效应与观众审美疲劳。",
-   "url": "https://www.zhihu.com/question/2122029336039518243"
-  },
-  {
-   "score": 74.0,
+   "score": 73.0,
    "region": "global",
-   "title": "Skope：赋予你的AI智能体出色的设计品味",
-   "title_orig": "Skope",
+   "title": "Lusor：让你的 AI 智能体在 iPhone 和安卓上直接操作真实应用",
+   "title_orig": "Lusor",
    "platforms": [
     "producthunt"
    ],
    "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "展示AI智能体如何从'代码跑通'走向'设计审美达标'的工具进化趋势",
-   "url": "https://www.producthunt.com/products/skope-4"
+   "angle": "手机端操作智能体落地：Lusor如何像真人一样帮你用App？",
+   "url": "https://www.producthunt.com/products/lusor"
   },
   {
-   "score": 71.5,
+   "score": 69.0,
+   "region": "cn",
+   "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+   "title_orig": "《千万别报恩》「开番了!可灵原创动画大赛」",
+   "platforms": [
+    "bilibili"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "从热门短片看国产视频大模型在连贯剧情叙事和角色一致性上的迭代进展",
+   "url": "https://www.bilibili.com/video/BV1hC2vzXEWT"
+  },
+  {
+   "score": 68.8,
+   "region": "global",
+   "title": "Agent Doctor：当你的 AI 智能体出错时，让领域专家来修复它",
+   "title_orig": "Agent Doctor",
+   "platforms": [
+    "producthunt"
+   ],
+   "format": "60秒竖屏快讯",
+   "risk": "低",
+   "angle": "AI搞砸了让真人专家兜底：人机协同在Agent落地的真实商业模式",
+   "url": "https://www.producthunt.com/products/agent-doctor"
+  },
+  {
+   "score": 68.7,
+   "region": "global",
+   "title": "NVIDIA/SkillEvaluator：用于评估AI智能体技能与插件的多层级质量测试框架",
+   "title_orig": "NVIDIA/SkillEvaluator",
+   "platforms": [
+    "github"
+   ],
+   "format": "3-5分钟解读",
+   "risk": "低",
+   "angle": "英伟达亲自定规矩：SkillEvaluator如何把控AI Agent的安全与性能门槛",
+   "url": "https://github.com/NVIDIA/SkillEvaluator"
+  },
+  {
+   "score": 68.5,
    "region": "cn",
    "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
    "title_orig": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
@@ -92,99 +143,47 @@
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "聚焦“AI Agent化导演工作流”，拆解创作者如何利用多模型协同在极短时间内完成中长视频制作。",
+   "angle": "拆解一人7小时产出22分钟动画的'AI导演+执行'全链路工作流与生产力变革",
    "url": "https://www.bilibili.com/video/BV1xn2xzmEG8"
   },
   {
-   "score": 69.7,
+   "score": 68.2,
    "region": "cn",
-   "title": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
-   "title_orig": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+   "title": "马斯克VS梁武锋",
+   "title_orig": "马斯克VS梁武锋",
    "platforms": [
-    "zhihu"
+    "bilibili"
    ],
-   "format": "3-5分钟解读",
+   "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "从“企业数据信任破灭”切入，梳理事件来龙去脉及其对大模型企业级B端市场的深远冲击。",
-   "url": "https://www.zhihu.com/question/2122456834690832045"
+   "angle": "从热门鬼畜看多模态AI工具链在个人视频创作中的实际落地与管线化成熟度",
+   "url": "https://search.bilibili.com/all?keyword=%E9%A9%AC%E6%96%AF%E5%85%8BVS%E6%A2%81%E6%AD%A6%E9%94%8B"
   },
   {
-   "score": 69.5,
+   "score": 66.2,
    "region": "global",
-   "title": "向HN提问：当AI取代开发者时，你会转行做什么职业？",
-   "title_orig": "Ask HN: What career will you switch to when AI replaces developers?",
+   "title": "2026 年大模型趋势：循环中的工具之年",
+   "title_orig": "2026 in LLMs: The year of tools in a loop",
    "platforms": [
     "hackernews"
    ],
    "format": "3-5分钟解读",
    "risk": "低",
-   "angle": "梳理海外程序员真实转型样本，理性分析AI时代技术红利消退下的职业突围路径",
-   "url": "https://news.ycombinator.com/item?id=51146328"
+   "angle": "别只看算力内卷了！业内热议：为什么2026年大模型核心是工具循环？",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
   },
   {
-   "score": 68.8,
-   "region": "global",
-   "title": "Claude Live Translation：将一部手机变成双向实时语音翻译器",
-   "title_orig": "Claude Live Translation",
-   "platforms": [
-    "producthunt"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "现场实测模拟跨国交流，展现大模型语音理解对传统机翻的体验降维打击",
-   "url": "https://www.producthunt.com/products/claude"
-  },
-  {
-   "score": 68.7,
+   "score": 66.0,
    "region": "global",
    "title": "firecrawl/firecrawl：让 AI Agent 接入网页知识的基础设施",
    "title_orig": "firecrawl/firecrawl",
    "platforms": [
     "github"
    ],
-   "format": "3-5分钟解读",
+   "format": "60秒竖屏快讯",
    "risk": "低",
-   "angle": "解析Agent落地为什么被网页读取卡脖子，以及Firecrawl如何解决数据瓶颈",
+   "angle": "为什么现在的AI爬虫都要重新做？拆解Agent网页感知基座Firecrawl",
    "url": "https://github.com/firecrawl/firecrawl"
-  },
-  {
-   "score": 67.3,
-   "region": "global",
-   "title": "AlexsJones/llmfit：支持数百个模型与服务商，用一条命令找出能在你本地硬件上跑起来的AI",
-   "title_orig": "AlexsJones/llmfit",
-   "platforms": [
-    "github"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "直击普通电脑跑AI的痛点，一行命令算清显存、算力并推荐可跑模型",
-   "url": "https://github.com/AlexsJones/llmfit"
-  },
-  {
-   "score": 67.0,
-   "region": "cn",
-   "title": "我有一个超能力，按住这本书，我的声音就会变成字",
-   "title_orig": "我有一个超能力，按住这本书，我的声音就会变成字",
-   "platforms": [
-    "bilibili"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "单条视频深度有限，更适合整合多部参赛作品切入谈国产AI视频工具与工作流的降门槛演进。",
-   "url": "https://www.bilibili.com/video/BV1fk2azdENe"
-  },
-  {
-   "score": 66.0,
-   "region": "global",
-   "title": "t8y2/motty：集SSH、SFTP、端口转发、VNC/RDP、AI助手与MCP于一体的原生桌面端应用",
-   "title_orig": "t8y2/motty",
-   "platforms": [
-    "github"
-   ],
-   "format": "60秒竖屏快讯",
-   "risk": "低",
-   "angle": "体验原生Go终端如何打通运维工具与MCP协议，打造开发者的一站式工作台",
-   "url": "https://github.com/t8y2/motty"
   }
  ]
 }

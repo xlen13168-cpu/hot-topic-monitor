@@ -2506,5 +2506,261 @@
  "googletrends|chris evans": {
   "zh": "克里斯·埃文斯",
   "ctx": "克里斯·埃文斯谈女儿阿尔玛出生后节日发生的最大变化。"
+ },
+ "x|brighton": {
+  "zh": "布赖顿",
+  "ctx": ""
+ },
+ "x|merino": {
+  "zh": "梅里诺",
+  "ctx": ""
+ },
+ "x|irgc": {
+  "zh": "伊朗伊斯兰革命卫队",
+  "ctx": ""
+ },
+ "x|#blooming19forjju": {
+  "zh": "为朱训绽放第19年",
+  "ctx": "韩国娱乐圈粉丝应援话题"
+ },
+ "x|#담장넘고_스무살주훈의_시작": {
+  "zh": "跨越围墙的二十岁朱训的开始",
+  "ctx": "韩国娱乐圈粉丝应援话题"
+ },
+ "x|golden year for juhoon": {
+  "zh": "属于朱训的黄金一年",
+  "ctx": "韩国娱乐圈粉丝应援话题"
+ },
+ "x|good saturday": {
+  "zh": "美好的星期六",
+  "ctx": ""
+ },
+ "x|dalot": {
+  "zh": "达洛特",
+  "ctx": ""
+ },
+ "x|gracie": {
+  "zh": "格雷西",
+  "ctx": ""
+ },
+ "x|jjubirthday": {
+  "zh": "朱训生日快乐",
+  "ctx": "韩国娱乐圈粉丝应援话题"
+ },
+ "x|ipswich": {
+  "zh": "伊普斯维奇",
+  "ctx": ""
+ },
+ "x|lazio": {
+  "zh": "拉齐奥",
+  "ctx": ""
+ },
+ "x|coventry": {
+  "zh": "考文垂",
+  "ctx": ""
+ },
+ "hackernews|grok tou claims irrevocable right to use, reproduce, and redistribute your work": {
+  "zh": "Grok 服务条款声称拥有使用、复制和分发您作品的不可撤销权利",
+  "ctx": "xAI 的服务条款引发关于用户版权归属的争议"
+ },
+ "hackernews|3d cutaway of the uss enterprise (ncc-1701-d)": {
+  "zh": "联邦星舰进取号（NCC-1701-D）的 3D 剖面图",
+  "ctx": "《星际迷航》标志性飞船的详细内部结构展示"
+ },
+ "hackernews|my 250-kilowatt home radar system": {
+  "zh": "我自制的 250 千瓦家用雷达系统",
+  "ctx": "一位硬件爱好者的自制雷达项目分享"
+ },
+ "hackernews|maple mono 8: open-source rounded monospace font with variable weight": {
+  "zh": "Maple Mono 8：支持可变字重的开源圆角等宽字体",
+  "ctx": "面向程序员和设计者的开源字体更新"
+ },
+ "hackernews|comaps release 2026.12.27 – indoor maps": {
+  "zh": "CoMaps 发布 2026.12.27 版本：引入室内地图",
+  "ctx": "开源地图应用 CoMaps 的最新功能更新"
+ },
+ "hackernews|ajax is a fine-tuned qwen 3.5 9b from pewdiepie": {
+  "zh": "Ajax：由 pewdiepie 微调的 Qwen 3.5 9B 模型",
+  "ctx": "基于阿里千问开源模型进行微调的AI项目"
+ },
+ "hackernews|greece becomes first eu country to ban social media for children under 15": {
+  "zh": "希腊成为首个禁止 15 岁以下儿童使用社交媒体的欧盟国家",
+  "ctx": "希腊针对青少年网络使用出台的新法规"
+ },
+ "hackernews|how many hours does it take to make a friend?": {
+  "zh": "交到一个朋友需要花多少小时？",
+  "ctx": "关于人际交往与时间成本的社会学讨论"
+ },
+ "hackernews|france wants more id checks. its id agency just got hacked. again": {
+  "zh": "法国希望加强身份检查，但其身份管理局刚刚又被黑了",
+  "ctx": "法国政府机构遭遇网络安全攻击"
+ },
+ "hackernews|fonts can do what?": {
+  "zh": "字体竟然能做到这些？",
+  "ctx": "探讨现代数字排版与字体隐藏特性的技术文章"
+ },
+ "hackernews|i don't get the 'weight-space programming' hype": {
+  "zh": "我搞不懂为什么大家都在热炒“权重空间编程”",
+  "ctx": "对当前 AI 领域新概念的质疑与讨论"
+ },
+ "hackernews|old dell optiplex running 27b model at 15 tps": {
+  "zh": "老旧戴尔 Optiplex 运行 27B 模型达到每秒 15 个token",
+  "ctx": "老旧硬件上运行大语言模型的性能压榨测试"
+ },
+ "hackernews|toronto subway (typeface)": {
+  "zh": "多伦多地铁专属字体",
+  "ctx": "关于多伦多地铁系统视觉设计与字体的介绍"
+ },
+ "hackernews|show hn: japanese bug fights but it's just a signed distance field": {
+  "zh": "Show HN：日本虫子大战，但本质只是符号距离场",
+  "ctx": "开发者用数学和图形学方法实现的趣味模拟"
+ },
+ "hackernews|amazon loads its lorries onto trains to cross the alps": {
+  "zh": "亚马逊用火车装载货车来穿过阿尔卑斯山",
+  "ctx": "亚马逊在欧洲采用环保货运物流的实践"
+ },
+ "hackernews|anthropic apologizes for sharing claude chat and location data": {
+  "zh": "Anthropic 就共享 Claude 聊天记录和位置数据致歉",
+  "ctx": "Anthropic 公司的隐私数据处理问题引发关注"
+ },
+ "hackernews|the death of the screen, for the better": {
+  "zh": "屏幕的消亡，反而是件好事",
+  "ctx": "关于未来人机交互界面的哲学与技术思考"
+ },
+ "hackernews|cp/m 2.2 on physical hardware": {
+  "zh": "在实体硬件上运行 CP/M 2.2 操作系统",
+  "ctx": "复古计算机爱好者的硬件折腾记录"
+ },
+ "github|anefzaoui/misterdownloadmanager|misterdownloadmanager: the ultimate open-source, clean-room download manager wri": {
+  "zh": "anefzaoui/misterdownloadmanager：用纯 Rust 从头编写的终极开源干净间下载管理器",
+  "ctx": "跨平台的开源高速下载工具"
+ },
+ "github|storytold/craft-anything|craft anything: understand how any software works, and craft your own.": {
+  "zh": "storytold/craft-anything：弄懂任何软件的工作原理并亲手复刻它",
+  "ctx": "帮助开发者逆向理解并构建软件的开源项目"
+ },
+ "github|stanfordnlp/dspy|dspy: the framework for programming—not prompting—language models": {
+  "zh": "stanfordnlp/dspy：用于对语言模型进行编程而非提示词的框架",
+  "ctx": "斯坦福大学开发的AI大模型编程框架"
+ },
+ "github|monicahq/monica|personal crm and backend for your agents. remember everything about your friends": {
+  "zh": "monicahq/monica：专为智能体打造的个人客户关系管理与后端系统",
+  "ctx": "用于记录亲友及商业关系信息的开源个人CRM"
+ },
+ "producthunt|pastry|a mac design app you share with claude, codex and cursor": {
+  "zh": "Pastry：一款可与 Claude、Codex 和 Cursor 共享的 Mac 设计应用",
+  "ctx": ""
+ },
+ "producthunt|agent doctor|your ai agent got it wrong. let a domain expert fix it.": {
+  "zh": "Agent Doctor：当你的 AI 智能体出错时，让领域专家来修复它",
+  "ctx": ""
+ },
+ "producthunt|typekite|the ai keyboard that asks before it changes your text": {
+  "zh": "TypeKite：在修改你的文字前会先征求意见的 AI 键盘",
+  "ctx": ""
+ },
+ "producthunt|spotter|see every window on your mac, and where it is": {
+  "zh": "Spotter：一目了然地查看 Mac 上的所有窗口及其所在位置",
+  "ctx": ""
+ },
+ "producthunt|lusor|let your ai agent use real apps on iphone and android": {
+  "zh": "Lusor：让你的 AI 智能体在 iPhone 和安卓上直接操作真实应用",
+  "ctx": ""
+ },
+ "producthunt|memo|one memory for every agent you use": {
+  "zh": "Memo：为你使用的所有 AI 智能体提供统一的记忆库",
+  "ctx": ""
+ },
+ "producthunt|fluid|gpu machines for ai agents that you can pause and fork": {
+  "zh": "Fluid：支持暂停与分支、专为 AI 智能体打造的 GPU 云主机",
+  "ctx": ""
+ },
+ "producthunt|timbrel|split any song into stems and play your part": {
+  "zh": "Timbrel：将任意歌曲分离成独立音轨并让你亲自演奏其中一部分",
+  "ctx": ""
+ },
+ "producthunt|iclare mail|open-source email client with an ai agent you control": {
+  "zh": "iClare Mail：自带你可掌控的 AI 智能体的开源邮件客户端",
+  "ctx": ""
+ },
+ "producthunt|repertoire|find and reuse your claude code, codex and cursor prompts": {
+  "zh": "Repertoire：查找并复用你的 Claude Code、Codex 和 Cursor 提示词",
+  "ctx": ""
+ },
+ "producthunt|pantheon studio|the thinking machine for marketing": {
+  "zh": "Pantheon Studio：专为市场营销打造的思考型机器",
+  "ctx": ""
+ },
+ "producthunt|lightpath|click a button. your agent sees which code ran.": {
+  "zh": "Lightpath：只需点击按钮，即可让智能体查看究竟运行了哪段代码",
+  "ctx": ""
+ },
+ "producthunt|holdover|a sniper battle royale game that runs in browser": {
+  "zh": "Holdover：一款可直接在浏览器中运行的狙击手大逃杀游戏",
+  "ctx": ""
+ },
+ "producthunt|infiniteup|one board for people and ai agents": {
+  "zh": "InfiniteUp：为人与 AI 智能体共同协作打造的白板工具",
+  "ctx": ""
+ },
+ "producthunt|podio|your year of training, turned into a video": {
+  "zh": "Podio：将你一年的训练成果制作成精彩视频",
+  "ctx": ""
+ },
+ "producthunt|ringlet|claude code, codex and gemini, working as one team on mac": {
+  "zh": "Ringlet：让 Claude Code、Codex 和 Gemini 在 Mac 上组成一个团队协同工作",
+  "ctx": ""
+ },
+ "producthunt|comflu|find what you spot in videos and feeds in seconds": {
+  "zh": "Comflu：在几秒钟内找到你在视频和信息流中看到的精彩内容",
+  "ctx": ""
+ },
+ "producthunt|datahyena|funding rounds, m&a and executive moves as an api and mcp": {
+  "zh": "Datahyena：将融资轮次、并购及高管变动转化为 API 和 MCP 接口",
+  "ctx": ""
+ },
+ "producthunt|career copilot|turn any job post into a tailored application kit in 2 min": {
+  "zh": "Career Copilot：两分钟内将任意招聘启事转化为量身定制的求职材料包",
+  "ctx": ""
+ },
+ "producthunt|carry|unified memory for all your ai apps": {
+  "zh": "Carry：为你所有的 AI 应用提供统一的记忆管理",
+  "ctx": ""
+ },
+ "googletrends|football on tv today": {
+  "zh": "今日电视足球赛程",
+  "ctx": "2026-27赛季大学橄榄球碗赛赛程与比分"
+ },
+ "googletrends|tsa": {
+  "zh": "TSA 安检",
+  "ctx": "常旅客过安检不把手机放盘子里，原因与替代做法"
+ },
+ "googletrends|miss universe 2026 weight loss": {
+  "zh": "2026 环球小姐减肥话题",
+  "ctx": "2026环球小姐詹妮弗夺冠前成功减重70磅"
+ },
+ "googletrends|texas tech vs cincinnati prediction": {
+  "zh": "德州理工对阵辛辛那提预测",
+  "ctx": "大学篮球赛事前瞻：德州理工对决辛辛那提"
+ },
+ "googletrends|kirk herbstreit response bowl brawls": {
+  "zh": "柯克·赫布斯特雷特回应碗赛冲突",
+  "ctx": "密苏里与贝勒大学爆发冲突导致德州碗8名球员被罚下"
+ },
+ "googletrends|roma vs frosinone": {
+  "zh": "罗马对阵弗罗西诺内",
+  "ctx": "意甲比赛预测首发阵容：罗马对阵弗罗西诺内"
+ },
+ "googletrends|nyoni": {
+  "zh": "尼奥尼",
+  "ctx": "安多尼·伊劳拉解释为何未让利物浦新星出战"
+ },
+ "googletrends|rose parade theme 2027": {
+  "zh": "2027玫瑰花车游行主题",
+  "ctx": "评委公布2027年玫瑰花车游行的获奖花车名单"
+ },
+ "googletrends|wes moore": {
+  "zh": "韦斯·摩尔",
+  "ctx": "马里兰州长韦斯·摩尔宣誓就职及多元化书籍争议"
  }
 }
